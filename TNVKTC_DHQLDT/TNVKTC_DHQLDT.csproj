@@ -1,0 +1,492 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProjectGuid>{3788B145-A01F-4FD5-A6B3-234D459F3363}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>TNVKTC_DHQLDT</RootNamespace>
+    <AssemblyName>TNVKTC_DHQLDT</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AxInterop.TerraExplorerX">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\AxInterop.TerraExplorerX.dll</HintPath>
+    </Reference>
+    <Reference Include="Bentley.General.1.0">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\Bentley.General.1.0.dll</HintPath>
+    </Reference>
+    <Reference Include="Bentley.Interop.MicroStationDGN">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\bentley.interop.microstationdgn.dll</HintPath>
+    </Reference>
+    <Reference Include="Bentley.logging-2.0">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\Bentley.logging-2.0.dll</HintPath>
+    </Reference>
+    <Reference Include="Bentley.MicroStation">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\bentley.microstation.dll</HintPath>
+    </Reference>
+    <Reference Include="Bentley.MicroStation.General">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\Bentley.MicroStation.General.dll</HintPath>
+    </Reference>
+    <Reference Include="bentley.microstation.interfaces.1.0">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\bentley.microstation.interfaces.1.0.dll</HintPath>
+    </Reference>
+    <Reference Include="Bentley.Platform">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\Bentley.Platform.dll</HintPath>
+    </Reference>
+    <Reference Include="Bentley.PowerPlatform.FeatureAspects">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\Bentley.PowerPlatform.FeatureAspects.dll</HintPath>
+    </Reference>
+    <Reference Include="Bentley.UI">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\Bentley.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Bentley.Windowing">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\Bentley.Windowing.dll</HintPath>
+    </Reference>
+    <Reference Include="Bentley.Windowing.win32">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\Bentley.Windowing.win32.dll</HintPath>
+    </Reference>
+    <Reference Include="CellBusiness">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\CellBusiness.dll</HintPath>
+    </Reference>
+    <Reference Include="ChangeTrackEvents">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\ChangeTrackEvents.dll</HintPath>
+    </Reference>
+    <Reference Include="ColorBusiness">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\ColorBusiness.dll</HintPath>
+    </Reference>
+    <Reference Include="CoordinateTransform">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\CoordinateTransform.dll</HintPath>
+    </Reference>
+    <Reference Include="csAddins">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\csAddins.dll</HintPath>
+    </Reference>
+    <Reference Include="DataBase">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\DataBase.dll</HintPath>
+    </Reference>
+    <Reference Include="DrawCells">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\DrawCells.dll</HintPath>
+    </Reference>
+    <Reference Include="ElementBusiness">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\ElementBusiness.dll</HintPath>
+    </Reference>
+    <Reference Include="ElementInfo">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\ElementInfo.dll</HintPath>
+    </Reference>
+    <Reference Include="ElementInfomation">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\ElementInfomation.dll</HintPath>
+    </Reference>
+    <Reference Include="gdal_csharp">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\gdal_csharp.dll</HintPath>
+    </Reference>
+    <Reference Include="GifImage">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\GifImage.dll</HintPath>
+    </Reference>
+    <Reference Include="GoToPosition">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\GoToPosition.dll</HintPath>
+    </Reference>
+    <Reference Include="GroupHole">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\GroupHole.dll</HintPath>
+    </Reference>
+    <Reference Include="HandDrawElement">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\HandDrawElement.dll</HintPath>
+    </Reference>
+    <Reference Include="ImageTransform">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\ImageTransform.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.MicroStationDGN">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\Interop.MicroStationDGN.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Interop.TerraExplorer">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\Interop.TerraExplorer.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Interop.TerraExplorerX">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\Interop.TerraExplorerX.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="LandmapUnicode">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\LandmapUnicode.dll</HintPath>
+    </Reference>
+    <Reference Include="LineBusiness">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\LineBusiness.dll</HintPath>
+    </Reference>
+    <Reference Include="LineStyleBusiness">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\LineStyleBusiness.dll</HintPath>
+    </Reference>
+    <Reference Include="MaHoaDuLieu">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\MaHoaDuLieu.dll</HintPath>
+    </Reference>
+    <Reference Include="MicroStationAddIn">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\MicroStationAddIn.dll</HintPath>
+    </Reference>
+    <Reference Include="MicroStationEvents">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\MicroStationEvents.dll</HintPath>
+    </Reference>
+    <Reference Include="NumberBusiness">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\NumberBusiness.dll</HintPath>
+    </Reference>
+    <Reference Include="Objects">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\Objects.dll</HintPath>
+    </Reference>
+    <Reference Include="ogr_csharp">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\ogr_csharp.dll</HintPath>
+    </Reference>
+    <Reference Include="osr_csharp">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\osr_csharp.dll</HintPath>
+    </Reference>
+    <Reference Include="RegEdit">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\RegEdit.dll</HintPath>
+    </Reference>
+    <Reference Include="SSCD">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\SSCD.dll</HintPath>
+    </Reference>
+    <Reference Include="StartBar">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\StartBar.dll</HintPath>
+    </Reference>
+    <Reference Include="StaticObjects">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\StaticObjects.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="TagObject">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\TagObject.dll</HintPath>
+    </Reference>
+    <Reference Include="TaoVungVaDemMau">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\TaoVungVaDemMau.dll</HintPath>
+    </Reference>
+    <Reference Include="ustation">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Bentley\MicroStation V8i (SELECTseries)\MicroStation\mdlapps\ustation.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AboutBox1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AboutBox1.Designer.cs">
+      <DependentUpon>AboutBox1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ChuyenNhanhSang3D.cs" />
+    <Compile Include="ConvertElementTo3DObject.cs" />
+    <Compile Include="ConvertTo3D.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ConvertTo3D.Designer.cs">
+      <DependentUpon>ConvertTo3D.cs</DependentUpon>
+    </Compile>
+    <Compile Include="dateLC.cs" />
+    <Compile Include="DefineObject.cs" />
+    <Compile Include="DoiTuongSkyLineGanVoiDoiTuongMicro.cs" />
+    <Compile Include="ElementMicro.cs" />
+    <Compile Include="ElementMicroStationToObjectSkyLine.cs" />
+    <Compile Include="FindElementInArray.cs" />
+    <Compile Include="FrmChonLucNet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmChonLucNet.Designer.cs">
+      <DependentUpon>FrmChonLucNet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmChuyenFont.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmChuyenFont.Designer.cs">
+      <DependentUpon>FrmChuyenFont.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmColorTable.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmColorTable.Designer.cs">
+      <DependentUpon>FrmColorTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmDanhMucTyLe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDanhMucTyLe.Designer.cs">
+      <DependentUpon>FrmDanhMucTyLe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmDatCell.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDatCell.Designer.cs">
+      <DependentUpon>FrmDatCell.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmDatCellBangLenh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDatCellBangLenh.Designer.cs">
+      <DependentUpon>FrmDatCellBangLenh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmDatKhoGiay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDatKhoGiay.Designer.cs">
+      <DependentUpon>FrmDatKhoGiay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmDatVungTacChien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDatVungTacChien.Designer.cs">
+      <DependentUpon>FrmDatVungTacChien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmDoiMauChoDoiTuong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDoiMauChoDoiTuong.Designer.cs">
+      <DependentUpon>FrmDoiMauChoDoiTuong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmDoiMauChoElement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDoiMauChoElement.Designer.cs">
+      <DependentUpon>FrmDoiMauChoElement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmDSDoiTuongAn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDSDoiTuongAn.Designer.cs">
+      <DependentUpon>FrmDSDoiTuongAn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmGoToFullXY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmGoToFullXY.Designer.cs">
+      <DependentUpon>FrmGoToFullXY.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmGoToXY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmGoToXY.Designer.cs">
+      <DependentUpon>FrmGoToXY.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmHieuUng.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmHieuUng.Designer.cs">
+      <DependentUpon>FrmHieuUng.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmKinhTuyenTruc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmKinhTuyenTruc.Designer.cs">
+      <DependentUpon>FrmKinhTuyenTruc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmListObjects.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmListObjects.Designer.cs">
+      <DependentUpon>FrmListObjects.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMain.Designer.cs">
+      <DependentUpon>FrmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmProgress.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmProgress.Designer.cs">
+      <DependentUpon>FrmProgress.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmSetColor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSetColor.Designer.cs">
+      <DependentUpon>FrmSetColor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmShowCell.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmShowCell.Designer.cs">
+      <DependentUpon>FrmShowCell.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmShowImage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmShowImage.Designer.cs">
+      <DependentUpon>FrmShowImage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmShowKHQS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmShowKHQS.Designer.cs">
+      <DependentUpon>FrmShowKHQS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmTabCell.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmTabCell.Designer.cs">
+      <DependentUpon>FrmTabCell.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmThongTinChuyenDoi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmThongTinChuyenDoi.Designer.cs">
+      <DependentUpon>FrmThongTinChuyenDoi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmViewCell.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmViewCell.Designer.cs">
+      <DependentUpon>FrmViewCell.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmWait.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmWait.Designer.cs">
+      <DependentUpon>FrmWait.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IdAndColorElement.cs" />
+    <Compile Include="InfomationObject3D.cs" />
+    <Compile Include="InfomationObject3DSkyLine.cs" />
+    <Compile Include="LechToaDo.cs" />
+    <Compile Include="LoadCell.cs" />
+    <Compile Include="MasterElement3D.cs" />
+    <Compile Include="MultiSelectTreeview.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ObjectSkyLine.cs" />
+    <Compile Include="ObjectSkyLineInfo.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\Resources.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <DependentUpon>Settings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="RunProgram.cs" />
+    <Compile Include="SaveAsEventsHandlerQLDT.cs" />
+    <Compile Include="Show3DElement.cs" />
+    <Compile Include="SlaverElement3D.cs" />
+    <Compile Include="SortInfomationObject3D.cs" />
+    <Compile Include="SortMasterElement3D.cs" />
+    <Compile Include="SystemTime.cs" />
+    <Compile Include="TaoHieuUng.cs" />
+    <Compile Include="ThongTinHieuUng3D.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="AboutBox1.resx">
+      <DependentUpon>AboutBox1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ConvertTo3D.resx">
+      <DependentUpon>ConvertTo3D.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmChonLucNet.resx">
+      <DependentUpon>FrmChonLucNet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmChuyenFont.resx">
+      <DependentUpon>FrmChuyenFont.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmColorTable.resx">
+      <DependentUpon>FrmColorTable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmDanhMucTyLe.resx">
+      <DependentUpon>FrmDanhMucTyLe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmDatCell.resx">
+      <DependentUpon>FrmDatCell.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmDatCellBangLenh.resx">
+      <DependentUpon>FrmDatCellBangLenh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmDatKhoGiay.resx">
+      <DependentUpon>FrmDatKhoGiay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmDatVungTacChien.resx">
+      <DependentUpon>FrmDatVungTacChien.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmDoiMauChoDoiTuong.resx">
+      <DependentUpon>FrmDoiMauChoDoiTuong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmDoiMauChoElement.resx">
+      <DependentUpon>FrmDoiMauChoElement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmDSDoiTuongAn.resx">
+      <DependentUpon>FrmDSDoiTuongAn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmGoToFullXY.resx">
+      <DependentUpon>FrmGoToFullXY.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmGoToXY.resx">
+      <DependentUpon>FrmGoToXY.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmHieuUng.resx">
+      <DependentUpon>FrmHieuUng.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmKinhTuyenTruc.resx">
+      <DependentUpon>FrmKinhTuyenTruc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmListObjects.resx">
+      <DependentUpon>FrmListObjects.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMain.resx">
+      <DependentUpon>FrmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmProgress.resx">
+      <DependentUpon>FrmProgress.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSetColor.resx">
+      <DependentUpon>FrmSetColor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmShowCell.resx">
+      <DependentUpon>FrmShowCell.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmShowImage.resx">
+      <DependentUpon>FrmShowImage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmShowKHQS.resx">
+      <DependentUpon>FrmShowKHQS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmTabCell.resx">
+      <DependentUpon>FrmTabCell.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmThongTinChuyenDoi.resx">
+      <DependentUpon>FrmThongTinChuyenDoi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmViewCell.resx">
+      <DependentUpon>FrmViewCell.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmWait.resx">
+      <DependentUpon>FrmWait.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
