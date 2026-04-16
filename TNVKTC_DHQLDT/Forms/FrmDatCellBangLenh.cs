@@ -256,9 +256,7 @@ namespace TNVKTC_DHQLDT
 												File.Delete(files[i]);
 											}
 										}
-										catch
-										{
-										}
+										catch (Exception ex) { Console.WriteLine(ex.Message); }
 									}
 								}
 								return true;

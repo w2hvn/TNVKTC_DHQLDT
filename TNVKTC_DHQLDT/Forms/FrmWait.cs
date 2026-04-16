@@ -51,9 +51,7 @@ namespace TNVKTC_DHQLDT
 			{
 				this.progressBar1.Value = value;
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000270 RID: 624 RVA: 0x0003C390 File Offset: 0x0003A590

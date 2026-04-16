@@ -18,9 +18,7 @@ namespace TNVKTC_DHQLDT
 				{
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x040002CE RID: 718

@@ -57,9 +57,7 @@ namespace TNVKTC_DHQLDT
 			{
 				this.t_GiaiDoan_SelectedIndexChanged(sender, e);
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000174 RID: 372 RVA: 0x000287AC File Offset: 0x000269AC
@@ -69,9 +67,7 @@ namespace TNVKTC_DHQLDT
 			{
 				this.t_DichTa_SelectedIndexChanged(sender, e);
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000175 RID: 373 RVA: 0x0001FD50 File Offset: 0x0001DF50
@@ -80,9 +76,7 @@ namespace TNVKTC_DHQLDT
 			try
 			{
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000176 RID: 374 RVA: 0x000287E0 File Offset: 0x000269E0
@@ -179,9 +173,7 @@ namespace TNVKTC_DHQLDT
 							 StaticObjects.DefineObject.TrungBinhLechX = elementMicroStationToObjectSkyLine.LechTrungBinhX;
 							 StaticObjects.DefineObject.TrungBinhLechY = elementMicroStationToObjectSkyLine.LechTrungBinhY;
 						}
-						catch
-						{
-						}
+						catch (Exception ex) { Console.WriteLine(ex.Message); }
 						DefineObject.ChangeTracker = new ChangeTrackEvents.ChangeTrackEvents();
 						 StaticObjects.DefineObject.MicroApp.AddChangeTrackEventsHandler(DefineObject.ChangeTracker);
 						FrmWait frmWait = new FrmWait();
@@ -853,9 +845,7 @@ namespace TNVKTC_DHQLDT
 			{
 				 StaticObjects.DefineObject.MicroApp.CadInputQueue.SendKeyin("dialog toolbox -541 toggle; Label Point Coordinate");
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000191 RID: 401 RVA: 0x0002A058 File Offset: 0x00028258
@@ -2214,9 +2204,7 @@ namespace TNVKTC_DHQLDT
 					MessageBox.Show("Không mở được file bản đồ 3D", "Thông báo lỗi", MessageBoxButtons.OK, MessageBoxIcon.Hand);
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x060001DC RID: 476 RVA: 0x00002069 File Offset: 0x00000269
@@ -2302,9 +2290,7 @@ namespace TNVKTC_DHQLDT
 				FrmChuyenFont frmChuyenFont = new FrmChuyenFont();
 				frmChuyenFont.Show(this);
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x060001E4 RID: 484 RVA: 0x0002C528 File Offset: 0x0002A728
@@ -2365,9 +2351,7 @@ namespace TNVKTC_DHQLDT
 					}.ShowDialog(this);
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x060001E5 RID: 485 RVA: 0x0002C708 File Offset: 0x0002A908
@@ -2378,9 +2362,7 @@ namespace TNVKTC_DHQLDT
 				this.t_DichTa_SelectedIndexChanged(null, null);
 				this.t_GiaiDoan_SelectedIndexChanged(null, null);
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x04000102 RID: 258

@@ -117,9 +117,7 @@ namespace TNVKTC_DHQLDT
 					this.DestroyHandle();
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x0600025E RID: 606 RVA: 0x0003B2DC File Offset: 0x000394DC
@@ -139,9 +137,7 @@ namespace TNVKTC_DHQLDT
 				}
 				this.tb_KinhTuyen.Text =  StaticObjects.DefineObject.KinhTuyenTruc.ToString();
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x0400023F RID: 575

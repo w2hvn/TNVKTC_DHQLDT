@@ -118,9 +118,7 @@ namespace TNVKTC_DHQLDT
 				}
 				this.pic_BangMau.Image = image;
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x060000FD RID: 253 RVA: 0x0001F9F4 File Offset: 0x0001DBF4
@@ -177,9 +175,7 @@ namespace TNVKTC_DHQLDT
 					}
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x060000FE RID: 254 RVA: 0x0001FC54 File Offset: 0x0001DE54
@@ -196,9 +192,7 @@ namespace TNVKTC_DHQLDT
 				base.Width = this.pic_BangMau.Width;
 				base.Height = this.pic_BangMau.Height;
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x060000FF RID: 255 RVA: 0x000021C2 File Offset: 0x000003C2
@@ -232,9 +226,7 @@ namespace TNVKTC_DHQLDT
 			try
 			{
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x0400008A RID: 138

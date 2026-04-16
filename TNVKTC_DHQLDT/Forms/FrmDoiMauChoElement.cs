@@ -44,9 +44,7 @@ namespace TNVKTC_DHQLDT
 					}
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000131 RID: 305 RVA: 0x00024948 File Offset: 0x00022B48
@@ -73,9 +71,7 @@ namespace TNVKTC_DHQLDT
 					}
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000132 RID: 306 RVA: 0x00024ACC File Offset: 0x00022CCC
@@ -113,9 +109,7 @@ namespace TNVKTC_DHQLDT
 					this.dataGridView1.Rows[this.dataGridView1.Rows.Count - 1].Cells[1].Selected = true;
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000133 RID: 307 RVA: 0x00024CAC File Offset: 0x00022EAC
@@ -165,9 +159,7 @@ namespace TNVKTC_DHQLDT
 					this.DestroyHandle();
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x040000CD RID: 205

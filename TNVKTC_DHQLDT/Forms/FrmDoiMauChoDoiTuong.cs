@@ -39,9 +39,7 @@ namespace TNVKTC_DHQLDT
 					this.pn_MauThayThe.BackColor = mauThayThe;
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000129 RID: 297 RVA: 0x00023F28 File Offset: 0x00022128
@@ -102,9 +100,7 @@ namespace TNVKTC_DHQLDT
 					}
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x0600012C RID: 300 RVA: 0x00024174 File Offset: 0x00022374
@@ -130,9 +126,7 @@ namespace TNVKTC_DHQLDT
 					}
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x040000C2 RID: 194

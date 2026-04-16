@@ -16,9 +16,7 @@ namespace TNVKTC_DHQLDT
 				Application.SetCompatibleTextRenderingDefault(false);
 				Application.Run(new FrmMain());
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 	}
 }

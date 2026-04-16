@@ -118,9 +118,7 @@ namespace TNVKTC_DHQLDT
 				this.boundelement = new BoundObject();
 				this.boundelement.XMLStringToBoundObject(xml);
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x060002F2 RID: 754 RVA: 0x0003F34C File Offset: 0x0003D54C
@@ -146,9 +144,7 @@ namespace TNVKTC_DHQLDT
 				this.boundobject = new BoundObject();
 				this.boundobject.XMLStringToBoundObject(xml);
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x060002F4 RID: 756 RVA: 0x0003F3CC File Offset: 0x0003D5CC
@@ -181,9 +177,7 @@ namespace TNVKTC_DHQLDT
 					Z = point3dObject.Z
 				};
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x060002F6 RID: 758 RVA: 0x0003F47C File Offset: 0x0003D67C

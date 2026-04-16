@@ -157,9 +157,7 @@ namespace TNVKTC_DHQLDT
 				base.Height = size.Height;
 				this.listview.SelectedIndexChanged += this.listview_SelectedIndexChanged;
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000268 RID: 616 RVA: 0x00002069 File Offset: 0x00000269

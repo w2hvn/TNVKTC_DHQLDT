@@ -66,9 +66,7 @@ namespace TNVKTC_DHQLDT
 					this.DestroyHandle();
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x04000294 RID: 660

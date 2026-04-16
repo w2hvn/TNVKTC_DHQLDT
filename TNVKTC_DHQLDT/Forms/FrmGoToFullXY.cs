@@ -123,9 +123,7 @@ namespace TNVKTC_DHQLDT
 				Origin.X = centerpoint.X - num;
 				Origin.Z = 0.0;
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000145 RID: 325 RVA: 0x00026050 File Offset: 0x00024250
@@ -167,9 +165,7 @@ namespace TNVKTC_DHQLDT
 							StaticObjects.DefineObject.MicroApp.ActiveDesignFile.Views[i].SetArea(ref point3d, ref point3d2, ref rotation, 0.0);
 							 StaticObjects.DefineObject.MicroApp.ActiveDesignFile.Views[i].Redraw();
 						}
-						catch
-						{
-						}
+						catch (Exception ex) { Console.WriteLine(ex.Message); }
 					}
 				}
 			}

@@ -346,9 +346,7 @@ namespace TNVKTC_DHQLDT
 							Objs.Add(@object);
 						}
 					}
-					catch
-					{
-					}
+					catch (Exception ex) { Console.WriteLine(ex.Message); }
 					this.SelectObjectInArea(sgworld, ref Objs, parent, nextItem);
 				}
 				string nextItem2 = sgworld.ProjectTree.GetNextItem(nodeid, ItemCode.CHILD);
@@ -362,15 +360,11 @@ namespace TNVKTC_DHQLDT
 							Objs.Add(@object);
 						}
 					}
-					catch
-					{
-					}
+					catch (Exception ex) { Console.WriteLine(ex.Message); }
 					this.SelectObjectInArea(sgworld, ref Objs, nodeid, nextItem2);
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x060000B3 RID: 179 RVA: 0x00017358 File Offset: 0x00015558
@@ -395,9 +389,7 @@ namespace TNVKTC_DHQLDT
 							}
 						}
 					}
-					catch
-					{
-					}
+					catch (Exception ex) { Console.WriteLine(ex.Message); }
 					this.LayDoiTuongLaDiemChuan(sgworld, ref Objs, parent, nextItem, ref ElemMicro);
 				}
 				string nextItem2 = sgworld.ProjectTree.GetNextItem(nodeid, ItemCode.CHILD);
@@ -414,15 +406,11 @@ namespace TNVKTC_DHQLDT
 							ElemMicro.Add(elementMicro);
 						}
 					}
-					catch
-					{
-					}
+					catch (Exception ex) { Console.WriteLine(ex.Message); }
 					this.LayDoiTuongLaDiemChuan(sgworld, ref Objs, nodeid, nextItem2, ref ElemMicro);
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x060000B4 RID: 180 RVA: 0x00017520 File Offset: 0x00015720
@@ -744,9 +732,7 @@ namespace TNVKTC_DHQLDT
 					MessageBox.Show("Đã chuyển đổi xong các điểm chuẩn");
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x060000B7 RID: 183 RVA: 0x00018830 File Offset: 0x00016A30
@@ -1327,9 +1313,7 @@ namespace TNVKTC_DHQLDT
 						return "";
 					}
 				}
-				catch
-				{
-				}
+				catch (Exception ex) { Console.WriteLine(ex.Message); }
 				if (ee.Type != MsdElementType.RasterFrame)
 				{
 					try
@@ -1340,9 +1324,7 @@ namespace TNVKTC_DHQLDT
 							ee.Redraw(MsdDrawingMode.Normal);
 						}
 					}
-					catch
-					{
-					}
+					catch (Exception ex) { Console.WriteLine(ex.Message); }
 					CoordinateTransform.CoordinateTransform coordinateTransform = new CoordinateTransform.CoordinateTransform();
 					Point3d[] array = new Point3d[4];
 					array[0].X = bound.Left;
@@ -3065,9 +3047,7 @@ namespace TNVKTC_DHQLDT
 									Color color3 = Color.FromArgb((int)red, (int)green, (int)blue);
 									arrayList.Add(new IdAndColorElement(elementEnumerator3.Current.ID, color));
 								}
-								catch
-								{
-								}
+								catch (Exception ex) { Console.WriteLine(ex.Message); }
 							}
 							num++;
 							frmWait.SetValue(num);
@@ -3094,9 +3074,7 @@ namespace TNVKTC_DHQLDT
 					MessageBox.Show("Chưa có thông tin về độ lệch của tọa độ", "Thông báo lỗi", MessageBoxButtons.OK, MessageBoxIcon.Hand);
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x060000D9 RID: 217 RVA: 0x0001D268 File Offset: 0x0001B468
@@ -3566,9 +3544,7 @@ namespace TNVKTC_DHQLDT
 			{
 				this.ScanTree();
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x060000E1 RID: 225 RVA: 0x0001E170 File Offset: 0x0001C370

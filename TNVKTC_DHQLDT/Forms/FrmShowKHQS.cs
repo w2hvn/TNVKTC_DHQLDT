@@ -29,9 +29,7 @@ namespace TNVKTC_DHQLDT
 			{
 				DefineObject.dlgShowCell.show = false;
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x0600021C RID: 540 RVA: 0x0003443C File Offset: 0x0003263C
@@ -308,9 +306,7 @@ namespace TNVKTC_DHQLDT
 				base.Width = size.Width;
 				base.Height = size.Height;
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000223 RID: 547 RVA: 0x00002069 File Offset: 0x00000269

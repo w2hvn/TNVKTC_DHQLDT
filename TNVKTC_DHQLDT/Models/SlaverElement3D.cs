@@ -58,9 +58,7 @@ namespace TNVKTC_DHQLDT
 				this.Bound = new BoundObject();
 				this.Bound.XMLStringToBoundObject(xml);
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000298 RID: 664 RVA: 0x0003E128 File Offset: 0x0003C328

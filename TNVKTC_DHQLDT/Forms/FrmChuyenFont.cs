@@ -27,9 +27,7 @@ namespace TNVKTC_DHQLDT
 				}
 				this.cb_Fonts.Text = "VNI-Helve-Condense";
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x060000F3 RID: 243 RVA: 0x0001F0F8 File Offset: 0x0001D2F8
@@ -57,9 +55,7 @@ namespace TNVKTC_DHQLDT
 					}
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 	}
 }

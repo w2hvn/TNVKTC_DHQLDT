@@ -229,9 +229,7 @@ namespace TNVKTC_DHQLDT
 									".png"
 								}));
 							}
-							catch
-							{
-							}
+							catch (Exception ex) { Console.WriteLine(ex.Message); }
 							this.button[num2].BackgroundImageLayout = ImageLayout.Stretch;
 							this.button[num2].Tag = arrcellname[i];
 							this.tollTip[num2].SetToolTip(this.button[num2], ((CellInfo)arrcellname[i]).GhiChu);
@@ -338,9 +336,7 @@ namespace TNVKTC_DHQLDT
 									".png"
 								}));
 							}
-							catch
-							{
-							}
+							catch (Exception ex) { Console.WriteLine(ex.Message); }
 							this.button[num9].BackgroundImageLayout = ImageLayout.Stretch;
 							this.button[num9].Tag = arrcellname[i];
 							this.tollTip[num9].SetToolTip(this.button[num9], ((CellInfo)arrcellname[i]).GhiChu);
@@ -431,9 +427,7 @@ namespace TNVKTC_DHQLDT
 												File.Delete(files[i]);
 											}
 										}
-										catch
-										{
-										}
+										catch (Exception ex) { Console.WriteLine(ex.Message); }
 									}
 								}
 								return true;

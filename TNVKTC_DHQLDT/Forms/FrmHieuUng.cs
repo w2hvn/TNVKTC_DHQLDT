@@ -215,9 +215,7 @@ namespace TNVKTC_DHQLDT
 				text2 = text2.Replace("\\\\", "\\");
 				taoHieuUng.WriteInfo(text2, this.ArrHieuUng);
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000278 RID: 632 RVA: 0x0003CDE4 File Offset: 0x0003AFE4
@@ -281,9 +279,7 @@ namespace TNVKTC_DHQLDT
 				text2 = text2.Replace("\\\\", "\\");
 				taoHieuUng.WriteInfo(text2, this.ArrHieuUng);
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000279 RID: 633 RVA: 0x0003D038 File Offset: 0x0003B238
@@ -347,9 +343,7 @@ namespace TNVKTC_DHQLDT
 				text2 = text2.Replace("\\\\", "\\");
 				taoHieuUng.WriteInfo(text2, this.ArrHieuUng);
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x0600027A RID: 634 RVA: 0x0000259F File Offset: 0x0000079F
@@ -419,9 +413,7 @@ namespace TNVKTC_DHQLDT
 					}
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x0600027D RID: 637 RVA: 0x0003D438 File Offset: 0x0003B638
@@ -564,9 +556,7 @@ namespace TNVKTC_DHQLDT
 				frmDSDoiTuongAn.state = 1;
 				frmDSDoiTuongAn.Show(this);
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000282 RID: 642 RVA: 0x0003D888 File Offset: 0x0003BA88
@@ -580,9 +570,7 @@ namespace TNVKTC_DHQLDT
 				frmDSDoiTuongAn.state = 2;
 				frmDSDoiTuongAn.Show(this);
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x04000259 RID: 601

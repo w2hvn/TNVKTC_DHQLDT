@@ -34,9 +34,7 @@ namespace TNVKTC_DHQLDT
 					this.mnu_SaveFile_Click(sender, e);
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x0600006A RID: 106 RVA: 0x00012A30 File Offset: 0x00010C30
@@ -221,9 +219,7 @@ namespace TNVKTC_DHQLDT
 					this.hide = true;
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		} 
 
 		// Token: 0x0600006C RID: 108 RVA: 0x000131F8 File Offset: 0x000113F8
@@ -306,9 +302,7 @@ namespace TNVKTC_DHQLDT
 					this.sgworld.Project.set_Settings("DisplaySun", true);
 					this.sgworld.Project.set_Settings("RemoveSkylineCopyright", 1);
 				}
-				catch
-				{
-				}
+				catch (Exception ex) { Console.WriteLine(ex.Message); }
 				string text4 = string.Concat(new string[]
 				{
 					 StaticObjects.DefineObject.MicroApp.ActiveDesignFile.Path,
@@ -561,9 +555,7 @@ namespace TNVKTC_DHQLDT
 					this.sgworld_OnLButtonDown(0, 0, 0);
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000071 RID: 113 RVA: 0x00002069 File Offset: 0x00000269
@@ -619,9 +611,7 @@ namespace TNVKTC_DHQLDT
 			{
 				this.ChuyenDoi.TinhDoLechVaLuuFile();
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000077 RID: 119 RVA: 0x00014080 File Offset: 0x00012280
@@ -631,9 +621,7 @@ namespace TNVKTC_DHQLDT
 			{
 				this.ChuyenDoi.QuetDiemChuan();
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000078 RID: 120 RVA: 0x000140B4 File Offset: 0x000122B4
@@ -656,9 +644,7 @@ namespace TNVKTC_DHQLDT
 			{
 				this.ChuyenDoi.ChuyenDoi(this);
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x0600007A RID: 122 RVA: 0x00002069 File Offset: 0x00000269
@@ -695,9 +681,7 @@ namespace TNVKTC_DHQLDT
 			{
 				this.sgworld.ProjectTree.SetVisibility(Id, hide);
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000080 RID: 128 RVA: 0x00014198 File Offset: 0x00012398
@@ -712,9 +696,7 @@ namespace TNVKTC_DHQLDT
 					this.sgworld.ProjectTree.SetVisibility(terraExplorerObject.ID, false);
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000081 RID: 129 RVA: 0x00014200 File Offset: 0x00012400
@@ -733,9 +715,7 @@ namespace TNVKTC_DHQLDT
 					this.ElementsHide = new ArrayList();
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000082 RID: 130 RVA: 0x000142A8 File Offset: 0x000124A8
@@ -848,9 +828,7 @@ namespace TNVKTC_DHQLDT
 					}
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000085 RID: 133 RVA: 0x000144B4 File Offset: 0x000126B4
@@ -875,9 +853,7 @@ namespace TNVKTC_DHQLDT
 					}
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000086 RID: 134 RVA: 0x0001458C File Offset: 0x0001278C
@@ -925,9 +901,7 @@ namespace TNVKTC_DHQLDT
 				frmHieuUng.Show(this);
 				DefineObject.dlgHieuUng = frmHieuUng;
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000089 RID: 137 RVA: 0x000146B8 File Offset: 0x000128B8
@@ -937,9 +911,7 @@ namespace TNVKTC_DHQLDT
 			{
 				this.sgworld.Command.Execute(1065, 4);
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x0600008A RID: 138 RVA: 0x000146FC File Offset: 0x000128FC
@@ -979,9 +951,7 @@ namespace TNVKTC_DHQLDT
 					this.GoFullscreen(true);
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x0600008C RID: 140 RVA: 0x000147F0 File Offset: 0x000129F0
@@ -1030,9 +1000,7 @@ namespace TNVKTC_DHQLDT
 					{
 						terraExplorerObject = this.sgworld.Creator.GetObject(objectID);
 					}
-					catch
-					{
-					}
+					catch (Exception ex) { Console.WriteLine(ex.Message); }
 					if (terraExplorerObject != null && terraExplorerObject.ID != "")
 					{
 						string a = terraExplorerObject.get_ClientData("IdElement");
@@ -1080,9 +1048,7 @@ namespace TNVKTC_DHQLDT
 					{
 						terraExplorerObject = this.sgworld.Creator.GetObject(objectID);
 					}
-					catch
-					{
-					}
+					catch (Exception ex) { Console.WriteLine(ex.Message); }
 					if (terraExplorerObject != null && terraExplorerObject.ID != "")
 					{
 						string a = terraExplorerObject.get_ClientData("IdElement");
@@ -1131,9 +1097,7 @@ namespace TNVKTC_DHQLDT
 					MessageBox.Show("Không mở được file bản đồ 3D", "Thông báo lỗi", MessageBoxButtons.OK, MessageBoxIcon.Hand);
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000092 RID: 146 RVA: 0x00014AA4 File Offset: 0x00012CA4
@@ -1166,9 +1130,7 @@ namespace TNVKTC_DHQLDT
 				this.chuyen3d.ShowObjectSlyLine(true);
 				this.mnu_SaveFile_Click(sender, e);
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000094 RID: 148 RVA: 0x00014BC8 File Offset: 0x00012DC8
@@ -1192,9 +1154,7 @@ namespace TNVKTC_DHQLDT
 					this.mnu_SaveFile_Click(sender, e);
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000095 RID: 149 RVA: 0x00014C64 File Offset: 0x00012E64
@@ -1210,9 +1170,7 @@ namespace TNVKTC_DHQLDT
 				this.chuyen3d.ShowObjectSlyLine(true);
 				this.mnu_SaveFile_Click(sender, e);
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000096 RID: 150 RVA: 0x00014CCC File Offset: 0x00012ECC
@@ -1262,9 +1220,7 @@ namespace TNVKTC_DHQLDT
 							{
 								terraExplorerObject = this.sgworld.Creator.GetObject(objectID);
 							}
-							catch
-							{
-							}
+							catch (Exception ex) { Console.WriteLine(ex.Message); }
 							if (terraExplorerObject != null && terraExplorerObject.ID != "")
 							{
 								ObjectSkyLineInfo objectSkyLineInfo = new ObjectSkyLineInfo();
@@ -1317,9 +1273,7 @@ namespace TNVKTC_DHQLDT
 					}
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000098 RID: 152 RVA: 0x000150C8 File Offset: 0x000132C8
@@ -1357,9 +1311,7 @@ namespace TNVKTC_DHQLDT
 							{
 								terraExplorerObject = this.sgworld.Creator.GetObject(objectID);
 							}
-							catch
-							{
-							}
+							catch (Exception ex) { Console.WriteLine(ex.Message); }
 							if (terraExplorerObject != null && terraExplorerObject.ID != "")
 							{
 								ObjectSkyLineInfo objectSkyLineInfo = new ObjectSkyLineInfo();
@@ -1436,9 +1388,7 @@ namespace TNVKTC_DHQLDT
 												arrayList3.Add(elementByID.ID);
 											}
 										}
-										catch
-										{
-										}
+										catch (Exception ex) { Console.WriteLine(ex.Message); }
 									}
 									if ((arrayList2[num3] as ObjectSkyLineInfo).Info.SlaverElement != null && (arrayList2[num3] as ObjectSkyLineInfo).Info.SlaverElement.Count > 0)
 									{
@@ -1466,9 +1416,7 @@ namespace TNVKTC_DHQLDT
 														arrayList3.Add(elementByID.ID);
 													}
 												}
-												catch
-												{
-												}
+												catch (Exception ex) { Console.WriteLine(ex.Message); }
 											}
 										}
 									}
@@ -1491,9 +1439,7 @@ namespace TNVKTC_DHQLDT
 					}
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000099 RID: 153 RVA: 0x00015744 File Offset: 0x00013944
@@ -1568,9 +1514,7 @@ namespace TNVKTC_DHQLDT
 					}
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x0600009A RID: 154 RVA: 0x000159DC File Offset: 0x00013BDC
@@ -1589,9 +1533,7 @@ namespace TNVKTC_DHQLDT
 							Objs.Add(@object);
 						}
 					}
-					catch
-					{
-					}
+					catch (Exception ex) { Console.WriteLine(ex.Message); }
 					this.SelectObjectInArea(ref Objs, parent, nextItem);
 				}
 				string nextItem2 = this.sgworld.ProjectTree.GetNextItem(nodeid, ItemCode.CHILD);
@@ -1605,15 +1547,11 @@ namespace TNVKTC_DHQLDT
 							Objs.Add(@object);
 						}
 					}
-					catch
-					{
-					}
+					catch (Exception ex) { Console.WriteLine(ex.Message); }
 					this.SelectObjectInArea(ref Objs, nodeid, nextItem2);
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x0600009B RID: 155 RVA: 0x00015AEC File Offset: 0x00013CEC
@@ -1625,9 +1563,7 @@ namespace TNVKTC_DHQLDT
 				this.SelectObjectInArea(ref arrayList, "", "");
 				MessageBox.Show(arrayList.Count.ToString());
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x0600009C RID: 156 RVA: 0x00015B44 File Offset: 0x00013D44
@@ -1637,9 +1573,7 @@ namespace TNVKTC_DHQLDT
 			{
 				this.mnu_SaveFile_Click(sender, e);
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x04000012 RID: 18

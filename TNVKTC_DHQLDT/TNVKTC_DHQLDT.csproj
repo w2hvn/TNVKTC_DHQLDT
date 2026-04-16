@@ -191,194 +191,194 @@
     <AppDesigner Include="Properties\" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="AboutBox1.cs">
+    <Compile Include="Forms\AboutBox1.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="AboutBox1.Designer.cs">
+    <Compile Include="Forms\AboutBox1.Designer.cs">
       <DependentUpon>AboutBox1.cs</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="ChuyenNhanhSang3D.cs" />
-    <Compile Include="ConvertElementTo3DObject.cs" />
-    <Compile Include="ConvertTo3D.cs">
+    <Compile Include="Logic\ChuyenNhanhSang3D.cs" />
+    <Compile Include="Logic\ConvertElementTo3DObject.cs" />
+    <Compile Include="Forms\ConvertTo3D.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="ConvertTo3D.Designer.cs">
+    <Compile Include="Forms\ConvertTo3D.Designer.cs">
       <DependentUpon>ConvertTo3D.cs</DependentUpon>
     </Compile>
-    <Compile Include="dateLC.cs" />
-    <Compile Include="DefineObject.cs" />
-    <Compile Include="DoiTuongSkyLineGanVoiDoiTuongMicro.cs" />
-    <Compile Include="ElementMicro.cs" />
-    <Compile Include="ElementMicroStationToObjectSkyLine.cs" />
-    <Compile Include="FindElementInArray.cs" />
-    <Compile Include="FrmChonLucNet.cs">
+    <Compile Include="Utils\dateLC.cs" />
+    <Compile Include="Models\DefineObject.cs" />
+    <Compile Include="Logic\DoiTuongSkyLineGanVoiDoiTuongMicro.cs" />
+    <Compile Include="Logic\ElementMicro.cs" />
+    <Compile Include="Logic\ElementMicroStationToObjectSkyLine.cs" />
+    <Compile Include="Utils\FindElementInArray.cs" />
+    <Compile Include="Forms\FrmChonLucNet.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmChonLucNet.Designer.cs">
+    <Compile Include="Forms\FrmChonLucNet.Designer.cs">
       <DependentUpon>FrmChonLucNet.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmChuyenFont.cs">
+    <Compile Include="Forms\FrmChuyenFont.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmChuyenFont.Designer.cs">
+    <Compile Include="Forms\FrmChuyenFont.Designer.cs">
       <DependentUpon>FrmChuyenFont.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmColorTable.cs">
+    <Compile Include="Forms\FrmColorTable.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmColorTable.Designer.cs">
+    <Compile Include="Forms\FrmColorTable.Designer.cs">
       <DependentUpon>FrmColorTable.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmDanhMucTyLe.cs">
+    <Compile Include="Forms\FrmDanhMucTyLe.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmDanhMucTyLe.Designer.cs">
+    <Compile Include="Forms\FrmDanhMucTyLe.Designer.cs">
       <DependentUpon>FrmDanhMucTyLe.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmDatCell.cs">
+    <Compile Include="Forms\FrmDatCell.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmDatCell.Designer.cs">
+    <Compile Include="Forms\FrmDatCell.Designer.cs">
       <DependentUpon>FrmDatCell.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmDatCellBangLenh.cs">
+    <Compile Include="Forms\FrmDatCellBangLenh.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmDatCellBangLenh.Designer.cs">
+    <Compile Include="Forms\FrmDatCellBangLenh.Designer.cs">
       <DependentUpon>FrmDatCellBangLenh.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmDatKhoGiay.cs">
+    <Compile Include="Forms\FrmDatKhoGiay.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmDatKhoGiay.Designer.cs">
+    <Compile Include="Forms\FrmDatKhoGiay.Designer.cs">
       <DependentUpon>FrmDatKhoGiay.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmDatVungTacChien.cs">
+    <Compile Include="Forms\FrmDatVungTacChien.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmDatVungTacChien.Designer.cs">
+    <Compile Include="Forms\FrmDatVungTacChien.Designer.cs">
       <DependentUpon>FrmDatVungTacChien.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmDoiMauChoDoiTuong.cs">
+    <Compile Include="Forms\FrmDoiMauChoDoiTuong.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmDoiMauChoDoiTuong.Designer.cs">
+    <Compile Include="Forms\FrmDoiMauChoDoiTuong.Designer.cs">
       <DependentUpon>FrmDoiMauChoDoiTuong.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmDoiMauChoElement.cs">
+    <Compile Include="Forms\FrmDoiMauChoElement.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmDoiMauChoElement.Designer.cs">
+    <Compile Include="Forms\FrmDoiMauChoElement.Designer.cs">
       <DependentUpon>FrmDoiMauChoElement.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmDSDoiTuongAn.cs">
+    <Compile Include="Forms\FrmDSDoiTuongAn.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmDSDoiTuongAn.Designer.cs">
+    <Compile Include="Forms\FrmDSDoiTuongAn.Designer.cs">
       <DependentUpon>FrmDSDoiTuongAn.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmGoToFullXY.cs">
+    <Compile Include="Forms\FrmGoToFullXY.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmGoToFullXY.Designer.cs">
+    <Compile Include="Forms\FrmGoToFullXY.Designer.cs">
       <DependentUpon>FrmGoToFullXY.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmGoToXY.cs">
+    <Compile Include="Forms\FrmGoToXY.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmGoToXY.Designer.cs">
+    <Compile Include="Forms\FrmGoToXY.Designer.cs">
       <DependentUpon>FrmGoToXY.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmHieuUng.cs">
+    <Compile Include="Forms\FrmHieuUng.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmHieuUng.Designer.cs">
+    <Compile Include="Forms\FrmHieuUng.Designer.cs">
       <DependentUpon>FrmHieuUng.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmKinhTuyenTruc.cs">
+    <Compile Include="Forms\FrmKinhTuyenTruc.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmKinhTuyenTruc.Designer.cs">
+    <Compile Include="Forms\FrmKinhTuyenTruc.Designer.cs">
       <DependentUpon>FrmKinhTuyenTruc.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmListObjects.cs">
+    <Compile Include="Forms\FrmListObjects.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmListObjects.Designer.cs">
+    <Compile Include="Forms\FrmListObjects.Designer.cs">
       <DependentUpon>FrmListObjects.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmMain.cs">
+    <Compile Include="Forms\FrmMain.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmMain.Designer.cs">
+    <Compile Include="Forms\FrmMain.Designer.cs">
       <DependentUpon>FrmMain.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmProgress.cs">
+    <Compile Include="Forms\FrmProgress.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmProgress.Designer.cs">
+    <Compile Include="Forms\FrmProgress.Designer.cs">
       <DependentUpon>FrmProgress.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmSetColor.cs">
+    <Compile Include="Forms\FrmSetColor.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmSetColor.Designer.cs">
+    <Compile Include="Forms\FrmSetColor.Designer.cs">
       <DependentUpon>FrmSetColor.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmShowCell.cs">
+    <Compile Include="Forms\FrmShowCell.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmShowCell.Designer.cs">
+    <Compile Include="Forms\FrmShowCell.Designer.cs">
       <DependentUpon>FrmShowCell.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmShowImage.cs">
+    <Compile Include="Forms\FrmShowImage.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmShowImage.Designer.cs">
+    <Compile Include="Forms\FrmShowImage.Designer.cs">
       <DependentUpon>FrmShowImage.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmShowKHQS.cs">
+    <Compile Include="Forms\FrmShowKHQS.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmShowKHQS.Designer.cs">
+    <Compile Include="Forms\FrmShowKHQS.Designer.cs">
       <DependentUpon>FrmShowKHQS.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmTabCell.cs">
+    <Compile Include="Forms\FrmTabCell.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmTabCell.Designer.cs">
+    <Compile Include="Forms\FrmTabCell.Designer.cs">
       <DependentUpon>FrmTabCell.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmThongTinChuyenDoi.cs">
+    <Compile Include="Forms\FrmThongTinChuyenDoi.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmThongTinChuyenDoi.Designer.cs">
+    <Compile Include="Forms\FrmThongTinChuyenDoi.Designer.cs">
       <DependentUpon>FrmThongTinChuyenDoi.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmViewCell.cs">
+    <Compile Include="Forms\FrmViewCell.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmViewCell.Designer.cs">
+    <Compile Include="Forms\FrmViewCell.Designer.cs">
       <DependentUpon>FrmViewCell.cs</DependentUpon>
     </Compile>
-    <Compile Include="FrmWait.cs">
+    <Compile Include="Forms\FrmWait.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmWait.Designer.cs">
+    <Compile Include="Forms\FrmWait.Designer.cs">
       <DependentUpon>FrmWait.cs</DependentUpon>
     </Compile>
-    <Compile Include="IdAndColorElement.cs" />
-    <Compile Include="InfomationObject3D.cs" />
-    <Compile Include="InfomationObject3DSkyLine.cs" />
-    <Compile Include="LechToaDo.cs" />
-    <Compile Include="LoadCell.cs" />
-    <Compile Include="MasterElement3D.cs" />
-    <Compile Include="MultiSelectTreeview.cs">
+    <Compile Include="Models\IdAndColorElement.cs" />
+    <Compile Include="Models\InfomationObject3D.cs" />
+    <Compile Include="Models\InfomationObject3DSkyLine.cs" />
+    <Compile Include="Utils\LechToaDo.cs" />
+    <Compile Include="Utils\LoadCell.cs" />
+    <Compile Include="Models\MasterElement3D.cs" />
+    <Compile Include="Utils\MultiSelectTreeview.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="ObjectSkyLine.cs" />
-    <Compile Include="ObjectSkyLineInfo.cs" />
+    <Compile Include="Models\ObjectSkyLine.cs" />
+    <Compile Include="Models\ObjectSkyLineInfo.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\Resources.cs" />
     <Compile Include="Properties\Settings.Designer.cs">
@@ -386,15 +386,15 @@
       <AutoGen>True</AutoGen>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
-    <Compile Include="RunProgram.cs" />
-    <Compile Include="SaveAsEventsHandlerQLDT.cs" />
-    <Compile Include="Show3DElement.cs" />
-    <Compile Include="SlaverElement3D.cs" />
-    <Compile Include="SortInfomationObject3D.cs" />
-    <Compile Include="SortMasterElement3D.cs" />
-    <Compile Include="SystemTime.cs" />
-    <Compile Include="TaoHieuUng.cs" />
-    <Compile Include="ThongTinHieuUng3D.cs" />
+    <Compile Include="Utils\RunProgram.cs" />
+    <Compile Include="Logic\SaveAsEventsHandlerQLDT.cs" />
+    <Compile Include="Logic\Show3DElement.cs" />
+    <Compile Include="Models\SlaverElement3D.cs" />
+    <Compile Include="Logic\SortInfomationObject3D.cs" />
+    <Compile Include="Logic\SortMasterElement3D.cs" />
+    <Compile Include="Utils\SystemTime.cs" />
+    <Compile Include="Logic\TaoHieuUng.cs" />
+    <Compile Include="Models\ThongTinHieuUng3D.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Properties\Settings.settings">
@@ -403,88 +403,88 @@
     </None>
   </ItemGroup>
   <ItemGroup>
-    <EmbeddedResource Include="AboutBox1.resx">
+    <EmbeddedResource Include="Forms\AboutBox1.resx">
       <DependentUpon>AboutBox1.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="ConvertTo3D.resx">
+    <EmbeddedResource Include="Forms\ConvertTo3D.resx">
       <DependentUpon>ConvertTo3D.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmChonLucNet.resx">
+    <EmbeddedResource Include="Forms\FrmChonLucNet.resx">
       <DependentUpon>FrmChonLucNet.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmChuyenFont.resx">
+    <EmbeddedResource Include="Forms\FrmChuyenFont.resx">
       <DependentUpon>FrmChuyenFont.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmColorTable.resx">
+    <EmbeddedResource Include="Forms\FrmColorTable.resx">
       <DependentUpon>FrmColorTable.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmDanhMucTyLe.resx">
+    <EmbeddedResource Include="Forms\FrmDanhMucTyLe.resx">
       <DependentUpon>FrmDanhMucTyLe.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmDatCell.resx">
+    <EmbeddedResource Include="Forms\FrmDatCell.resx">
       <DependentUpon>FrmDatCell.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmDatCellBangLenh.resx">
+    <EmbeddedResource Include="Forms\FrmDatCellBangLenh.resx">
       <DependentUpon>FrmDatCellBangLenh.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmDatKhoGiay.resx">
+    <EmbeddedResource Include="Forms\FrmDatKhoGiay.resx">
       <DependentUpon>FrmDatKhoGiay.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmDatVungTacChien.resx">
+    <EmbeddedResource Include="Forms\FrmDatVungTacChien.resx">
       <DependentUpon>FrmDatVungTacChien.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmDoiMauChoDoiTuong.resx">
+    <EmbeddedResource Include="Forms\FrmDoiMauChoDoiTuong.resx">
       <DependentUpon>FrmDoiMauChoDoiTuong.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmDoiMauChoElement.resx">
+    <EmbeddedResource Include="Forms\FrmDoiMauChoElement.resx">
       <DependentUpon>FrmDoiMauChoElement.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmDSDoiTuongAn.resx">
+    <EmbeddedResource Include="Forms\FrmDSDoiTuongAn.resx">
       <DependentUpon>FrmDSDoiTuongAn.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmGoToFullXY.resx">
+    <EmbeddedResource Include="Forms\FrmGoToFullXY.resx">
       <DependentUpon>FrmGoToFullXY.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmGoToXY.resx">
+    <EmbeddedResource Include="Forms\FrmGoToXY.resx">
       <DependentUpon>FrmGoToXY.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmHieuUng.resx">
+    <EmbeddedResource Include="Forms\FrmHieuUng.resx">
       <DependentUpon>FrmHieuUng.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmKinhTuyenTruc.resx">
+    <EmbeddedResource Include="Forms\FrmKinhTuyenTruc.resx">
       <DependentUpon>FrmKinhTuyenTruc.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmListObjects.resx">
+    <EmbeddedResource Include="Forms\FrmListObjects.resx">
       <DependentUpon>FrmListObjects.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmMain.resx">
+    <EmbeddedResource Include="Forms\FrmMain.resx">
       <DependentUpon>FrmMain.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmProgress.resx">
+    <EmbeddedResource Include="Forms\FrmProgress.resx">
       <DependentUpon>FrmProgress.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmSetColor.resx">
+    <EmbeddedResource Include="Forms\FrmSetColor.resx">
       <DependentUpon>FrmSetColor.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmShowCell.resx">
+    <EmbeddedResource Include="Forms\FrmShowCell.resx">
       <DependentUpon>FrmShowCell.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmShowImage.resx">
+    <EmbeddedResource Include="Forms\FrmShowImage.resx">
       <DependentUpon>FrmShowImage.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmShowKHQS.resx">
+    <EmbeddedResource Include="Forms\FrmShowKHQS.resx">
       <DependentUpon>FrmShowKHQS.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmTabCell.resx">
+    <EmbeddedResource Include="Forms\FrmTabCell.resx">
       <DependentUpon>FrmTabCell.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmThongTinChuyenDoi.resx">
+    <EmbeddedResource Include="Forms\FrmThongTinChuyenDoi.resx">
       <DependentUpon>FrmThongTinChuyenDoi.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmViewCell.resx">
+    <EmbeddedResource Include="Forms\FrmViewCell.resx">
       <DependentUpon>FrmViewCell.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FrmWait.resx">
+    <EmbeddedResource Include="Forms\FrmWait.resx">
       <DependentUpon>FrmWait.cs</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>

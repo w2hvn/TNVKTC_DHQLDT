@@ -64,9 +64,7 @@ namespace TNVKTC_DHQLDT
 					}
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x06000139 RID: 313 RVA: 0x000255AC File Offset: 0x000237AC
@@ -80,9 +78,7 @@ namespace TNVKTC_DHQLDT
 					this.dgr_DS.Rows.RemoveAt(e.RowIndex);
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x0600013A RID: 314 RVA: 0x00002294 File Offset: 0x00000494
@@ -122,9 +118,7 @@ namespace TNVKTC_DHQLDT
 					this.ArrId.Add(Id);
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x0600013D RID: 317 RVA: 0x00025724 File Offset: 0x00023924
@@ -154,9 +148,7 @@ namespace TNVKTC_DHQLDT
 					this.DestroyHandle();
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x040000D5 RID: 213

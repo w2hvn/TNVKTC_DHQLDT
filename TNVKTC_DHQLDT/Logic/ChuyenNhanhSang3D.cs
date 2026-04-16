@@ -139,9 +139,7 @@ namespace TNVKTC_DHQLDT
 								Color color3 = Color.FromArgb((int)red, (int)green, (int)blue);
 								arrayList.Add(new IdAndColorElement(elementEnumerator2.Current.ID, color));
 							}
-							catch
-							{
-							}
+							catch (Exception ex) { Console.WriteLine(ex.Message); }
 						}
 					}
 					num2++;
@@ -219,9 +217,7 @@ namespace TNVKTC_DHQLDT
 									arrayList.Add(new IdAndColorElement(elementByID.ID, color));
 								}
 							}
-							catch
-							{
-							}
+							catch (Exception ex) { Console.WriteLine(ex.Message); }
 						}
 					}
 					num++;
@@ -350,9 +346,7 @@ namespace TNVKTC_DHQLDT
 												masterElement3D.LineWeight = (double)elementByID.LineWeight;
 												masterElement3D.LineStyle = elementByID.LineStyle.Name;
 											}
-											catch
-											{
-											}
+											catch (Exception ex) { Console.WriteLine(ex.Message); }
 											masterElement3D.SlaverElement = new ArrayList();
 											for (int j = 0; j < arrayList3.Count; j++)
 											{
@@ -368,9 +362,7 @@ namespace TNVKTC_DHQLDT
 													slaverElement3D.LineWeight = (double)elementByID2.LineWeight;
 													slaverElement3D.LineStyle = elementByID2.LineStyle.Name;
 												}
-												catch
-												{
-												}
+												catch (Exception ex) { Console.WriteLine(ex.Message); }
 												masterElement3D.SlaverElement.Add(slaverElement3D);
 												num++;
 												frmWait.SetValue(num);
@@ -389,9 +381,7 @@ namespace TNVKTC_DHQLDT
 													slaverElement3D.LineWeight = (double)elementByID2.LineWeight;
 													slaverElement3D.LineStyle = elementByID2.LineStyle.Name;
 												}
-												catch
-												{
-												}
+												catch (Exception ex) { Console.WriteLine(ex.Message); }
 												masterElement3D.SlaverElement.Add(slaverElement3D);
 											}
 											arrayList2.Add(masterElement3D);
@@ -437,9 +427,7 @@ namespace TNVKTC_DHQLDT
 											masterElement3D.LineWeight = (double)elementByID.LineWeight;
 											masterElement3D.LineStyle = elementByID.LineStyle.Name;
 										}
-										catch
-										{
-										}
+										catch (Exception ex) { Console.WriteLine(ex.Message); }
 										if (num4 != 0L)
 										{
 											SlaverElement3D slaverElement3D = new SlaverElement3D();
@@ -454,9 +442,7 @@ namespace TNVKTC_DHQLDT
 												slaverElement3D.LineWeight = (double)elementByID2.LineWeight;
 												slaverElement3D.LineStyle = elementByID2.LineStyle.Name;
 											}
-											catch
-											{
-											}
+											catch (Exception ex) { Console.WriteLine(ex.Message); }
 											masterElement3D.SlaverElement.Add(slaverElement3D);
 										}
 										arrayList2.Add(masterElement3D);
@@ -525,9 +511,7 @@ namespace TNVKTC_DHQLDT
 										masterElement3D.LineWeight = (double)elementByID.LineWeight;
 										masterElement3D.LineStyle = elementByID.LineStyle.Name;
 									}
-									catch
-									{
-									}
+									catch (Exception ex) { Console.WriteLine(ex.Message); }
 									arrayList.RemoveAt(m);
 									masterElement3D.SlaverElement = new ArrayList();
 									for (int j = 0; j < arrayList3.Count; j++)
@@ -546,9 +530,7 @@ namespace TNVKTC_DHQLDT
 											slaverElement3D.LineWeight = (double)elementByID2.LineWeight;
 											slaverElement3D.LineStyle = elementByID2.LineStyle.Name;
 										}
-										catch
-										{
-										}
+										catch (Exception ex) { Console.WriteLine(ex.Message); }
 										masterElement3D.SlaverElement.Add(slaverElement3D);
 										for (int n = 0; n < arrayList.Count; n++)
 										{
@@ -610,9 +592,7 @@ namespace TNVKTC_DHQLDT
 								masterElement3D.LineWeight = (double)elementByID3.LineWeight;
 								masterElement3D.LineStyle = elementByID3.LineStyle.Name;
 							}
-							catch
-							{
-							}
+							catch (Exception ex) { Console.WriteLine(ex.Message); }
 							masterElement3D.SlaverElement = new ArrayList();
 							arrayList2.Add(masterElement3D);
 						}
@@ -741,9 +721,7 @@ namespace TNVKTC_DHQLDT
 												masterElement3D.LineWeight = (double)elementByID.LineWeight;
 												masterElement3D.LineStyle = elementByID.LineStyle.Name;
 											}
-											catch
-											{
-											}
+											catch (Exception ex) { Console.WriteLine(ex.Message); }
 											masterElement3D.SlaverElement = new ArrayList();
 											for (int j = 0; j < arrayList2.Count; j++)
 											{
@@ -759,9 +737,7 @@ namespace TNVKTC_DHQLDT
 													slaverElement3D.LineWeight = (double)elementByID2.LineWeight;
 													slaverElement3D.LineStyle = elementByID2.LineStyle.Name;
 												}
-												catch
-												{
-												}
+												catch (Exception ex) { Console.WriteLine(ex.Message); }
 												masterElement3D.SlaverElement.Add(slaverElement3D);
 												num++;
 												frmWait.SetValue(num);
@@ -780,9 +756,7 @@ namespace TNVKTC_DHQLDT
 													slaverElement3D.LineWeight = (double)elementByID2.LineWeight;
 													slaverElement3D.LineStyle = elementByID2.LineStyle.Name;
 												}
-												catch
-												{
-												}
+												catch (Exception ex) { Console.WriteLine(ex.Message); }
 												masterElement3D.SlaverElement.Add(slaverElement3D);
 											}
 											InfoAllEleme.Add(masterElement3D);
@@ -824,9 +798,7 @@ namespace TNVKTC_DHQLDT
 											masterElement3D.LineWeight = (double)elementByID.LineWeight;
 											masterElement3D.LineStyle = elementByID.LineStyle.Name;
 										}
-										catch
-										{
-										}
+										catch (Exception ex) { Console.WriteLine(ex.Message); }
 										if (num4 != 0L)
 										{
 											SlaverElement3D slaverElement3D = new SlaverElement3D();
@@ -841,9 +813,7 @@ namespace TNVKTC_DHQLDT
 												slaverElement3D.LineWeight = (double)elementByID2.LineWeight;
 												slaverElement3D.LineStyle = elementByID2.LineStyle.Name;
 											}
-											catch
-											{
-											}
+											catch (Exception ex) { Console.WriteLine(ex.Message); }
 											masterElement3D.SlaverElement.Add(slaverElement3D);
 										}
 										InfoAllEleme.Add(masterElement3D);
@@ -912,9 +882,7 @@ namespace TNVKTC_DHQLDT
 										masterElement3D.LineWeight = (double)elementByID.LineWeight;
 										masterElement3D.LineStyle = elementByID.LineStyle.Name;
 									}
-									catch
-									{
-									}
+									catch (Exception ex) { Console.WriteLine(ex.Message); }
 									arrayList.RemoveAt(m);
 									masterElement3D.SlaverElement = new ArrayList();
 									for (int j = 0; j < arrayList2.Count; j++)
@@ -933,9 +901,7 @@ namespace TNVKTC_DHQLDT
 											slaverElement3D.LineWeight = (double)elementByID2.LineWeight;
 											slaverElement3D.LineStyle = elementByID2.LineStyle.Name;
 										}
-										catch
-										{
-										}
+										catch (Exception ex) { Console.WriteLine(ex.Message); }
 										masterElement3D.SlaverElement.Add(slaverElement3D);
 										for (int n = 0; n < arrayList.Count; n++)
 										{
@@ -997,9 +963,7 @@ namespace TNVKTC_DHQLDT
 								masterElement3D.LineWeight = (double)elementByID3.LineWeight;
 								masterElement3D.LineStyle = elementByID3.LineStyle.Name;
 							}
-							catch
-							{
-							}
+							catch (Exception ex) { Console.WriteLine(ex.Message); }
 							masterElement3D.SlaverElement = new ArrayList();
 							InfoAllEleme.Add(masterElement3D);
 						}
@@ -2155,9 +2119,7 @@ namespace TNVKTC_DHQLDT
 						File.Delete(filename);
 					}
 				}
-				catch
-				{
-				}
+				catch (Exception ex) { Console.WriteLine(ex.Message); }
 				using (XmlWriter xmlWriter = XmlWriter.Create(filename))
 				{
 					xmlWriter.WriteStartDocument();
@@ -2303,9 +2265,7 @@ namespace TNVKTC_DHQLDT
 					}
 				}
 			}
-			catch
-			{
-			}
+			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
 		// Token: 0x0600002A RID: 42 RVA: 0x000082E8 File Offset: 0x000064E8
@@ -2952,9 +2912,7 @@ namespace TNVKTC_DHQLDT
 									Color color3 = Color.FromArgb((int)red, (int)green, (int)blue);
 									elemsupdate.Add(new IdAndColorElement((long)arrayList2[k], color));
 								}
-								catch
-								{
-								}
+								catch (Exception ex) { Console.WriteLine(ex.Message); }
 							}
 						}
 					}
@@ -2991,9 +2949,7 @@ namespace TNVKTC_DHQLDT
 							Color color3 = Color.FromArgb((int)red, (int)green, (int)blue);
 							elemsupdate.Add(new IdAndColorElement((long)arrayList[i], color));
 						}
-						catch
-						{
-						}
+						catch (Exception ex) { Console.WriteLine(ex.Message); }
 					}
 					num++;
 					frmWait.SetValue(num);
@@ -3029,9 +2985,7 @@ namespace TNVKTC_DHQLDT
 								Color color3 = Color.FromArgb((int)red, (int)green, (int)blue);
 								elemsupdate.Add(new IdAndColorElement(elementByID.ID, color));
 							}
-							catch
-							{
-							}
+							catch (Exception ex) { Console.WriteLine(ex.Message); }
 						}
 						for (int j = 0; j < ((MasterElement3D)elems[i]).SlaverElement.Count; j++)
 						{
@@ -3061,9 +3015,7 @@ namespace TNVKTC_DHQLDT
 									Color color3 = Color.FromArgb((int)red, (int)green, (int)blue);
 									elemsupdate.Add(new IdAndColorElement(elementByID2.ID, color));
 								}
-								catch
-								{
-								}
+								catch (Exception ex) { Console.WriteLine(ex.Message); }
 							}
 						}
 						elems.RemoveAt(i);
@@ -3108,9 +3060,7 @@ namespace TNVKTC_DHQLDT
 									Color color3 = Color.FromArgb((int)red, (int)green, (int)blue);
 									elemsupdate.Add(new IdAndColorElement(elementByID.ID, color));
 								}
-								catch
-								{
-								}
+								catch (Exception ex) { Console.WriteLine(ex.Message); }
 							}
 							for (int j = 0; j < ((MasterElement3D)elems[i]).SlaverElement.Count; j++)
 							{
@@ -3140,9 +3090,7 @@ namespace TNVKTC_DHQLDT
 										Color color3 = Color.FromArgb((int)red, (int)green, (int)blue);
 										elemsupdate.Add(new IdAndColorElement(elementByID2.ID, color));
 									}
-									catch
-									{
-									}
+									catch (Exception ex) { Console.WriteLine(ex.Message); }
 								}
 							}
 							elems.RemoveAt(i);
@@ -3202,9 +3150,7 @@ namespace TNVKTC_DHQLDT
 								return false;
 							}
 						}
-						catch
-						{
-						}
+						catch (Exception ex) { Console.WriteLine(ex.Message); }
 						result = true;
 					}
 				}
@@ -3234,9 +3180,7 @@ namespace TNVKTC_DHQLDT
 								return false;
 							}
 						}
-						catch
-						{
-						}
+						catch (Exception ex) { Console.WriteLine(ex.Message); }
 						result = true;
 					}
 				}

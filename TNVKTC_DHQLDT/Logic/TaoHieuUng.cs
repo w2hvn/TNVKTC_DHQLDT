@@ -64,9 +64,7 @@ namespace TNVKTC_DHQLDT
 						File.Delete(filename);
 					}
 				}
-				catch
-				{
-				}
+				catch (Exception ex) { Console.WriteLine(ex.Message); }
 				using (XmlWriter xmlWriter = XmlWriter.Create(filename))
 				{
 					xmlWriter.WriteStartDocument();
