@@ -372,24 +372,7 @@ namespace TNVKTC_DHQLDT
 		{
 		}
 
-		private void t_ShowControl_Click(object sender, EventArgs e)
-		{
-			try
-			{
-				if (!StaticObjects.DefineObject.ShowTableSymbol)
-				{
-					StaticObjects.DefineObject.ShowTableSymbol = true;
-				}
-				else
-				{
-					StaticObjects.DefineObject.ShowTableSymbol = false;
-				}
-			}
-			catch (Exception ex)
-			{
-				MessageBox.Show("Xảy ra sự cố: " + ex.Message, "Thông báo lỗi", MessageBoxButtons.OK, MessageBoxIcon.Hand);
-			}
-		}
+	
 
 		private void mnu_UpdateColor_ToProgram_Click(object sender, EventArgs e)
 		{
@@ -2157,11 +2140,7 @@ namespace TNVKTC_DHQLDT
 		{
 		}
 
-		public void TestParen()
-		{
-			MessageBox.Show("Testparen");
-		}
-
+		
 		private void thanhStartToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 		}
@@ -2248,18 +2227,7 @@ namespace TNVKTC_DHQLDT
 
 		private Timer t_ShowTabCell = new Timer();
 
-        private void mnu_ChuyendoiToado_Click(object sender, EventArgs e)
-        {
-            try
-            {
-                new FrmThongTinChuyenDoi().Show(this);
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Xảy ra sự cố: " + ex.Message, "Thông báo lỗi", MessageBoxButtons.OK, MessageBoxIcon.Hand);
-            }
-            
-        }
+     
 
       
     }

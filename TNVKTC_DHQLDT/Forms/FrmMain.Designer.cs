@@ -21,15 +21,10 @@ namespace TNVKTC_DHQLDT
             this.quảnLýToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.mnu_QuanLyMauSac = new System.Windows.Forms.ToolStripMenuItem();
             this.mnu_QuanLyKhuVuTacNghiep = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
             this.thanhStartToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.mnu_HideStart = new System.Windows.Forms.ToolStripMenuItem();
             this.mnu_ShowStart = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
-            this.mnu_DanhSachDoiTuong = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnu_ChuyendoiToado = new System.Windows.Forms.ToolStripMenuItem();
-            this.quảnLýKhuVựcTácNghiệpToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.côngCụToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.mnu_BangTongHopKyHieu = new System.Windows.Forms.ToolStripMenuItem();
             this.mnu_ShowTop = new System.Windows.Forms.ToolStripMenuItem();
@@ -42,16 +37,10 @@ namespace TNVKTC_DHQLDT
             this.mnu_TaoVung = new System.Windows.Forms.ToolStripMenuItem();
             this.mnu_DemMau = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator5 = new System.Windows.Forms.ToolStripSeparator();
-            this.mnu_NhayDenToaDo_RutGon = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnu_NhayDenToaDo_DayDu = new System.Windows.Forms.ToolStripMenuItem();
             this.mnu_XacDinhToaDo = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator17 = new System.Windows.Forms.ToolStripSeparator();
-            this.mnu_NamAnh = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripSeparator18 = new System.Windows.Forms.ToolStripSeparator();
             this.mnu_DatKhoGiay = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator19 = new System.Windows.Forms.ToolStripSeparator();
-            this.mnu_ChuyenSang3D = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripSeparator21 = new System.Windows.Forms.ToolStripSeparator();
             this.mnu_ChuyenFont = new System.Windows.Forms.ToolStripMenuItem();
             this.mnu_HanhDongTacChien = new System.Windows.Forms.ToolStripMenuItem();
             this.mnu_KHTD = new System.Windows.Forms.ToolStripMenuItem();
@@ -127,21 +116,13 @@ namespace TNVKTC_DHQLDT
             this.mnu_CuaMo = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator16 = new System.Windows.Forms.ToolStripSeparator();
             this.mnu_ShowLineStyleControl = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnu_ChuyenBanVeSang3D = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnu_DatDiemChuan = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripSeparator20 = new System.Windows.Forms.ToolStripSeparator();
-            this.mnu_ChuyenSangSKL = new System.Windows.Forms.ToolStripMenuItem();
-            this.chuyểnSangGoogleEarthToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripSeparator22 = new System.Windows.Forms.ToolStripSeparator();
-            this.mnu_CaiDatCheDoChuyenSang3D = new System.Windows.Forms.ToolStripMenuItem();
-            this.trợGiúpToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnu_About = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnu_HDSD = new System.Windows.Forms.ToolStripMenuItem();
-            this.testImageToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
+            this.mnu_DanhSachDoiTuong = new System.Windows.Forms.ToolStripMenuItem();
+            this.quảnLýKhuVựcTácNghiệpToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.mnu_UpdateColor_ToProgram = new System.Windows.Forms.ToolStripMenuItem();
             this.mnu_UpdateColor_ToDataBase = new System.Windows.Forms.ToolStripMenuItem();
             this.MainToolBar = new Bentley.UI.Controls.WinForms.ToolBoxToolStrip();
-            this.t_ShowControl = new System.Windows.Forms.ToolStripButton();
             this.t_DichTa = new System.Windows.Forms.ToolStripComboBox();
             this.t_GiaiDoan = new System.Windows.Forms.ToolStripComboBox();
             this.toolStripSeparator11 = new System.Windows.Forms.ToolStripSeparator();
@@ -162,8 +143,6 @@ namespace TNVKTC_DHQLDT
             this.t_ScaleElement = new System.Windows.Forms.ToolStripButton();
             this.toolStripSeparator15 = new System.Windows.Forms.ToolStripSeparator();
             this.t_DoiMauDoiTuong = new System.Windows.Forms.ToolStripButton();
-            this.toolStripButton1 = new System.Windows.Forms.ToolStripButton();
-            this.toolStripSplitButton1 = new System.Windows.Forms.ToolStripSplitButton();
             this.quảnLýToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.MainMenu.SuspendLayout();
             this.MainToolBar.SuspendLayout();
@@ -176,9 +155,7 @@ namespace TNVKTC_DHQLDT
             this.quảnLýToolStripMenuItem,
             this.côngCụToolStripMenuItem,
             this.mnu_HanhDongTacChien,
-            this.kiểuĐườngQuânSựToolStripMenuItem,
-            this.mnu_ChuyenBanVeSang3D,
-            this.trợGiúpToolStripMenuItem});
+            this.kiểuĐườngQuânSựToolStripMenuItem});
             this.MainMenu.Location = new System.Drawing.Point(0, 0);
             this.MainMenu.Name = "MainMenu";
             this.MainMenu.Size = new System.Drawing.Size(1250, 24);
@@ -190,10 +167,8 @@ namespace TNVKTC_DHQLDT
             this.quảnLýToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.mnu_QuanLyMauSac,
             this.mnu_QuanLyKhuVuTacNghiep,
-             this.mnu_ChuyendoiToado,
-             this.toolStripSeparator1,
-            this.thanhStartToolStripMenuItem,
-             });
+            this.toolStripSeparator1,
+            this.thanhStartToolStripMenuItem});
             this.quảnLýToolStripMenuItem.Name = "quảnLýToolStripMenuItem";
             this.quảnLýToolStripMenuItem.Size = new System.Drawing.Size(60, 20);
             this.quảnLýToolStripMenuItem.Text = "Quản lý";
@@ -211,7 +186,6 @@ namespace TNVKTC_DHQLDT
             this.mnu_QuanLyKhuVuTacNghiep.Size = new System.Drawing.Size(241, 22);
             this.mnu_QuanLyKhuVuTacNghiep.Text = "Quản lý khu vực tác nghiệp";
             this.mnu_QuanLyKhuVuTacNghiep.Click += new System.EventHandler(this.mnu_QuanLyKhuVuTacNghiep_Click);
-          
             // 
             // toolStripSeparator1
             // 
@@ -242,26 +216,6 @@ namespace TNVKTC_DHQLDT
             this.mnu_ShowStart.Text = "Hiện";
             this.mnu_ShowStart.Click += new System.EventHandler(this.mnu_ShowStart_Click);
             // 
-            // toolStripSeparator2
-            // 
-            this.toolStripSeparator2.Name = "toolStripSeparator2";
-            this.toolStripSeparator2.Size = new System.Drawing.Size(238, 6);
-            // 
-            // mnu_DanhSachDoiTuong
-            // 
-            this.mnu_DanhSachDoiTuong.Name = "mnu_DanhSachDoiTuong";
-            this.mnu_DanhSachDoiTuong.Size = new System.Drawing.Size(241, 22);
-            this.mnu_DanhSachDoiTuong.Text = "Bảng danh sách các đối tượng";
-            this.mnu_DanhSachDoiTuong.Click += new System.EventHandler(this.mnu_DanhSachDoiTuong_Click);
-            // 
-            // mnu_ChuyendoiToado
-            // 
-            this.mnu_ChuyendoiToado.Name = "mnu_ChuyendoiToado";
-            this.mnu_ChuyendoiToado.Size = new System.Drawing.Size(241, 22);
-            this.mnu_ChuyendoiToado.Text = "Chuyển đổi tọa độ";
-            this.mnu_ChuyendoiToado.Click += new System.EventHandler(this.mnu_ChuyendoiToado_Click);
-            
-            // 
             // côngCụToolStripMenuItem
             // 
             this.côngCụToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
@@ -272,16 +226,10 @@ namespace TNVKTC_DHQLDT
             this.mnu_TaoVung,
             this.mnu_DemMau,
             this.toolStripSeparator5,
-            this.mnu_NhayDenToaDo_RutGon,
-            this.mnu_NhayDenToaDo_DayDu,
             this.mnu_XacDinhToaDo,
             this.toolStripSeparator17,
-            this.mnu_NamAnh,
-            this.toolStripSeparator18,
             this.mnu_DatKhoGiay,
             this.toolStripSeparator19,
-            this.mnu_ChuyenSang3D,
-            this.toolStripSeparator21,
             this.mnu_ChuyenFont});
             this.côngCụToolStripMenuItem.Name = "côngCụToolStripMenuItem";
             this.côngCụToolStripMenuItem.Size = new System.Drawing.Size(64, 20);
@@ -295,7 +243,7 @@ namespace TNVKTC_DHQLDT
             this.mnu_ShowLeft,
             this.mnu_ShowRight});
             this.mnu_BangTongHopKyHieu.Name = "mnu_BangTongHopKyHieu";
-            this.mnu_BangTongHopKyHieu.Size = new System.Drawing.Size(251, 22);
+            this.mnu_BangTongHopKyHieu.Size = new System.Drawing.Size(218, 22);
             this.mnu_BangTongHopKyHieu.Text = "Bảng tổng hợp các ký hiệu ";
             // 
             // mnu_ShowTop
@@ -329,105 +277,67 @@ namespace TNVKTC_DHQLDT
             // toolStripSeparator3
             // 
             this.toolStripSeparator3.Name = "toolStripSeparator3";
-            this.toolStripSeparator3.Size = new System.Drawing.Size(248, 6);
+            this.toolStripSeparator3.Size = new System.Drawing.Size(215, 6);
             // 
             // mnu_DatKyHieuBangLenh
             // 
             this.mnu_DatKyHieuBangLenh.Name = "mnu_DatKyHieuBangLenh";
-            this.mnu_DatKyHieuBangLenh.Size = new System.Drawing.Size(251, 22);
+            this.mnu_DatKyHieuBangLenh.Size = new System.Drawing.Size(218, 22);
             this.mnu_DatKyHieuBangLenh.Text = "Đặt ký hiệu bằng lệnh";
             this.mnu_DatKyHieuBangLenh.Click += new System.EventHandler(this.mnu_DatKyHieuBangLenh_Click);
             // 
             // toolStripSeparator4
             // 
             this.toolStripSeparator4.Name = "toolStripSeparator4";
-            this.toolStripSeparator4.Size = new System.Drawing.Size(248, 6);
+            this.toolStripSeparator4.Size = new System.Drawing.Size(215, 6);
             // 
             // mnu_TaoVung
             // 
             this.mnu_TaoVung.Name = "mnu_TaoVung";
-            this.mnu_TaoVung.Size = new System.Drawing.Size(251, 22);
+            this.mnu_TaoVung.Size = new System.Drawing.Size(218, 22);
             this.mnu_TaoVung.Text = "Tạo vùng cho đối tượng";
             this.mnu_TaoVung.Click += new System.EventHandler(this.mnu_TaoVung_Click);
             // 
             // mnu_DemMau
             // 
             this.mnu_DemMau.Name = "mnu_DemMau";
-            this.mnu_DemMau.Size = new System.Drawing.Size(251, 22);
+            this.mnu_DemMau.Size = new System.Drawing.Size(218, 22);
             this.mnu_DemMau.Text = "Đệm màu cho đối tượng";
             this.mnu_DemMau.Click += new System.EventHandler(this.mnu_DemMau_Click);
             // 
             // toolStripSeparator5
             // 
             this.toolStripSeparator5.Name = "toolStripSeparator5";
-            this.toolStripSeparator5.Size = new System.Drawing.Size(248, 6);
-            // 
-            // mnu_NhayDenToaDo_RutGon
-            // 
-            this.mnu_NhayDenToaDo_RutGon.Name = "mnu_NhayDenToaDo_RutGon";
-            this.mnu_NhayDenToaDo_RutGon.Size = new System.Drawing.Size(251, 22);
-            this.mnu_NhayDenToaDo_RutGon.Text = "Nhảy đến tọa độ (Tọa độ rút gọn)";
-            this.mnu_NhayDenToaDo_RutGon.Click += new System.EventHandler(this.mnu_NhayDenToaDo_RutGon_Click);
-            // 
-            // mnu_NhayDenToaDo_DayDu
-            // 
-            this.mnu_NhayDenToaDo_DayDu.Name = "mnu_NhayDenToaDo_DayDu";
-            this.mnu_NhayDenToaDo_DayDu.Size = new System.Drawing.Size(251, 22);
-            this.mnu_NhayDenToaDo_DayDu.Text = "Nhảy đến tọa độ (Tọa độ đầy đủ)";
-            this.mnu_NhayDenToaDo_DayDu.Click += new System.EventHandler(this.mnu_NhayDenToaDo_DayDu_Click);
+            this.toolStripSeparator5.Size = new System.Drawing.Size(215, 6);
             // 
             // mnu_XacDinhToaDo
             // 
             this.mnu_XacDinhToaDo.Name = "mnu_XacDinhToaDo";
-            this.mnu_XacDinhToaDo.Size = new System.Drawing.Size(251, 22);
+            this.mnu_XacDinhToaDo.Size = new System.Drawing.Size(218, 22);
             this.mnu_XacDinhToaDo.Text = "Xác định tọa độ";
             this.mnu_XacDinhToaDo.Click += new System.EventHandler(this.mnu_XacDinhToaDo_Click);
             // 
             // toolStripSeparator17
             // 
             this.toolStripSeparator17.Name = "toolStripSeparator17";
-            this.toolStripSeparator17.Size = new System.Drawing.Size(248, 6);
-            // 
-            // mnu_NamAnh
-            // 
-            this.mnu_NamAnh.Name = "mnu_NamAnh";
-            this.mnu_NamAnh.Size = new System.Drawing.Size(251, 22);
-            this.mnu_NamAnh.Text = "Nắn ảnh";
-            this.mnu_NamAnh.Click += new System.EventHandler(this.mnu_NamAnh_Click);
-            // 
-            // toolStripSeparator18
-            // 
-            this.toolStripSeparator18.Name = "toolStripSeparator18";
-            this.toolStripSeparator18.Size = new System.Drawing.Size(248, 6);
+            this.toolStripSeparator17.Size = new System.Drawing.Size(215, 6);
             // 
             // mnu_DatKhoGiay
             // 
             this.mnu_DatKhoGiay.Name = "mnu_DatKhoGiay";
-            this.mnu_DatKhoGiay.Size = new System.Drawing.Size(251, 22);
+            this.mnu_DatKhoGiay.Size = new System.Drawing.Size(218, 22);
             this.mnu_DatKhoGiay.Text = "Đặt khổ giấy";
             this.mnu_DatKhoGiay.Click += new System.EventHandler(this.mnu_DatKhoGiay_Click);
             // 
             // toolStripSeparator19
             // 
             this.toolStripSeparator19.Name = "toolStripSeparator19";
-            this.toolStripSeparator19.Size = new System.Drawing.Size(248, 6);
-            // 
-            // mnu_ChuyenSang3D
-            // 
-            this.mnu_ChuyenSang3D.Name = "mnu_ChuyenSang3D";
-            this.mnu_ChuyenSang3D.Size = new System.Drawing.Size(251, 22);
-            this.mnu_ChuyenSang3D.Text = "Chuyển sang 3D";
-            this.mnu_ChuyenSang3D.Click += new System.EventHandler(this.mnu_ChuyenSang3D_Click);
-            // 
-            // toolStripSeparator21
-            // 
-            this.toolStripSeparator21.Name = "toolStripSeparator21";
-            this.toolStripSeparator21.Size = new System.Drawing.Size(248, 6);
+            this.toolStripSeparator19.Size = new System.Drawing.Size(215, 6);
             // 
             // mnu_ChuyenFont
             // 
             this.mnu_ChuyenFont.Name = "mnu_ChuyenFont";
-            this.mnu_ChuyenFont.Size = new System.Drawing.Size(251, 22);
+            this.mnu_ChuyenFont.Size = new System.Drawing.Size(218, 22);
             this.mnu_ChuyenFont.Text = "Chuyển Font";
             this.mnu_ChuyenFont.Click += new System.EventHandler(this.mnu_ChuyenFont_Click);
             // 
@@ -1009,85 +919,27 @@ namespace TNVKTC_DHQLDT
             this.mnu_ShowLineStyleControl.Text = "Hiển thị bảng điều khiển kiểu đường quân sự";
             this.mnu_ShowLineStyleControl.Click += new System.EventHandler(this.mnu_ShowLineStyleControl_Click);
             // 
-            // mnu_ChuyenBanVeSang3D
+            // toolStripMenuItem1
             // 
-            this.mnu_ChuyenBanVeSang3D.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.mnu_DatDiemChuan,
-            this.toolStripSeparator20,
-            this.mnu_ChuyenSangSKL,
-            this.chuyểnSangGoogleEarthToolStripMenuItem,
-            this.toolStripSeparator22,
-            this.mnu_CaiDatCheDoChuyenSang3D});
-            this.mnu_ChuyenBanVeSang3D.Name = "mnu_ChuyenBanVeSang3D";
-            this.mnu_ChuyenBanVeSang3D.Size = new System.Drawing.Size(143, 20);
-            this.mnu_ChuyenBanVeSang3D.Text = "Chuyển bản vẽ sang 3D";
+            this.toolStripMenuItem1.Name = "toolStripMenuItem1";
+            this.toolStripMenuItem1.Size = new System.Drawing.Size(32, 19);
             // 
-            // mnu_DatDiemChuan
+            // toolStripSeparator2
             // 
-            this.mnu_DatDiemChuan.Name = "mnu_DatDiemChuan";
-            this.mnu_DatDiemChuan.Size = new System.Drawing.Size(237, 22);
-            this.mnu_DatDiemChuan.Text = "Đặt các điểm chuẩn";
-            this.mnu_DatDiemChuan.Click += new System.EventHandler(this.mnu_DatDiemChuan_Click);
+            this.toolStripSeparator2.Name = "toolStripSeparator2";
+            this.toolStripSeparator2.Size = new System.Drawing.Size(238, 6);
             // 
-            // toolStripSeparator20
+            // mnu_DanhSachDoiTuong
             // 
-            this.toolStripSeparator20.Name = "toolStripSeparator20";
-            this.toolStripSeparator20.Size = new System.Drawing.Size(234, 6);
+            this.mnu_DanhSachDoiTuong.Name = "mnu_DanhSachDoiTuong";
+            this.mnu_DanhSachDoiTuong.Size = new System.Drawing.Size(241, 22);
+            this.mnu_DanhSachDoiTuong.Text = "Bảng danh sách các đối tượng";
+            this.mnu_DanhSachDoiTuong.Click += new System.EventHandler(this.mnu_DanhSachDoiTuong_Click);
             // 
-            // mnu_ChuyenSangSKL
+            // quảnLýKhuVựcTácNghiệpToolStripMenuItem
             // 
-            this.mnu_ChuyenSangSKL.Name = "mnu_ChuyenSangSKL";
-            this.mnu_ChuyenSangSKL.Size = new System.Drawing.Size(237, 22);
-            this.mnu_ChuyenSangSKL.Text = "Chuyển sang SkyLine";
-            this.mnu_ChuyenSangSKL.Click += new System.EventHandler(this.mnu_ChuyenSangSKL_Click);
-            // 
-            // chuyểnSangGoogleEarthToolStripMenuItem
-            // 
-            this.chuyểnSangGoogleEarthToolStripMenuItem.Name = "chuyểnSangGoogleEarthToolStripMenuItem";
-            this.chuyểnSangGoogleEarthToolStripMenuItem.Size = new System.Drawing.Size(237, 22);
-            this.chuyểnSangGoogleEarthToolStripMenuItem.Text = "Chuyển sang GoogleEarth";
-            this.chuyểnSangGoogleEarthToolStripMenuItem.Visible = false;
-            // 
-            // toolStripSeparator22
-            // 
-            this.toolStripSeparator22.Name = "toolStripSeparator22";
-            this.toolStripSeparator22.Size = new System.Drawing.Size(234, 6);
-            // 
-            // mnu_CaiDatCheDoChuyenSang3D
-            // 
-            this.mnu_CaiDatCheDoChuyenSang3D.Name = "mnu_CaiDatCheDoChuyenSang3D";
-            this.mnu_CaiDatCheDoChuyenSang3D.Size = new System.Drawing.Size(237, 22);
-            this.mnu_CaiDatCheDoChuyenSang3D.Text = "Cài đặt chế độ chuyển sang 3D";
-            // 
-            // trợGiúpToolStripMenuItem
-            // 
-            this.trợGiúpToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.mnu_About,
-            this.mnu_HDSD,
-            this.testImageToolStripMenuItem});
-            this.trợGiúpToolStripMenuItem.Name = "trợGiúpToolStripMenuItem";
-            this.trợGiúpToolStripMenuItem.Size = new System.Drawing.Size(62, 20);
-            this.trợGiúpToolStripMenuItem.Text = "Trợ giúp";
-            // 
-            // mnu_About
-            // 
-            this.mnu_About.Name = "mnu_About";
-            this.mnu_About.Size = new System.Drawing.Size(181, 22);
-            this.mnu_About.Text = "Về chương trình này";
-            this.mnu_About.Click += new System.EventHandler(this.mnu_About_Click);
-            // 
-            // mnu_HDSD
-            // 
-            this.mnu_HDSD.Name = "mnu_HDSD";
-            this.mnu_HDSD.Size = new System.Drawing.Size(181, 22);
-            this.mnu_HDSD.Text = "Hướng dẫn sử dụng";
-            // 
-            // testImageToolStripMenuItem
-            // 
-            this.testImageToolStripMenuItem.Name = "testImageToolStripMenuItem";
-            this.testImageToolStripMenuItem.Size = new System.Drawing.Size(181, 22);
-            this.testImageToolStripMenuItem.Text = "Test Image";
-            this.testImageToolStripMenuItem.Click += new System.EventHandler(this.testImageToolStripMenuItem_Click);
+            this.quảnLýKhuVựcTácNghiệpToolStripMenuItem.Name = "quảnLýKhuVựcTácNghiệpToolStripMenuItem";
+            this.quảnLýKhuVựcTácNghiệpToolStripMenuItem.Size = new System.Drawing.Size(32, 19);
             // 
             // mnu_UpdateColor_ToProgram
             // 
@@ -1108,7 +960,6 @@ namespace TNVKTC_DHQLDT
             this.MainToolBar.AllowClickThrough = true;
             this.MainToolBar.GripStyle = System.Windows.Forms.ToolStripGripStyle.Hidden;
             this.MainToolBar.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.t_ShowControl,
             this.t_DichTa,
             this.t_GiaiDoan,
             this.toolStripSeparator11,
@@ -1128,25 +979,13 @@ namespace TNVKTC_DHQLDT
             this.t_MoveElement,
             this.t_ScaleElement,
             this.toolStripSeparator15,
-            this.t_DoiMauDoiTuong,
-            this.toolStripButton1,
-            this.toolStripSplitButton1});
+            this.t_DoiMauDoiTuong});
             this.MainToolBar.Location = new System.Drawing.Point(0, 24);
             this.MainToolBar.Name = "MainToolBar";
             this.MainToolBar.Padding = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.MainToolBar.Size = new System.Drawing.Size(1250, 41);
             this.MainToolBar.TabIndex = 2;
             this.MainToolBar.Text = "toolBoxToolStrip1";
-            // 
-            // t_ShowControl
-            // 
-            this.t_ShowControl.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.t_ShowControl.Image = ((System.Drawing.Image)(resources.GetObject("t_ShowControl.Image")));
-            this.t_ShowControl.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.t_ShowControl.Name = "t_ShowControl";
-            this.t_ShowControl.Size = new System.Drawing.Size(23, 38);
-            this.t_ShowControl.Text = "Ẩn/Hiện bảng ký hiệu quân sự";
-            this.t_ShowControl.Click += new System.EventHandler(this.t_ShowControl_Click);
             // 
             // t_DichTa
             // 
@@ -1345,26 +1184,8 @@ namespace TNVKTC_DHQLDT
             this.t_DoiMauDoiTuong.ImageTransparentColor = System.Drawing.Color.Magenta;
             this.t_DoiMauDoiTuong.Name = "t_DoiMauDoiTuong";
             this.t_DoiMauDoiTuong.Size = new System.Drawing.Size(38, 38);
-            this.t_DoiMauDoiTuong.Text = "Đổi mày cho đối tượng";
+            this.t_DoiMauDoiTuong.Text = "Đổi màu cho đối tượng";
             this.t_DoiMauDoiTuong.Click += new System.EventHandler(this.t_DoiMauDoiTuong_Click);
-            // 
-            // toolStripButton1
-            // 
-            this.toolStripButton1.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.toolStripButton1.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton1.Image")));
-            this.toolStripButton1.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton1.Name = "toolStripButton1";
-            this.toolStripButton1.Size = new System.Drawing.Size(23, 38);
-            this.toolStripButton1.Text = "toolStripButton1";
-            // 
-            // toolStripSplitButton1
-            // 
-            this.toolStripSplitButton1.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.toolStripSplitButton1.Image = ((System.Drawing.Image)(resources.GetObject("toolStripSplitButton1.Image")));
-            this.toolStripSplitButton1.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripSplitButton1.Name = "toolStripSplitButton1";
-            this.toolStripSplitButton1.Size = new System.Drawing.Size(32, 38);
-            this.toolStripSplitButton1.Text = "toolStripSplitButton1";
             // 
             // quảnLýToolStripMenuItem1
             // 
@@ -1403,8 +1224,6 @@ namespace TNVKTC_DHQLDT
 
 		private global::Bentley.UI.Controls.WinForms.ToolBoxToolStrip MainToolBar;
 
-		private global::System.Windows.Forms.ToolStripButton t_ShowControl;
-
 		private global::System.Windows.Forms.ToolStripComboBox t_DichTa;
 
 		private global::System.Windows.Forms.ToolStripComboBox t_GiaiDoan;
@@ -1440,10 +1259,6 @@ namespace TNVKTC_DHQLDT
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_DemMau;
 
 		private global::System.Windows.Forms.ToolStripSeparator toolStripSeparator5;
-
-		private global::System.Windows.Forms.ToolStripMenuItem mnu_NhayDenToaDo_RutGon;
-
-		private global::System.Windows.Forms.ToolStripMenuItem mnu_NhayDenToaDo_DayDu;
 
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_XacDinhToaDo;
 
@@ -1637,56 +1452,21 @@ namespace TNVKTC_DHQLDT
 
 		private global::System.Windows.Forms.ToolStripSeparator toolStripSeparator15;
 
-		private global::System.Windows.Forms.ToolStripMenuItem trợGiúpToolStripMenuItem;
-
-		private global::System.Windows.Forms.ToolStripMenuItem mnu_About;
-
-		private global::System.Windows.Forms.ToolStripMenuItem mnu_HDSD;
-
 		private global::System.Windows.Forms.ToolStripSeparator toolStripSeparator16;
 
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_ShowLineStyleControl;
 
-		private global::System.Windows.Forms.ToolStripMenuItem testImageToolStripMenuItem;
-
 		private global::System.Windows.Forms.ToolStripSeparator toolStripSeparator17;
-
-		private global::System.Windows.Forms.ToolStripMenuItem mnu_NamAnh;
-
-		private global::System.Windows.Forms.ToolStripSeparator toolStripSeparator18;
 
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_DatKhoGiay;
 
 		private global::System.Windows.Forms.ToolStripSeparator toolStripSeparator19;
 
-		private global::System.Windows.Forms.ToolStripMenuItem mnu_ChuyenSang3D;
-
-		private global::System.Windows.Forms.ToolStripMenuItem mnu_ChuyenBanVeSang3D;
-
-		private global::System.Windows.Forms.ToolStripMenuItem mnu_ChuyenSangSKL;
-
-		private global::System.Windows.Forms.ToolStripMenuItem chuyểnSangGoogleEarthToolStripMenuItem;
-
-		private global::System.Windows.Forms.ToolStripSeparator toolStripSeparator20;
-
-		private global::System.Windows.Forms.ToolStripMenuItem mnu_DatDiemChuan;
-
 		private global::System.Windows.Forms.ToolStripButton toolStripButton_LoaiBoDiemThua;
-
-		private global::System.Windows.Forms.ToolStripSeparator toolStripSeparator21;
 
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_ChuyenFont;
 
-		private global::System.Windows.Forms.ToolStripSeparator toolStripSeparator22;
-
-		private global::System.Windows.Forms.ToolStripMenuItem mnu_CaiDatCheDoChuyenSang3D;
-
 		private global::System.Windows.Forms.ToolStripButton t_DoiMauDoiTuong;
-
-		private global::System.Windows.Forms.ToolStripButton toolStripButton1;
-
-		private global::System.Windows.Forms.ToolStripSplitButton toolStripSplitButton1;
-        private System.Windows.Forms.ToolStripMenuItem mnu_ChuyendoiToado;
         private System.Windows.Forms.ToolStripMenuItem quảnLýKhuVựcTácNghiệpToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem quảnLýToolStripMenuItem1;
     }
