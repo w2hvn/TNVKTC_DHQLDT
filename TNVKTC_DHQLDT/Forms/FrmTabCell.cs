@@ -10,10 +10,8 @@ using TaoVungVaDemMau;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000020 RID: 32
 	public partial class FrmTabCell : Form
 	{
-		// Token: 0x06000226 RID: 550 RVA: 0x00034F58 File Offset: 0x00033158
 		public void TabToolsInit()
 		{
 			try
@@ -36,7 +34,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000227 RID: 551 RVA: 0x00035058 File Offset: 0x00033258
 		public void Init()
 		{
 			try
@@ -309,7 +306,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000228 RID: 552 RVA: 0x00036260 File Offset: 0x00034460
 		public FrmTabCell()
 		{
 			try
@@ -323,7 +319,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000229 RID: 553 RVA: 0x0003657C File Offset: 0x0003477C
 		public FrmTabCell(int _state, int _width, int _height, int _top, int _IconWidth, int _IconHeight)
 		{
 			try
@@ -344,7 +339,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600022A RID: 554 RVA: 0x000368DC File Offset: 0x00034ADC
 		private void RowAndCollumCount(ListView lv, ref int hang, ref int cot)
 		{
 			try
@@ -383,7 +377,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600022B RID: 555 RVA: 0x00036A14 File Offset: 0x00034C14
 		private int RowCount(ListView lv)
 		{
 			int result;
@@ -416,7 +409,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600022C RID: 556 RVA: 0x00036B04 File Offset: 0x00034D04
 		private int CollumCount(ListView lv)
 		{
 			int result;
@@ -449,7 +441,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600022D RID: 557 RVA: 0x00036BE4 File Offset: 0x00034DE4
 		private int GetHeaderCount()
 		{
 			int result;
@@ -551,7 +542,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600022E RID: 558 RVA: 0x00036FE8 File Offset: 0x000351E8
 		private void Tab_Main_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -782,7 +772,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600022F RID: 559 RVA: 0x00037A98 File Offset: 0x00035C98
 		private void lv_TBTTHL_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -805,7 +794,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000230 RID: 560 RVA: 0x00037B5C File Offset: 0x00035D5C
 		private void lv_CHCN_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -828,7 +816,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000231 RID: 561 RVA: 0x00037C20 File Offset: 0x00035E20
 		private void lv_QY_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -851,7 +838,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000232 RID: 562 RVA: 0x00037CE4 File Offset: 0x00035EE4
 		private void lv_KT_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -874,7 +860,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000233 RID: 563 RVA: 0x00037DA8 File Offset: 0x00035FA8
 		private void lv_HC_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -897,7 +882,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000234 RID: 564 RVA: 0x00037E6C File Offset: 0x0003606C
 		private void lv_BLLD_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -920,7 +904,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000235 RID: 565 RVA: 0x00037F30 File Offset: 0x00036130
 		private void lv_BDBP_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -943,7 +926,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000236 RID: 566 RVA: 0x00037FF4 File Offset: 0x000361F4
 		private void lv_DBDV_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -966,7 +948,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000237 RID: 567 RVA: 0x000380B8 File Offset: 0x000362B8
 		private void lv_QSDP_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -989,7 +970,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000238 RID: 568 RVA: 0x0003817C File Offset: 0x0003637C
 		private void lv_HQ_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1012,7 +992,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000239 RID: 569 RVA: 0x00038240 File Offset: 0x00036440
 		private void lv_HH_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1035,7 +1014,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600023A RID: 570 RVA: 0x00038304 File Offset: 0x00036504
 		private void lv_CB_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1058,7 +1036,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600023B RID: 571 RVA: 0x000383C8 File Offset: 0x000365C8
 		private void lv_TCDT_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1081,7 +1058,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600023C RID: 572 RVA: 0x0003848C File Offset: 0x0003668C
 		private void lv_TT_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1104,7 +1080,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600023D RID: 573 RVA: 0x00038550 File Offset: 0x00036750
 		private void lv_DC_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1127,7 +1102,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600023E RID: 574 RVA: 0x00038614 File Offset: 0x00036814
 		private void lv_TSQB_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1150,7 +1124,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600023F RID: 575 RVA: 0x000386D8 File Offset: 0x000368D8
 		private void lv_KQ_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1173,7 +1146,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000240 RID: 576 RVA: 0x0003879C File Offset: 0x0003699C
 		private void lv_PK_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1196,7 +1168,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000241 RID: 577 RVA: 0x00038860 File Offset: 0x00036A60
 		private void lv_PB_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1219,7 +1190,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000242 RID: 578 RVA: 0x00038924 File Offset: 0x00036B24
 		private void lv_TTG_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1242,7 +1212,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000243 RID: 579 RVA: 0x000389E8 File Offset: 0x00036BE8
 		private void lv_BB_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1265,7 +1234,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000244 RID: 580 RVA: 0x00038AAC File Offset: 0x00036CAC
 		private void lv_SCHPS_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1288,7 +1256,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000245 RID: 581 RVA: 0x00038B70 File Offset: 0x00036D70
 		private void lv_SCHPT_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1311,7 +1278,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000246 RID: 582 RVA: 0x00038C34 File Offset: 0x00036E34
 		private void lv_CoBC_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1334,7 +1300,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000247 RID: 583 RVA: 0x00038CF8 File Offset: 0x00036EF8
 		private void lv_CoDich_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1357,7 +1322,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000248 RID: 584 RVA: 0x00038DBC File Offset: 0x00036FBC
 		private void lv_CoTa_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1380,7 +1344,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000249 RID: 585 RVA: 0x00038E80 File Offset: 0x00037080
 		private void lv_HDTC_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1403,7 +1366,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600024A RID: 586 RVA: 0x00038F44 File Offset: 0x00037144
 		private void lv_KHQSTD_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1426,7 +1388,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600024B RID: 587 RVA: 0x00039008 File Offset: 0x00037208
 		private void lv_CongCu_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -1449,7 +1410,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600024C RID: 588 RVA: 0x000390CC File Offset: 0x000372CC
 		private void SelectedTools(CellInfo elem)
 		{
 			try
@@ -1491,7 +1451,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600024D RID: 589 RVA: 0x000391BC File Offset: 0x000373BC
 		private void CellSelected(CellInfo elem)
 		{
 			try
@@ -1525,20 +1484,17 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600024E RID: 590 RVA: 0x00002495 File Offset: 0x00000695
 		public void CloseForm()
 		{
 			this.show = false;
 			base.Dispose();
 		}
 
-		// Token: 0x0600024F RID: 591 RVA: 0x000024A6 File Offset: 0x000006A6
 		private void FrmTabCell_Load(object sender, EventArgs e)
 		{
 			this.show = true;
 		}
 
-		// Token: 0x06000250 RID: 592 RVA: 0x000392F8 File Offset: 0x000374F8
 		public void ShowForm()
 		{
 			try
@@ -1589,7 +1545,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000251 RID: 593 RVA: 0x000394F0 File Offset: 0x000376F0
 		private void TaoToolTip()
 		{
 			try
@@ -1657,252 +1612,178 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000252 RID: 594 RVA: 0x000024B0 File Offset: 0x000006B0
 		private void mnu_ShowTop_Click(object sender, EventArgs e)
 		{
 			this.state = 1;
 			this.ShowForm();
 		}
 
-		// Token: 0x06000253 RID: 595 RVA: 0x000024C1 File Offset: 0x000006C1
 		private void mnu_ShowButtom_Click(object sender, EventArgs e)
 		{
 			this.state = 4;
 			this.ShowForm();
 		}
 
-		// Token: 0x06000254 RID: 596 RVA: 0x000024D2 File Offset: 0x000006D2
 		private void mnu_ShowLeft_Click(object sender, EventArgs e)
 		{
 			this.state = 2;
 			this.ShowForm();
 		}
 
-		// Token: 0x06000255 RID: 597 RVA: 0x000024E3 File Offset: 0x000006E3
 		private void mnu_ShowRight_Click(object sender, EventArgs e)
 		{
 			this.state = 3;
 			this.ShowForm();
 		}
 
-		// Token: 0x06000256 RID: 598 RVA: 0x000024F4 File Offset: 0x000006F4
 		private void mnu_Hide_Click(object sender, EventArgs e)
 		{
 			base.Hide();
 			this.show = false;
 		}
 
-		// Token: 0x06000259 RID: 601 RVA: 0x00002069 File Offset: 0x00000269
 		private void FrmTabCell_FormClosed(object sender, FormClosedEventArgs e)
 		{
 		}
 
-		// Token: 0x0600025A RID: 602 RVA: 0x00002505 File Offset: 0x00000705
 		private void FrmTabCell_FormClosing(object sender, FormClosingEventArgs e)
 		{
 			e.Cancel = true;
 			this.show = false;
 		}
 
-		// Token: 0x040001D7 RID: 471
 		public int width = 0;
 
-		// Token: 0x040001D8 RID: 472
 		public int height = 0;
 
-		// Token: 0x040001D9 RID: 473
 		public int top = 0;
 
-		// Token: 0x040001DA RID: 474
 		public int state = 0;
 
-		// Token: 0x040001DB RID: 475
 		public bool show = false;
 
-		// Token: 0x040001DC RID: 476
 		public int buttom = 0;
 
-		// Token: 0x040001DD RID: 477
 		public int IconWidth = 30;
 
-		// Token: 0x040001DE RID: 478
 		public int IconHeight = 30;
 
-		// Token: 0x040001DF RID: 479
 		private ListView lv_CongCu = new ListView();
 
-		// Token: 0x040001E0 RID: 480
 		private ImageList im_CongCu = new ImageList();
 
-		// Token: 0x040001E1 RID: 481
 		private ListView lv_KHQSTD = new ListView();
 
-		// Token: 0x040001E2 RID: 482
 		private ImageList im_KHQSTD = new ImageList();
 
-		// Token: 0x040001E3 RID: 483
 		private ListView lv_HDTC = new ListView();
 
-		// Token: 0x040001E4 RID: 484
 		private ImageList im_HDTC = new ImageList();
 
-		// Token: 0x040001E5 RID: 485
 		private ListView lv_CoTa = new ListView();
 
-		// Token: 0x040001E6 RID: 486
 		private ImageList im_CoTa = new ImageList();
 
-		// Token: 0x040001E7 RID: 487
 		private ImageList im_CoDich = new ImageList();
 
-		// Token: 0x040001E8 RID: 488
 		private ListView lv_CoDich = new ListView();
 
-		// Token: 0x040001E9 RID: 489
 		private ListView lv_CoBC = new ListView();
 
-		// Token: 0x040001EA RID: 490
 		private ImageList im_CoBC = new ImageList();
 
-		// Token: 0x040001EB RID: 491
 		private ListView lv_SCHPT = new ListView();
 
-		// Token: 0x040001EC RID: 492
 		private ImageList im_SCHPT = new ImageList();
 
-		// Token: 0x040001ED RID: 493
 		private ListView lv_SCHPS = new ListView();
 
-		// Token: 0x040001EE RID: 494
 		private ImageList im_SCHPS = new ImageList();
 
-		// Token: 0x040001EF RID: 495
 		private ListView lv_BB = new ListView();
 
-		// Token: 0x040001F0 RID: 496
 		private ImageList im_BB = new ImageList();
 
-		// Token: 0x040001F1 RID: 497
 		private ListView lv_TTG = new ListView();
 
-		// Token: 0x040001F2 RID: 498
 		private ImageList im_TTG = new ImageList();
 
-		// Token: 0x040001F3 RID: 499
 		private ListView lv_PB = new ListView();
 
-		// Token: 0x040001F4 RID: 500
 		private ImageList im_PB = new ImageList();
 
-		// Token: 0x040001F5 RID: 501
 		private ListView lv_PK = new ListView();
 
-		// Token: 0x040001F6 RID: 502
 		private ImageList im_PK = new ImageList();
 
-		// Token: 0x040001F7 RID: 503
 		private ListView lv_KQ = new ListView();
 
-		// Token: 0x040001F8 RID: 504
 		private ImageList im_KQ = new ImageList();
 
-		// Token: 0x040001F9 RID: 505
 		private ListView lv_TSQB = new ListView();
 
-		// Token: 0x040001FA RID: 506
 		private ImageList im_TSQB = new ImageList();
 
-		// Token: 0x040001FB RID: 507
 		private ListView lv_DC = new ListView();
 
-		// Token: 0x040001FC RID: 508
 		private ImageList im_DC = new ImageList();
 
-		// Token: 0x040001FD RID: 509
 		private ListView lv_TT = new ListView();
 
-		// Token: 0x040001FE RID: 510
 		private ImageList im_TT = new ImageList();
 
-		// Token: 0x040001FF RID: 511
 		private ListView lv_TCDT = new ListView();
 
-		// Token: 0x04000200 RID: 512
 		private ImageList im_TCDT = new ImageList();
 
-		// Token: 0x04000201 RID: 513
 		private ListView lv_CB = new ListView();
 
-		// Token: 0x04000202 RID: 514
 		private ImageList im_CB = new ImageList();
 
-		// Token: 0x04000203 RID: 515
 		private ListView lv_HH = new ListView();
 
-		// Token: 0x04000204 RID: 516
 		private ImageList im_HH = new ImageList();
 
-		// Token: 0x04000205 RID: 517
 		private ListView lv_HQ = new ListView();
 
-		// Token: 0x04000206 RID: 518
 		private ImageList im_HQ = new ImageList();
 
-		// Token: 0x04000207 RID: 519
 		private ListView lv_QSDP = new ListView();
 
-		// Token: 0x04000208 RID: 520
 		private ImageList im_QSDP = new ImageList();
 
-		// Token: 0x04000209 RID: 521
 		private ListView lv_DBDV = new ListView();
 
-		// Token: 0x0400020A RID: 522
 		private ImageList im_DBDV = new ImageList();
 
-		// Token: 0x0400020B RID: 523
 		private ListView lv_BDBP = new ListView();
 
-		// Token: 0x0400020C RID: 524
 		private ImageList im_BDBP = new ImageList();
 
-		// Token: 0x0400020D RID: 525
 		private ListView lv_BLLD = new ListView();
 
-		// Token: 0x0400020E RID: 526
 		private ImageList im_BLLD = new ImageList();
 
-		// Token: 0x0400020F RID: 527
 		private ListView lv_HC = new ListView();
 
-		// Token: 0x04000210 RID: 528
 		private ImageList im_HC = new ImageList();
 
-		// Token: 0x04000211 RID: 529
 		private ListView lv_KT = new ListView();
 
-		// Token: 0x04000212 RID: 530
 		private ImageList im_KT = new ImageList();
 
-		// Token: 0x04000213 RID: 531
 		private ListView lv_QY = new ListView();
 
-		// Token: 0x04000214 RID: 532
 		private ImageList im_QY = new ImageList();
 
-		// Token: 0x04000215 RID: 533
 		private ListView lv_CHCN = new ListView();
 
-		// Token: 0x04000216 RID: 534
 		private ImageList im_CHCN = new ImageList();
 
-		// Token: 0x04000217 RID: 535
 		private ListView lv_TBTTHL = new ListView();
 
-		// Token: 0x04000218 RID: 536
 		private ImageList im_TBTTHL = new ImageList();
 
-		// Token: 0x04000219 RID: 537
 		private TabPage t_Tools;
 	}
 }

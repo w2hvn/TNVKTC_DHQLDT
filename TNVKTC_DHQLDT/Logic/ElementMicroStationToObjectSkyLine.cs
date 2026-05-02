@@ -15,10 +15,8 @@ using TerraExplorerX;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000008 RID: 8
 	internal class ElementMicroStationToObjectSkyLine
 	{
-		// Token: 0x060000A8 RID: 168 RVA: 0x00016B1C File Offset: 0x00014D1C
 		public ElementMicroStationToObjectSkyLine()
 		{
 			this.ArrDiemChuanMicro = null;
@@ -27,7 +25,6 @@ namespace TNVKTC_DHQLDT
 			this.ArrPhienHieu = null;
 		}
 
-		// Token: 0x060000A9 RID: 169 RVA: 0x00016B90 File Offset: 0x00014D90
 		private string GeometryPolygon(Point3d[] points, Color LineColor, Color FillColor, string FillImage, string Nhom, string ElementName)
 		{
 			string empty = string.Empty;
@@ -67,7 +64,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000AA RID: 170 RVA: 0x00016D60 File Offset: 0x00014F60
 		private string GeometryPolygon_DiemChuan(Point3d[] points, Color LineColor, Color FillColor, string FillImage, string Nhom, string ElementName, string ElementInfo)
 		{
 			string empty = string.Empty;
@@ -108,7 +104,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000AB RID: 171 RVA: 0x00008BE4 File Offset: 0x00006DE4
 		private bool KiemTraNhom(string TenNhom, ref string IdNhom)
 		{
 			bool result;
@@ -158,7 +153,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000AC RID: 172 RVA: 0x00016F40 File Offset: 0x00015140
 		private int XacDinhDichTa(Element elem)
 		{
 			int result;
@@ -173,7 +167,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000AD RID: 173 RVA: 0x00016F6C File Offset: 0x0001516C
 		private int XacDinhDiemCao_ChuThich(Element elem)
 		{
 			int result;
@@ -203,7 +196,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000AE RID: 174 RVA: 0x00016FD4 File Offset: 0x000151D4
 		private string XacDinhNhom(Element elem)
 		{
 			string result;
@@ -234,7 +226,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000AF RID: 175 RVA: 0x00017050 File Offset: 0x00015250
 		private string LayTenDoiTuong(Element elem)
 		{
 			string result;
@@ -250,7 +241,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000B0 RID: 176 RVA: 0x00017088 File Offset: 0x00015288
 		private string LayTenDoiTuong(string cellname)
 		{
 			string result;
@@ -265,7 +255,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000B1 RID: 177 RVA: 0x000170C0 File Offset: 0x000152C0
 		private bool TaoNhom(string TenNhom, string ThuocNhom, ref string IdNhom)
 		{
 			bool result;
@@ -330,7 +319,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000B2 RID: 178 RVA: 0x00017254 File Offset: 0x00015454
 		private void SelectObjectInArea(SGWorld65 sgworld, ref ArrayList Objs, string parent, string nodeid)
 		{
 			try
@@ -367,7 +355,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x060000B3 RID: 179 RVA: 0x00017358 File Offset: 0x00015558
 		private void LayDoiTuongLaDiemChuan(SGWorld65 sgworld, ref ArrayList Objs, string parent, string nodeid, ref ArrayList ElemMicro)
 		{
 			try
@@ -413,7 +400,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x060000B4 RID: 180 RVA: 0x00017520 File Offset: 0x00015720
 		private bool ScanTree()
 		{
 			bool result;
@@ -600,7 +586,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000B5 RID: 181 RVA: 0x00017F60 File Offset: 0x00016160
 		private string BuildTreeRecursive(string current, int indent, ref ArrayList IdObj, ref ArrayList NameObj)
 		{
 			SGWorld65 sgworld = new SGWorld65Class();
@@ -622,7 +607,6 @@ namespace TNVKTC_DHQLDT
 			return text;
 		}
 
-		// Token: 0x060000B6 RID: 182 RVA: 0x0001801C File Offset: 0x0001621C
 		public void QuetDiemChuan()
 		{
 			try
@@ -735,7 +719,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x060000B7 RID: 183 RVA: 0x00018830 File Offset: 0x00016A30
 		public void MoFileDoLech(ToolStripMenuItem mnu_QuetDiemChuan, ToolStripMenuItem mnu_TinhDoLech)
 		{
 			try
@@ -857,7 +840,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060000B8 RID: 184 RVA: 0x00018CC0 File Offset: 0x00016EC0
 		public void MoFileDoLech(string filename)
 		{
 			try
@@ -967,7 +949,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060000B9 RID: 185 RVA: 0x000190E0 File Offset: 0x000172E0
 		private bool LayDoiTuongDemMau(Element DoiTuongChinh, BoundObject bound, Point3d Origin, string CellName, ref Color color, ref ArrayList IdDoiTuongDemMau)
 		{
 			bool result;
@@ -1018,7 +999,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000BA RID: 186 RVA: 0x000192BC File Offset: 0x000174BC
 		private bool LayMauDoiTuong(Element elem, ref Color Mau)
 		{
 			bool result;
@@ -1092,7 +1072,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000BB RID: 187 RVA: 0x00007668 File Offset: 0x00005868
 		private bool LayMauDoiTuong(ArrayList elements, long IdElem, ref Color Mau)
 		{
 			bool result;
@@ -1122,7 +1101,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000BC RID: 188 RVA: 0x0001951C File Offset: 0x0001771C
 		private bool LayMauDoiTuong(Element elem, ref ArrayList Mau)
 		{
 			bool result;
@@ -1192,7 +1170,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000BD RID: 189 RVA: 0x0001975C File Offset: 0x0001795C
 		private bool LayMauChinh(Element elem, ref Color mauchinh)
 		{
 			bool result;
@@ -1207,7 +1184,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000BE RID: 190 RVA: 0x00019790 File Offset: 0x00017990
 		private bool LayPhienHieuDonVi(BoundObject bound, ref string PhienHieu, ref long IdPhienHieu)
 		{
 			bool result;
@@ -1251,7 +1227,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000BF RID: 191 RVA: 0x000118F8 File Offset: 0x0000FAF8
 		private bool LayPhienHieuDonVi(Element elem, ref string PhienHieu, ref long IdPhienHieu)
 		{
 			bool result;
@@ -1299,7 +1274,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000C0 RID: 192 RVA: 0x00019924 File Offset: 0x00017B24
 		private string CreateObjectSkyLine(Element ee, BoundObject bound, string ThuMucChuaFileAnh, int DemMau, ref string IdSkyLine, ref ArrayList IdDemMau)
 		{
 			string result;
@@ -1451,7 +1425,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000C1 RID: 193 RVA: 0x00019F3C File Offset: 0x0001813C
 		private bool TaoSCH_MotCell(Element elem, BoundObject bound, ref string IdSkyLine, ref ArrayList IdDemMau, ref long IdPhienHieu)
 		{
 			bool result;
@@ -1493,7 +1466,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000C2 RID: 194 RVA: 0x0001A0BC File Offset: 0x000182BC
 		private bool TaoSCH_NhieuCell(Element elem, BoundObject bound, Color MauChinh, Color MauDem, string PhienHieu, string CellName, ref string IdSkyLine)
 		{
 			bool result;
@@ -1532,7 +1504,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000C3 RID: 195 RVA: 0x0001A200 File Offset: 0x00018400
 		private string LayTenCell(Element elem, ref string ThuocNhom)
 		{
 			string result;
@@ -1548,7 +1519,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000C4 RID: 196 RVA: 0x0001A238 File Offset: 0x00018438
 		private string LayTenCell(Element elem)
 		{
 			string result;
@@ -1563,7 +1533,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000C5 RID: 197 RVA: 0x0001A274 File Offset: 0x00018474
 		private string LayTenCell(string CellName)
 		{
 			string result;
@@ -1579,7 +1548,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000C6 RID: 198 RVA: 0x0001A2AC File Offset: 0x000184AC
 		private bool KiemTraCell3D(Element elem, ref bool MotCell, ref Color MauChinh, ref Color MauDem, ref string PhienHieu, ref string CellName)
 		{
 			bool result;
@@ -1669,7 +1637,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000C7 RID: 199 RVA: 0x0001A530 File Offset: 0x00018730
 		private ArrayList GetColorIndex(Color color, int _tolerance)
 		{
 			ArrayList arrayList = new ArrayList();
@@ -1708,7 +1675,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000C8 RID: 200 RVA: 0x0001A68C File Offset: 0x0001888C
 		private string LayNhomDoiTuong(Element masterelem, Element slaverelement)
 		{
 			string result;
@@ -1785,7 +1751,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000C9 RID: 201 RVA: 0x0001A92C File Offset: 0x00018B2C
 		private string LayNhomDoiTuong(Element masterelem)
 		{
 			string result;
@@ -1860,7 +1825,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000CA RID: 202 RVA: 0x0001ABAC File Offset: 0x00018DAC
 		private bool DaiMauDichTa(Element elem)
 		{
 			bool result;
@@ -1888,7 +1852,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000CB RID: 203 RVA: 0x00010EC0 File Offset: 0x0000F0C0
 		private bool LaMauDichTa(Color mastercolor)
 		{
 			bool result;
@@ -1918,7 +1881,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000CC RID: 204 RVA: 0x00010F7C File Offset: 0x0000F17C
 		private bool LaMauTa(Color mastercolor)
 		{
 			bool result;
@@ -1944,7 +1906,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000CD RID: 205 RVA: 0x00011008 File Offset: 0x0000F208
 		private bool LaMauDich(Color mastercolor)
 		{
 			bool result;
@@ -1966,7 +1927,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000CE RID: 206 RVA: 0x0001AC50 File Offset: 0x00018E50
 		private string LayNhomDoiTuong(Color mastercolor, Color slavercolor)
 		{
 			string result;
@@ -2000,7 +1960,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000CF RID: 207 RVA: 0x0001AD3C File Offset: 0x00018F3C
 		private bool QuetDoiTuongDich(FrmWait dlgwait)
 		{
 			bool result;
@@ -2178,7 +2137,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000D0 RID: 208 RVA: 0x0001B414 File Offset: 0x00019614
 		private bool QuetToanBoDoiTuong(FrmWait dlgwait)
 		{
 			bool result;
@@ -2347,7 +2305,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000D1 RID: 209 RVA: 0x00006740 File Offset: 0x00004940
 		private bool LaDoiTuong3D(Element elem)
 		{
 			bool result;
@@ -2431,7 +2388,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000D2 RID: 210 RVA: 0x0001BA3C File Offset: 0x00019C3C
 		private bool LayThongTinTrongDoiTuong3D(Element elem, ref string TenCell, ref string PhienHieu, ref Color MauDem)
 		{
 			bool result;
@@ -2487,7 +2443,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000D3 RID: 211 RVA: 0x00007EB0 File Offset: 0x000060B0
 		public BoundObject LayVungBaoCuaNhieuDoiTuong(BoundObject boundmaster, ArrayList slaverelem)
 		{
 			BoundObject result;
@@ -2522,7 +2477,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000D4 RID: 212 RVA: 0x0001BBCC File Offset: 0x00019DCC
 		public BoundObject ChuyenVungBaoCuaMicroSangSky(BoundObject boundelem)
 		{
 			BoundObject result;
@@ -2553,7 +2507,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000D5 RID: 213 RVA: 0x0001BD64 File Offset: 0x00019F64
 		private int LayPhanLoaiDoiTuong(Element elem, Color color)
 		{
 			int result;
@@ -2595,7 +2548,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000D6 RID: 214 RVA: 0x0001BE10 File Offset: 0x0001A010
 		private bool ChuyenToanBoDoiTuong(FrmWait dlgwait, ArrayList _allelement)
 		{
 			bool result;
@@ -2956,7 +2908,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000D7 RID: 215 RVA: 0x0001CBF4 File Offset: 0x0001ADF4
 		private void ShowObject(ArrayList allobject, FrmWait dlgwait)
 		{
 			try
@@ -2993,7 +2944,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060000D8 RID: 216 RVA: 0x0001CDEC File Offset: 0x0001AFEC
 		public void ChuyenDoi(IWin32Window handle)
 		{
 			try
@@ -3077,7 +3027,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x060000D9 RID: 217 RVA: 0x0001D268 File Offset: 0x0001B468
 		private Point3d GetPosition(BoundObject bound, Point3d Origin)
 		{
 			Point3d result;
@@ -3141,7 +3090,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000DA RID: 218 RVA: 0x000065A4 File Offset: 0x000047A4
 		private string GetPivotAlignment(BoundObject bound, Point3d Origin)
 		{
 			string result;
@@ -3178,7 +3126,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000DB RID: 219 RVA: 0x0001D468 File Offset: 0x0001B668
 		private bool ChuyenThanhDoiTuong3D(Element elem, string cellname, Color mauchinh, Color maudem)
 		{
 			bool result;
@@ -3213,7 +3160,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000DC RID: 220 RVA: 0x0001D580 File Offset: 0x0001B780
 		private bool ChuyenDoiTuongThanhAnh(Element masterelement, ArrayList slaverelement, ref Point3d Origin)
 		{
 			bool result;
@@ -3276,7 +3222,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000DD RID: 221 RVA: 0x0001D744 File Offset: 0x0001B944
 		private string CreateLabel(Point3d Origin, Point3d OriginCell, long ElementId, BoundObject bound, string cellname, string phienhieu, string DirInst, Color mauchinh, Color MauDemMoi, string Nhom, string ElementName)
 		{
 			string result;
@@ -3394,7 +3339,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000DE RID: 222 RVA: 0x0001DC68 File Offset: 0x0001BE68
 		private string CreateObject2D(long ElementId, string ElementType, int DichTa, BoundObject boundobject, string fileimage)
 		{
 			string result;
@@ -3449,7 +3393,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000DF RID: 223 RVA: 0x0001DE60 File Offset: 0x0001C060
 		private string CreateObject3D(string fileimage, int DichTa, Point3d Origin, long ElementId, BoundObject boundelement, BoundObject boundobject, string phienhieu)
 		{
 			string result;
@@ -3537,7 +3480,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000E0 RID: 224 RVA: 0x0001E140 File Offset: 0x0001C340
 		public void TinhDoLechVaLuuFile()
 		{
 			try
@@ -3547,7 +3489,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x060000E1 RID: 225 RVA: 0x0001E170 File Offset: 0x0001C370
 		public ArrayList LayDoiTuongDemMau(Element DoiTuongChinh)
 		{
 			ArrayList result;
@@ -3676,34 +3617,24 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x04000064 RID: 100
 		private const int KhoangCachTam = 50;
 
-		// Token: 0x04000065 RID: 101
 		public double kinhtuyen = -1.0;
 
-		// Token: 0x04000066 RID: 102
 		public int zone = -1;
 
-		// Token: 0x04000067 RID: 103
 		public double LechTrungBinhX = -1.0;
 
-		// Token: 0x04000068 RID: 104
 		public double LechTrungBinhY = -1.0;
 
-		// Token: 0x04000069 RID: 105
 		private ArrayList ArrDiemChuanMicro;
 
-		// Token: 0x0400006A RID: 106
 		private ArrayList ArrDiemChuanSkyLine;
 
-		// Token: 0x0400006B RID: 107
 		private ArrayList ArrLechToaDo;
 
-		// Token: 0x0400006C RID: 108
 		private ArrayList ArrPhienHieu;
 
-		// Token: 0x0400006D RID: 109
 		public string ThuMucChuaFileAnh = "";
 	}
 }

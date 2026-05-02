@@ -2,10 +2,8 @@
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000005 RID: 5
 	public partial class ConvertTo3D : global::System.Windows.Forms.Form
 	{
-		// Token: 0x0600009D RID: 157 RVA: 0x00015B78 File Offset: 0x00013D78
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -15,7 +13,6 @@ namespace TNVKTC_DHQLDT
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x0600009E RID: 158 RVA: 0x00015BB0 File Offset: 0x00013DB0
 		private void InitializeComponent()
 		{
 			this.components = new global::System.ComponentModel.Container();
@@ -270,139 +267,94 @@ namespace TNVKTC_DHQLDT
 			base.PerformLayout();
 		}
 
-		// Token: 0x04000024 RID: 36
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x04000025 RID: 37
 		private global::System.Windows.Forms.SplitContainer splitContainer1;
 
-		// Token: 0x04000026 RID: 38
 		private global::AxTerraExplorerX.AxTEInformationWindow axTEInformationWindow1;
 
-		// Token: 0x04000027 RID: 39
 		private global::AxTerraExplorerX.AxTE3DWindow axTE3DWindow1;
 
-		// Token: 0x04000028 RID: 40
 		private global::System.Windows.Forms.MenuStrip menuStrip1;
 
-		// Token: 0x04000029 RID: 41
 		private global::System.Windows.Forms.ToolStripMenuItem điểmChuẩnToolStripMenuItem;
 
-		// Token: 0x0400002A RID: 42
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_MoFileDoLech;
 
-		// Token: 0x0400002B RID: 43
 		private global::System.Windows.Forms.ToolStripSeparator toolStripSeparator1;
 
-		// Token: 0x0400002C RID: 44
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_QuetDiemChuan;
 
-		// Token: 0x0400002D RID: 45
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_TinhDoLech;
 
-		// Token: 0x0400002E RID: 46
 		private global::System.Windows.Forms.ToolStripMenuItem updateToolStripMenuItem;
 
-		// Token: 0x0400002F RID: 47
 		private global::System.Windows.Forms.ToolStripMenuItem lưuFileToolStripMenuItem;
 
-		// Token: 0x04000030 RID: 48
 		private global::System.Windows.Forms.ToolStripSeparator toolStripSeparator2;
 
-		// Token: 0x04000031 RID: 49
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_DatLaiThongTinChuyenDoi;
 
-		// Token: 0x04000032 RID: 50
 		private global::System.Windows.Forms.ToolStripMenuItem toolStripMenuItem1;
 
-		// Token: 0x04000033 RID: 51
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_AnHienDoiTuong;
 
-		// Token: 0x04000034 RID: 52
 		private global::System.Windows.Forms.ToolStripMenuItem ẩnĐốiTượngToolStripMenuItem;
 
-		// Token: 0x04000035 RID: 53
 		private global::System.Windows.Forms.ToolStripMenuItem hiệnĐốiTượngToolStripMenuItem;
 
-		// Token: 0x04000036 RID: 54
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_Open;
 
-		// Token: 0x04000037 RID: 55
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_SaveFile;
 
-		// Token: 0x04000038 RID: 56
 		private global::System.Windows.Forms.ToolStripMenuItem chuyểnĐốiTượngToolStripMenuItem;
 
-		// Token: 0x04000039 RID: 57
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_ChuyenDoiTuong2DThanh3D;
 
-		// Token: 0x0400003A RID: 58
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_ChuyenDoiTuong3DThanh2D;
 
-		// Token: 0x0400003B RID: 59
 		private global::System.Windows.Forms.ToolStripMenuItem hiệuỨngTrìnhChiếuToolStripMenuItem;
 
-		// Token: 0x0400003C RID: 60
 		private global::System.Windows.Forms.ToolStripMenuItem côngCụToolStripMenuItem;
 
-		// Token: 0x0400003D RID: 61
 		private global::System.Windows.Forms.ToolStripMenuItem toànMànHìnhToolStripMenuItem;
 
-		// Token: 0x0400003E RID: 62
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_TaoTrinhChieu;
 
-		// Token: 0x0400003F RID: 63
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_MoTrinhChieu;
 
-		// Token: 0x04000040 RID: 64
 		private global::System.Windows.Forms.ToolStripSeparator toolStripSeparator3;
 
-		// Token: 0x04000041 RID: 65
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_TrinhChieu;
 
-		// Token: 0x04000042 RID: 66
 		private global::System.Windows.Forms.ToolStripSeparator toolStripSeparator4;
 
-		// Token: 0x04000043 RID: 67
 		private global::System.Windows.Forms.ToolStripMenuItem thanhĐiềuKhiểnSángTốiToolStripMenuItem;
 
-		// Token: 0x04000044 RID: 68
 		private global::System.Windows.Forms.ToolStripSeparator toolStripSeparator5;
 
-		// Token: 0x04000045 RID: 69
 		private global::System.Windows.Forms.ToolStripMenuItem tắtTrìnhChiếuToolStripMenuItem;
 
-		// Token: 0x04000046 RID: 70
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_ChuyenToanBo;
 
-		// Token: 0x04000047 RID: 71
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_ChuyenCacDoiTuongDuocChon;
 
-		// Token: 0x04000048 RID: 72
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_Update;
 
-		// Token: 0x04000049 RID: 73
 		private global::System.Windows.Forms.ToolStripMenuItem findObjectsToolStripMenuItem;
 
-		// Token: 0x0400004A RID: 74
 		private global::System.Windows.Forms.ToolStripSeparator toolStripSeparator6;
 
-		// Token: 0x0400004B RID: 75
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_XoaCacDoiTuongDuocChon;
 
-		// Token: 0x0400004C RID: 76
 		private global::System.Windows.Forms.ToolStripSeparator toolStripSeparator7;
 
-		// Token: 0x0400004D RID: 77
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_CapNhatCacDoiTuongDuocChon;
 
-		// Token: 0x0400004E RID: 78
 		private global::System.Windows.Forms.ToolStripSeparator toolStripSeparator8;
 
-		// Token: 0x0400004F RID: 79
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_DoiMauDem;
 
-		// Token: 0x04000050 RID: 80
 		private global::System.Windows.Forms.Timer timer1;
 	}
 }

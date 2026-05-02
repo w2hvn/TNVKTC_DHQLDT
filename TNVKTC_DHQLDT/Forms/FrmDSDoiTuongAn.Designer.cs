@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000016 RID: 22
 	public partial class FrmDSDoiTuongAn : global::System.Windows.Forms.Form
 	{
-		// Token: 0x0600013E RID: 318 RVA: 0x00025820 File Offset: 0x00023A20
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -13,7 +11,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x0600013F RID: 319 RVA: 0x00025858 File Offset: 0x00023A58
 		private void InitializeComponent()
 		{
 			this.label1 = new global::System.Windows.Forms.Label();
@@ -92,28 +89,20 @@
 			base.PerformLayout();
 		}
 
-		// Token: 0x040000DC RID: 220
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x040000DD RID: 221
 		private global::System.Windows.Forms.Label label1;
 
-		// Token: 0x040000DE RID: 222
 		private global::System.Windows.Forms.DataGridView dgr_DS;
 
-		// Token: 0x040000DF RID: 223
 		private global::System.Windows.Forms.Button button1;
 
-		// Token: 0x040000E0 RID: 224
 		private global::System.Windows.Forms.Button button2;
 
-		// Token: 0x040000E1 RID: 225
 		private global::System.Windows.Forms.DataGridViewTextBoxColumn Id;
 
-		// Token: 0x040000E2 RID: 226
 		private global::System.Windows.Forms.DataGridViewTextBoxColumn TenDoiTuong;
 
-		// Token: 0x040000E3 RID: 227
 		private global::System.Windows.Forms.DataGridViewButtonColumn Huy;
 	}
 }

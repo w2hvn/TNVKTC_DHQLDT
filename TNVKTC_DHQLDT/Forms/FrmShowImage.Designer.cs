@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x0200001E RID: 30
 	public partial class FrmShowImage : global::System.Windows.Forms.Form
 	{
-		// Token: 0x06000218 RID: 536 RVA: 0x00034128 File Offset: 0x00032328
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -13,7 +11,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x06000219 RID: 537 RVA: 0x00034160 File Offset: 0x00032360
 		private void InitializeComponent()
 		{
 			this.comboBox1 = new global::System.Windows.Forms.ComboBox();
@@ -52,16 +49,12 @@
 			base.ResumeLayout(false);
 		}
 
-		// Token: 0x040001CC RID: 460
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x040001CD RID: 461
 		private global::System.Windows.Forms.ComboBox comboBox1;
 
-		// Token: 0x040001CE RID: 462
 		private global::System.Windows.Forms.PictureBox pictureBox1;
 
-		// Token: 0x040001CF RID: 463
 		private global::System.Windows.Forms.Button button1;
 	}
 }

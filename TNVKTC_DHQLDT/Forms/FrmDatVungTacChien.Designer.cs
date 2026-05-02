@@ -3,10 +3,8 @@ using System.Drawing;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000013 RID: 19
 	public partial class FrmDatVungTacChien : global::System.Windows.Forms.Form
 	{
-		// Token: 0x06000125 RID: 293 RVA: 0x000234FC File Offset: 0x000216FC
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -16,7 +14,6 @@ namespace TNVKTC_DHQLDT
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x06000126 RID: 294 RVA: 0x00023534 File Offset: 0x00021734
 		private void InitializeComponent()
 		{
 			
@@ -154,46 +151,32 @@ namespace TNVKTC_DHQLDT
 			base.PerformLayout();
 		}
 
-		// Token: 0x040000B4 RID: 180
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x040000B5 RID: 181
 		private global::System.Windows.Forms.Label label1;
 
-		// Token: 0x040000B6 RID: 182
 		private global::System.Windows.Forms.GroupBox groupBox1;
 
-		// Token: 0x040000B7 RID: 183
 		private global::System.Windows.Forms.TextBox t_XLeft;
 
-		// Token: 0x040000B8 RID: 184
 		private global::System.Windows.Forms.Label label3;
 
-		// Token: 0x040000B9 RID: 185
 		private global::System.Windows.Forms.TextBox t_YLeft;
 
-		// Token: 0x040000BA RID: 186
 		private global::System.Windows.Forms.Label label2;
 
-		// Token: 0x040000BB RID: 187
 		private global::System.Windows.Forms.GroupBox groupBox2;
 
-		// Token: 0x040000BC RID: 188
 		private global::System.Windows.Forms.TextBox t_XRight;
 
-		// Token: 0x040000BD RID: 189
 		private global::System.Windows.Forms.Label label4;
 
-		// Token: 0x040000BE RID: 190
 		private global::System.Windows.Forms.TextBox t_YRight;
 
-		// Token: 0x040000BF RID: 191
 		private global::System.Windows.Forms.Label label5;
 
-		// Token: 0x040000C0 RID: 192
 		private global::System.Windows.Forms.Button b_ChapNhan;
 
-		// Token: 0x040000C1 RID: 193
 		private global::System.Windows.Forms.Button b_Scan;
 	}
 }

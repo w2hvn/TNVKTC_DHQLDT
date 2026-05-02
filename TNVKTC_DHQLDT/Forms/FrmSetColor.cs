@@ -8,10 +8,8 @@ using DataBase;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x0200001C RID: 28
 	public partial class FrmSetColor : Form
 	{
-		// Token: 0x060001F1 RID: 497 RVA: 0x00030620 File Offset: 0x0002E820
 		private void Init()
 		{
 			try
@@ -91,7 +89,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001F2 RID: 498 RVA: 0x00030B5C File Offset: 0x0002ED5C
 		public FrmSetColor(Bentley.Interop.MicroStationDGN.Application microapp, MauTheoGiaiDoan cmau)
 		{
 			try
@@ -114,7 +111,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001F3 RID: 499 RVA: 0x00030C10 File Offset: 0x0002EE10
 		public FrmSetColor()
 		{
 			try
@@ -136,13 +132,11 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001F4 RID: 500 RVA: 0x00002288 File Offset: 0x00000488
 		private void Ta_GD1_MeasureItem(object sender, MeasureItemEventArgs e)
 		{
 			e.ItemHeight = 40;
 		}
 
-		// Token: 0x060001F5 RID: 501 RVA: 0x00030CC4 File Offset: 0x0002EEC4
 		private void Ta_GD1_DrawItem(object sender, DrawItemEventArgs e)
 		{
 			try
@@ -189,7 +183,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001F6 RID: 502 RVA: 0x00030EC8 File Offset: 0x0002F0C8
 		private void FrmSetColor_Load(object sender, EventArgs e)
 		{
 			try
@@ -259,13 +252,11 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001F7 RID: 503 RVA: 0x000021C2 File Offset: 0x000003C2
 		private void b_Thoat_Click(object sender, EventArgs e)
 		{
 			this.DestroyHandle();
 		}
 
-		// Token: 0x060001F8 RID: 504 RVA: 0x0003130C File Offset: 0x0002F50C
 		private void b_ChapNhan_Click(object sender, EventArgs e)
 		{
 			try
@@ -283,13 +274,10 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x04000199 RID: 409
 		public Bentley.Interop.MicroStationDGN.Application MicroApp;
 
-		// Token: 0x0400019A RID: 410
 		private Array ArrColor;
 
-		// Token: 0x0400019B RID: 411
 		public MauTheoGiaiDoan cMauTheoGiaiDoan;
 	}
 }

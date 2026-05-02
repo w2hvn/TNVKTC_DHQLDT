@@ -9,18 +9,14 @@ using StaticObjects;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x0200000E RID: 14
 	public partial class FrmColorTable : Form
 	{
-		// Token: 0x060000F6 RID: 246
 		[DllImport("user32.dll", CharSet = CharSet.Auto, ExactSpelling = true)]
 		private static extern IntPtr GetForegroundWindow();
 
-		// Token: 0x060000F7 RID: 247
 		[DllImport("user32.dll", CharSet = CharSet.Auto, SetLastError = true)]
 		private static extern int GetWindowThreadProcessId(IntPtr handle, out int processId);
 
-		// Token: 0x060000F8 RID: 248 RVA: 0x0001F650 File Offset: 0x0001D850
 		public FrmColorTable()
 		{
 			this.InitializeComponent();
@@ -28,14 +24,12 @@ namespace TNVKTC_DHQLDT
 			this.pic_BangMau.MouseClick += this.pic_BangMau_MouseClick;
 		}
 
-		// Token: 0x060000F9 RID: 249 RVA: 0x000021AF File Offset: 0x000003AF
 		public void SetPostionShow(int top, int left)
 		{
 			base.Top = top;
 			base.Left = left;
 		}
 
-		// Token: 0x060000FA RID: 250 RVA: 0x0001F6BC File Offset: 0x0001D8BC
 		private void pic_BangMau_MouseClick(object sender, MouseEventArgs e)
 		{
 			this.Result = this.GetPosition(e.X, e.Y);
@@ -57,7 +51,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060000FB RID: 251 RVA: 0x0001F758 File Offset: 0x0001D958
 		private int GetPosition(int x, int y)
 		{
 			int result;
@@ -86,7 +79,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060000FC RID: 252 RVA: 0x0001F818 File Offset: 0x0001DA18
 		private void pic_BangMau_MouseMove(object sender, MouseEventArgs e)
 		{
 			try
@@ -121,7 +113,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x060000FD RID: 253 RVA: 0x0001F9F4 File Offset: 0x0001DBF4
 		private void CreateImage()
 		{
 			try
@@ -178,7 +169,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x060000FE RID: 254 RVA: 0x0001FC54 File Offset: 0x0001DE54
 		private void FrmColorTable_Load(object sender, EventArgs e)
 		{
 			try
@@ -195,13 +185,11 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x060000FF RID: 255 RVA: 0x000021C2 File Offset: 0x000003C2
 		private void mnu_Thoat_Click(object sender, EventArgs e)
 		{
 			this.DestroyHandle();
 		}
 
-		// Token: 0x06000100 RID: 256 RVA: 0x0001FD04 File Offset: 0x0001DF04
 		public static bool ApplicationIsActivated()
 		{
 			IntPtr foregroundWindow = FrmColorTable.GetForegroundWindow();
@@ -220,7 +208,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x06000101 RID: 257 RVA: 0x0001FD50 File Offset: 0x0001DF50
 		private void timer1_Tick(object sender, EventArgs e)
 		{
 			try
@@ -229,19 +216,14 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x0400008A RID: 138
 		private Rectangle[] rec;
 
-		// Token: 0x0400008B RID: 139
 		public bool isCacel = true;
 
-		// Token: 0x0400008C RID: 140
 		public int Result = -1;
 
-		// Token: 0x0400008D RID: 141
 		public Color MauThayThe;
 
-		// Token: 0x0400008E RID: 142
 		private Bitmap img = null;
 	}
 }

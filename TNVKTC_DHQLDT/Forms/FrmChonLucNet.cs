@@ -7,21 +7,17 @@ using Objects;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x0200000C RID: 12
 	public partial class FrmChonLucNet : Form
 	{
-		// Token: 0x060000EC RID: 236 RVA: 0x00002158 File Offset: 0x00000358
 		public FrmChonLucNet()
 		{
 			this.InitializeComponent();
 		}
 
-		// Token: 0x060000ED RID: 237 RVA: 0x00002069 File Offset: 0x00000269
 		private void FrmChonLucNet_Load(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x060000EE RID: 238 RVA: 0x0001EA1C File Offset: 0x0001CC1C
 		private void b_ChapNhan_Click(object sender, EventArgs e)
 		{
 			try
@@ -53,13 +49,10 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0400007A RID: 122
 		public double Result = 20.0;
 
-		// Token: 0x0400007B RID: 123
 		public bool isCancel = true;
 
-		// Token: 0x0400007C RID: 124
 		public double ThamSo = 5.0;
 	}
 }

@@ -8,23 +8,19 @@ using StaticObjects;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000012 RID: 18
 	public partial class FrmDatKhoGiay : Form
 	{
-		// Token: 0x0600011C RID: 284 RVA: 0x00002239 File Offset: 0x00000439
 		public FrmDatKhoGiay()
 		{
 			this.InitializeComponent();
 		}
 
-		// Token: 0x0600011D RID: 285 RVA: 0x00002252 File Offset: 0x00000452
 		private void FrmDatKhoGiay_Load(object sender, EventArgs e)
 		{
 			this.cb_KhoGiay.SelectedIndex = 0;
 			this.cb_NgangDoc.SelectedIndex = 0;
 		}
 
-		// Token: 0x0600011E RID: 286 RVA: 0x00021C30 File Offset: 0x0001FE30
 		private void button1_Click(object sender, EventArgs e)
 		{
 			try

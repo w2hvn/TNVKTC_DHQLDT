@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x0200002D RID: 45
 	public partial class FrmKinhTuyenTruc : global::System.Windows.Forms.Form
 	{
-		// Token: 0x060002FF RID: 767 RVA: 0x0003F7C4 File Offset: 0x0003D9C4
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -13,7 +11,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x06000300 RID: 768 RVA: 0x0003F7FC File Offset: 0x0003D9FC
 		private void InitializeComponent()
 		{
 			this.label1 = new global::System.Windows.Forms.Label();
@@ -102,31 +99,22 @@
 			base.PerformLayout();
 		}
 
-		// Token: 0x04000297 RID: 663
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x04000298 RID: 664
 		private global::System.Windows.Forms.Label label1;
 
-		// Token: 0x04000299 RID: 665
 		private global::System.Windows.Forms.Label label2;
 
-		// Token: 0x0400029A RID: 666
 		private global::System.Windows.Forms.TextBox tb_KinhTuyen;
 
-		// Token: 0x0400029B RID: 667
 		private global::System.Windows.Forms.Label label3;
 
-		// Token: 0x0400029C RID: 668
 		private global::System.Windows.Forms.Label label4;
 
-		// Token: 0x0400029D RID: 669
 		private global::System.Windows.Forms.TextBox tb_TyLeBD;
 
-		// Token: 0x0400029E RID: 670
 		private global::System.Windows.Forms.Button b_Thoat;
 
-		// Token: 0x0400029F RID: 671
 		private global::System.Windows.Forms.Button b_ThucHien;
 	}
 }

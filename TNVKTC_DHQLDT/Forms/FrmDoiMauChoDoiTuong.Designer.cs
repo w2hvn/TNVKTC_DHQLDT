@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000014 RID: 20
 	public partial class FrmDoiMauChoDoiTuong : global::System.Windows.Forms.Form
 	{
-		// Token: 0x0600012D RID: 301 RVA: 0x0002424C File Offset: 0x0002244C
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -13,7 +11,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x0600012E RID: 302 RVA: 0x00024284 File Offset: 0x00022484
 		private void InitializeComponent()
 		{
 			this.label1 = new global::System.Windows.Forms.Label();
@@ -87,25 +84,18 @@
 			base.PerformLayout();
 		}
 
-		// Token: 0x040000C6 RID: 198
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x040000C7 RID: 199
 		private global::System.Windows.Forms.Label label1;
 
-		// Token: 0x040000C8 RID: 200
 		private global::System.Windows.Forms.ComboBox MauDoi;
 
-		// Token: 0x040000C9 RID: 201
 		private global::System.Windows.Forms.Label label13;
 
-		// Token: 0x040000CA RID: 202
 		private global::System.Windows.Forms.Label label2;
 
-		// Token: 0x040000CB RID: 203
 		private global::System.Windows.Forms.Panel pn_MauThayThe;
 
-		// Token: 0x040000CC RID: 204
 		private global::System.Windows.Forms.Button b_ChapNhan;
 	}
 }

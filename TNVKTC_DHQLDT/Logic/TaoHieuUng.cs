@@ -6,16 +6,13 @@ using TerraExplorerX;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000037 RID: 55
 	public class TaoHieuUng
 	{
-		// Token: 0x0600037A RID: 890 RVA: 0x000029B4 File Offset: 0x00000BB4
 		public TaoHieuUng(SGWorld65 _sgworld)
 		{
 			this.sgworld = _sgworld;
 		}
 
-		// Token: 0x0600037B RID: 891 RVA: 0x00043B84 File Offset: 0x00041D84
 		public bool ReadInfo(string filename, ref ArrayList arrinfo)
 		{
 			FrmWait frmWait = new FrmWait();
@@ -51,7 +48,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600037C RID: 892 RVA: 0x00043CB0 File Offset: 0x00041EB0
 		public bool WriteInfo(string filename, ArrayList arrinfo)
 		{
 			bool result;
@@ -87,7 +83,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x040002CF RID: 719
 		public SGWorld65 sgworld;
 	}
 }

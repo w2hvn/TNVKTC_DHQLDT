@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000010 RID: 16
 	public partial class FrmDatCell : global::System.Windows.Forms.Form
 	{
-		// Token: 0x0600010D RID: 269 RVA: 0x00020608 File Offset: 0x0001E808
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -14,7 +12,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x0600010E RID: 270 RVA: 0x00020648 File Offset: 0x0001E848
 		private void InitializeComponent()
 		{
 			global::System.ComponentModel.ComponentResourceManager componentResourceManager = new global::System.ComponentModel.ComponentResourceManager(typeof(global::TNVKTC_DHQLDT.FrmDatCell));
@@ -68,19 +65,14 @@
 			base.PerformLayout();
 		}
 
-		// Token: 0x04000095 RID: 149
 		public bool isShow = false;
 
-		// Token: 0x04000097 RID: 151
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x04000098 RID: 152
 		private global::System.Windows.Forms.Label label1;
 
-		// Token: 0x04000099 RID: 153
 		private global::System.Windows.Forms.TextBox tb_ToaDo;
 
-		// Token: 0x0400009A RID: 154
 		private global::System.Windows.Forms.Button button1;
 	}
 }

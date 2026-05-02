@@ -3,10 +3,8 @@ using System.Drawing;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x0200000C RID: 12
 	public partial class FrmChonLucNet : global::System.Windows.Forms.Form
 	{
-		// Token: 0x060000EF RID: 239 RVA: 0x0001EB58 File Offset: 0x0001CD58
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -16,7 +14,6 @@ namespace TNVKTC_DHQLDT
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x060000F0 RID: 240 RVA: 0x0001EB90 File Offset: 0x0001CD90
 		private void InitializeComponent()
 		{
             ComponentResourceManager resources = new ComponentResourceManager(typeof(FrmMain));
@@ -115,25 +112,18 @@ namespace TNVKTC_DHQLDT
 
 		}
 
-		// Token: 0x0400007D RID: 125
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x0400007E RID: 126
 		private global::System.Windows.Forms.Label label1;
 
-		// Token: 0x0400007F RID: 127
 		private global::System.Windows.Forms.TextBox tb_BeRong;
 
-		// Token: 0x04000080 RID: 128
 		private global::System.Windows.Forms.Button b_ChapNhan;
 
-		// Token: 0x04000081 RID: 129
 		private global::System.Windows.Forms.Label label2;
 
-		// Token: 0x04000082 RID: 130
 		private global::System.Windows.Forms.Label label3;
 
-		// Token: 0x04000083 RID: 131
 		private global::System.Windows.Forms.TextBox tb_ThamSo;
 	}
 }

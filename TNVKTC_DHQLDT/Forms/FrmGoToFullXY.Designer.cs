@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000017 RID: 23
 	public partial class FrmGoToFullXY : global::System.Windows.Forms.Form
 	{
-		// Token: 0x06000146 RID: 326 RVA: 0x000262C0 File Offset: 0x000244C0
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -13,7 +11,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x06000147 RID: 327 RVA: 0x000262F8 File Offset: 0x000244F8
 		private void InitializeComponent()
 		{
 			global::System.ComponentModel.ComponentResourceManager componentResourceManager = new global::System.ComponentModel.ComponentResourceManager(typeof(global::TNVKTC_DHQLDT.FrmGoToFullXY));
@@ -87,25 +84,18 @@
 			base.PerformLayout();
 		}
 
-		// Token: 0x040000E5 RID: 229
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x040000E6 RID: 230
 		private global::System.Windows.Forms.Label label1;
 
-		// Token: 0x040000E7 RID: 231
 		private global::System.Windows.Forms.TextBox t_XLeft;
 
-		// Token: 0x040000E8 RID: 232
 		private global::System.Windows.Forms.Label label3;
 
-		// Token: 0x040000E9 RID: 233
 		private global::System.Windows.Forms.TextBox t_YLeft;
 
-		// Token: 0x040000EA RID: 234
 		private global::System.Windows.Forms.Label label2;
 
-		// Token: 0x040000EB RID: 235
 		private global::System.Windows.Forms.Button b_ChapNhan;
 	}
 }

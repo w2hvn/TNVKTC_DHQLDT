@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x0200000D RID: 13
 	public partial class FrmChuyenFont : global::System.Windows.Forms.Form
 	{
-		// Token: 0x060000F4 RID: 244 RVA: 0x0001F21C File Offset: 0x0001D41C
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -13,7 +11,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x060000F5 RID: 245 RVA: 0x0001F254 File Offset: 0x0001D454
 		private void InitializeComponent()
 		{
 			this.cb_Fonts = new global::System.Windows.Forms.ComboBox();
@@ -76,22 +73,16 @@
 			base.PerformLayout();
 		}
 
-		// Token: 0x04000084 RID: 132
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x04000085 RID: 133
 		private global::System.Windows.Forms.ComboBox cb_Fonts;
 
-		// Token: 0x04000086 RID: 134
 		private global::System.Windows.Forms.Label label1;
 
-		// Token: 0x04000087 RID: 135
 		private global::System.Windows.Forms.Label label2;
 
-		// Token: 0x04000088 RID: 136
 		private global::System.Windows.Forms.Label label3;
 
-		// Token: 0x04000089 RID: 137
 		private global::System.Windows.Forms.Button b_ChapNhan;
 	}
 }

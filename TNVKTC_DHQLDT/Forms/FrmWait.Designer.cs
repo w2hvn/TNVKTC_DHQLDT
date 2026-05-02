@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000023 RID: 35
 	public partial class FrmWait : global::System.Windows.Forms.Form
 	{
-		// Token: 0x06000272 RID: 626 RVA: 0x0003C3E4 File Offset: 0x0003A5E4
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -13,7 +11,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x06000273 RID: 627 RVA: 0x0003C41C File Offset: 0x0003A61C
 		private void InitializeComponent()
 		{
 			global::System.ComponentModel.ComponentResourceManager componentResourceManager = new global::System.ComponentModel.ComponentResourceManager(typeof(global::TNVKTC_DHQLDT.FrmWait));
@@ -40,10 +37,8 @@
 			base.ResumeLayout(false);
 		}
 
-		// Token: 0x04000257 RID: 599
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x04000258 RID: 600
 		private global::System.Windows.Forms.ProgressBar progressBar1;
 	}
 }

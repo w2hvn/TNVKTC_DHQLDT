@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000018 RID: 24
 	public partial class FrmGoToXY : global::System.Windows.Forms.Form
 	{
-		// Token: 0x0600014D RID: 333 RVA: 0x000267C8 File Offset: 0x000249C8
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -13,7 +11,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x0600014E RID: 334 RVA: 0x00026800 File Offset: 0x00024A00
 		private void InitializeComponent()
 		{
 			global::System.ComponentModel.ComponentResourceManager componentResourceManager = new global::System.ComponentModel.ComponentResourceManager(typeof(global::TNVKTC_DHQLDT.FrmGoToXY));
@@ -80,22 +77,16 @@
 			base.PerformLayout();
 		}
 
-		// Token: 0x040000EE RID: 238
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x040000EF RID: 239
 		private global::System.Windows.Forms.Label label1;
 
-		// Token: 0x040000F0 RID: 240
 		private global::System.Windows.Forms.TextBox tb_ToaDo;
 
-		// Token: 0x040000F1 RID: 241
 		private global::System.Windows.Forms.Label label2;
 
-		// Token: 0x040000F2 RID: 242
 		private global::System.Windows.Forms.Button b_ThucHien;
 
-		// Token: 0x040000F3 RID: 243
 		private global::System.Windows.Forms.Button b_Thoat;
 	}
 }

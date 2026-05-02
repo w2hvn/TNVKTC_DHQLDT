@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x0200000E RID: 14
 	public partial class FrmColorTable : global::System.Windows.Forms.Form
 	{
-		// Token: 0x06000102 RID: 258 RVA: 0x0001FD78 File Offset: 0x0001DF78
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -13,7 +11,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x06000103 RID: 259 RVA: 0x0001FDB0 File Offset: 0x0001DFB0
 		private void InitializeComponent()
 		{
 			this.components = new global::System.ComponentModel.Container();
@@ -57,19 +54,14 @@
 			base.ResumeLayout(false);
 		}
 
-		// Token: 0x0400008F RID: 143
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x04000090 RID: 144
 		private global::System.Windows.Forms.PictureBox pic_BangMau;
 
-		// Token: 0x04000091 RID: 145
 		private global::System.Windows.Forms.ContextMenuStrip contextMenuStrip1;
 
-		// Token: 0x04000092 RID: 146
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_Thoat;
 
-		// Token: 0x04000093 RID: 147
 		private global::System.Windows.Forms.Timer timer1;
 	}
 }

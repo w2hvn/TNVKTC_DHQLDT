@@ -7,47 +7,26 @@ using TerraExplorerX;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000038 RID: 56
 	public class ThongTinHieuUng3D
 	{
-		// Token: 0x17000052 RID: 82
-		// (get) Token: 0x0600037D RID: 893 RVA: 0x00043D90 File Offset: 0x00041F90
-		// (set) Token: 0x0600037E RID: 894 RVA: 0x000029C6 File Offset: 0x00000BC6
 		public int Id { get; set; }
 
-		// Token: 0x17000053 RID: 83
-		// (get) Token: 0x0600037F RID: 895 RVA: 0x00043DA8 File Offset: 0x00041FA8
-		// (set) Token: 0x06000380 RID: 896 RVA: 0x000029CF File Offset: 0x00000BCF
 		public string TenHieuUng { get; set; }
 
-		// Token: 0x17000054 RID: 84
-		// (get) Token: 0x06000381 RID: 897 RVA: 0x00043DC0 File Offset: 0x00041FC0
-		// (set) Token: 0x06000382 RID: 898 RVA: 0x000029D8 File Offset: 0x00000BD8
 		public string Canh { get; set; }
 
-		// Token: 0x17000055 RID: 85
-		// (get) Token: 0x06000383 RID: 899 RVA: 0x00043DD8 File Offset: 0x00041FD8
-		// (set) Token: 0x06000384 RID: 900 RVA: 0x000029E1 File Offset: 0x00000BE1
 		public int KieuHieuUng { get; set; }
 
-		// Token: 0x17000056 RID: 86
-		// (get) Token: 0x06000385 RID: 901 RVA: 0x00043DF0 File Offset: 0x00041FF0
-		// (set) Token: 0x06000386 RID: 902 RVA: 0x000029EA File Offset: 0x00000BEA
 		public IPosition65 postition { get; set; }
 
-		// Token: 0x17000057 RID: 87
-		// (get) Token: 0x06000387 RID: 903 RVA: 0x00043E08 File Offset: 0x00042008
-		// (set) Token: 0x06000388 RID: 904 RVA: 0x000029F3 File Offset: 0x00000BF3
 		public ArrayList IdElement { get; set; }
 
-		// Token: 0x06000389 RID: 905 RVA: 0x000029FC File Offset: 0x00000BFC
 		public ThongTinHieuUng3D(SGWorld65 _sgworld)
 		{
 			this.sgworld = _sgworld;
 			this.IdElement = new ArrayList();
 		}
 
-		// Token: 0x0600038A RID: 906 RVA: 0x00043E20 File Offset: 0x00042020
 		private string IdElementToXML()
 		{
 			string result;
@@ -79,7 +58,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600038B RID: 907 RVA: 0x00043F1C File Offset: 0x0004211C
 		public bool XMLToIdElement(string xml)
 		{
 			bool result;
@@ -110,7 +88,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600038C RID: 908 RVA: 0x0004400C File Offset: 0x0004220C
 		private string PostitionToXML()
 		{
 			string result;
@@ -144,7 +121,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600038D RID: 909 RVA: 0x000441D0 File Offset: 0x000423D0
 		public bool XMLToPostition(string xml)
 		{
 			bool result;
@@ -231,7 +207,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600038E RID: 910 RVA: 0x000444E0 File Offset: 0x000426E0
 		public string ExportToXML()
 		{
 			string result;
@@ -263,7 +238,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600038F RID: 911 RVA: 0x00044634 File Offset: 0x00042834
 		public bool XMLToObject(string xml)
 		{
 			bool result;
@@ -328,7 +302,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x040002D0 RID: 720
 		public SGWorld65 sgworld;
 	}
 }

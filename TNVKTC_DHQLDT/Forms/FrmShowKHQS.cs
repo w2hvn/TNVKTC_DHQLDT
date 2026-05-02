@@ -11,10 +11,8 @@ using StaticObjects;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x0200001F RID: 31
 	public partial class FrmShowKHQS : Form
 	{
-		// Token: 0x0600021A RID: 538 RVA: 0x00034398 File Offset: 0x00032598
 		public FrmShowKHQS()
 		{
 			this.InitializeComponent();
@@ -22,7 +20,6 @@ namespace TNVKTC_DHQLDT
 			base.FormClosed += this.FrmShowKHQS_FormClosed;
 		}
 
-		// Token: 0x0600021B RID: 539 RVA: 0x00034408 File Offset: 0x00032608
 		private void FrmShowKHQS_FormClosed(object sender, FormClosedEventArgs e)
 		{
 			try
@@ -32,7 +29,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x0600021C RID: 540 RVA: 0x0003443C File Offset: 0x0003263C
 		private void FrmShowKHQS_Load(object sender, EventArgs e)
 		{
 			this.listview.ItemSelectionChanged += this.listview_ItemSelectionChanged;
@@ -41,7 +37,6 @@ namespace TNVKTC_DHQLDT
 			this.listview.ItemCheck += this.listview_ItemCheck;
 		}
 
-		// Token: 0x0600021D RID: 541 RVA: 0x0003449C File Offset: 0x0003269C
 		private ArrayList LayTyLe(string cellname)
 		{
 			ArrayList result;
@@ -105,7 +100,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600021E RID: 542 RVA: 0x000346B0 File Offset: 0x000328B0
 		private void listview_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -181,17 +175,14 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600021F RID: 543 RVA: 0x00002069 File Offset: 0x00000269
 		private void listview_ItemCheck(object sender, ItemCheckEventArgs e)
 		{
 		}
 
-		// Token: 0x06000220 RID: 544 RVA: 0x00002069 File Offset: 0x00000269
 		private void listview_ColumnClick(object sender, ColumnClickEventArgs e)
 		{
 		}
 
-		// Token: 0x06000221 RID: 545 RVA: 0x000349C0 File Offset: 0x00032BC0
 		private void listview_ItemSelectionChanged(object sender, ListViewItemSelectionChangedEventArgs e)
 		{
 			try
@@ -282,7 +273,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000222 RID: 546 RVA: 0x00034DEC File Offset: 0x00032FEC
 		public void LoadCell(bool create)
 		{
 			try
@@ -309,27 +299,20 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000223 RID: 547 RVA: 0x00002069 File Offset: 0x00000269
 		private void listView1_SelectedIndexChanged(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x040001D0 RID: 464
 		private ImageList imagelist = new ImageList();
 
-		// Token: 0x040001D1 RID: 465
 		private ListView listview = new ListView();
 
-		// Token: 0x040001D2 RID: 466
 		public bool show = false;
 
-		// Token: 0x040001D3 RID: 467
 		public string ThuMuc = "";
 
-		// Token: 0x040001D4 RID: 468
 		public int width;
 
-		// Token: 0x040001D5 RID: 469
 		public int height;
 	}
 }

@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000022 RID: 34
 	public partial class FrmViewCell : global::System.Windows.Forms.Form
 	{
-		// Token: 0x06000269 RID: 617 RVA: 0x0003C0F4 File Offset: 0x0003A2F4
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -14,7 +12,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x0600026A RID: 618 RVA: 0x0003C134 File Offset: 0x0003A334
 		private void InitializeComponent()
 		{
 			global::System.ComponentModel.ComponentResourceManager componentResourceManager = new global::System.ComponentModel.ComponentResourceManager(typeof(global::TNVKTC_DHQLDT.FrmViewCell));
@@ -39,13 +36,10 @@
 			base.ResumeLayout(false);
 		}
 
-		// Token: 0x04000250 RID: 592
 		public bool show = false;
 
-		// Token: 0x04000254 RID: 596
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x04000255 RID: 597
 		private global::System.Windows.Forms.ListView listview;
 	}
 }

@@ -6,10 +6,8 @@ using System.Windows.Forms;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000016 RID: 22
 	public partial class FrmDSDoiTuongAn : Form
 	{
-		// Token: 0x06000136 RID: 310 RVA: 0x00025324 File Offset: 0x00023524
 		public FrmDSDoiTuongAn()
 		{
 			this.InitializeComponent();
@@ -18,7 +16,6 @@ namespace TNVKTC_DHQLDT
 			this.dgr_DS.CellContentDoubleClick += this.dgr_DS_CellContentDoubleClick;
 		}
 
-		// Token: 0x06000137 RID: 311 RVA: 0x000253C8 File Offset: 0x000235C8
 		private void dgr_DS_CellContentDoubleClick(object sender, DataGridViewCellEventArgs e)
 		{
 			if (e.ColumnIndex < 2 && e.RowIndex >= 0 && e.RowIndex < this.ArrId.Count)
@@ -37,7 +34,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000138 RID: 312 RVA: 0x000254C8 File Offset: 0x000236C8
 		private void t_NhapNhay_Tick(object sender, EventArgs e)
 		{
 			try
@@ -67,7 +63,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000139 RID: 313 RVA: 0x000255AC File Offset: 0x000237AC
 		private void dgr_DS_CellContentClick(object sender, DataGridViewCellEventArgs e)
 		{
 			try
@@ -81,19 +76,16 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x0600013A RID: 314 RVA: 0x00002294 File Offset: 0x00000494
 		private void FrmDSDoiTuongAn_FormClosed(object sender, FormClosedEventArgs e)
 		{
 			this.isShow = false;
 		}
 
-		// Token: 0x0600013B RID: 315 RVA: 0x0000229E File Offset: 0x0000049E
 		private void FrmDSDoiTuongAn_Load(object sender, EventArgs e)
 		{
 			this.isShow = true;
 		}
 
-		// Token: 0x0600013C RID: 316 RVA: 0x00025660 File Offset: 0x00023860
 		public void InsertObject(string Id, string Name)
 		{
 			try
@@ -121,7 +113,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x0600013D RID: 317 RVA: 0x00025724 File Offset: 0x00023924
 		private void button1_Click(object sender, EventArgs e)
 		{
 			try
@@ -151,25 +142,18 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x040000D5 RID: 213
 		public bool isShow = false;
 
-		// Token: 0x040000D6 RID: 214
 		public ArrayList ArrId = new ArrayList();
 
-		// Token: 0x040000D7 RID: 215
 		public int state = 0;
 
-		// Token: 0x040000D8 RID: 216
 		private int count = 0;
 
-		// Token: 0x040000D9 RID: 217
 		private Timer t_NhapNhay = new Timer();
 
-		// Token: 0x040000DA RID: 218
 		private bool hide = false;
 
-		// Token: 0x040000DB RID: 219
 		private string idObjectSelect = "";
 	}
 }

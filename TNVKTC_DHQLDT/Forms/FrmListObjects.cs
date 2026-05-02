@@ -10,10 +10,8 @@ using StaticObjects;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000019 RID: 25
 	public partial class FrmListObjects : Form
 	{
-		// Token: 0x0600014F RID: 335 RVA: 0x00026C28 File Offset: 0x00024E28
 		public void CreateDnamicToolbar()
 		{
 			try
@@ -44,7 +42,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000150 RID: 336 RVA: 0x00026D94 File Offset: 0x00024F94
 		private void mainToolBarClicked(object sender, ToolBarButtonClickEventArgs e)
 		{
 			try
@@ -68,14 +65,12 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000151 RID: 337 RVA: 0x00002336 File Offset: 0x00000536
 		public FrmListObjects()
 		{
 			this.InitializeComponent();
 			this.CreateDnamicToolbar();
 		}
 
-		// Token: 0x06000152 RID: 338 RVA: 0x00026E28 File Offset: 0x00025028
 		private void FrmListObjects_Load(object sender, EventArgs e)
 		{
 			base.Left = Screen.PrimaryScreen.Bounds.Width - base.Width;
@@ -85,7 +80,6 @@ namespace TNVKTC_DHQLDT
 			this.LoadObject();
 		}
 
-		// Token: 0x06000153 RID: 339 RVA: 0x00026E80 File Offset: 0x00025080
 		public void CutNodes()
 		{
 			try
@@ -114,7 +108,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000154 RID: 340 RVA: 0x00026FBC File Offset: 0x000251BC
 		public void PasteNodes()
 		{
 			try
@@ -190,7 +183,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000155 RID: 341 RVA: 0x000272F8 File Offset: 0x000254F8
 		private void GetNodes(TreeNode Node, ref ArrayList ListNode)
 		{
 			try
@@ -215,7 +207,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000156 RID: 342 RVA: 0x00027398 File Offset: 0x00025598
 		public ArrayList GetAllNode(TreeView tv_Elem)
 		{
 			ArrayList result;
@@ -245,7 +236,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x06000157 RID: 343 RVA: 0x00027440 File Offset: 0x00025640
 		public bool EditAllElement(TreeView tv_Elem)
 		{
 			bool result;
@@ -303,7 +293,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x06000158 RID: 344 RVA: 0x00027688 File Offset: 0x00025888
 		public bool EditElement(string IdNode, string NodeName, string IdParent, string Checked)
 		{
 			bool result;
@@ -350,7 +339,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x06000159 RID: 345 RVA: 0x00027830 File Offset: 0x00025A30
 		public bool SaveElement(string IdNode, string NodeName, string IdParent, string Checked)
 		{
 			bool result;
@@ -385,7 +373,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600015A RID: 346 RVA: 0x00027948 File Offset: 0x00025B48
 		public void LoadObject()
 		{
 			try
@@ -477,18 +464,15 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600015B RID: 347 RVA: 0x00002069 File Offset: 0x00000269
 		public void SaveObjets()
 		{
 		}
 
-		// Token: 0x0600015C RID: 348 RVA: 0x00002364 File Offset: 0x00000564
 		private void t_Save_Tick(object sender, EventArgs e)
 		{
 			this.SaveObjets();
 		}
 
-		// Token: 0x0600015D RID: 349 RVA: 0x00027C50 File Offset: 0x00025E50
 		private void mnu_AddGroupElem_Click(object sender, EventArgs e)
 		{
 			try
@@ -521,18 +505,15 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600015E RID: 350 RVA: 0x0000236E File Offset: 0x0000056E
 		private void mnu_SaveObjects_Click(object sender, EventArgs e)
 		{
 			this.EditAllElement(this.tv_ListObjects);
 		}
 
-		// Token: 0x0600015F RID: 351 RVA: 0x00002069 File Offset: 0x00000269
 		private void tv_ListObjects_AfterSelect(object sender, TreeViewEventArgs e)
 		{
 		}
 
-		// Token: 0x06000160 RID: 352 RVA: 0x00027DA4 File Offset: 0x00025FA4
 		private void tv_ListObjects_AfterLabelEdit(object sender, NodeLabelEditEventArgs e)
 		{
 			if (e.Node.Checked)
@@ -545,7 +526,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000161 RID: 353 RVA: 0x00027E2C File Offset: 0x0002602C
 		private void CheckAllChildNodes(TreeNode treeNode, bool nodeChecked)
 		{
 			foreach (object obj in treeNode.Nodes)
@@ -559,7 +539,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000162 RID: 354 RVA: 0x00027EB4 File Offset: 0x000260B4
 		private void tv_ListObjects_AfterCheck(object sender, TreeViewEventArgs e)
 		{
 			if (e.Action != TreeViewAction.Unknown)
@@ -572,12 +551,10 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000163 RID: 355 RVA: 0x00002069 File Offset: 0x00000269
 		private void tv_ListObjects_NodeMouseDoubleClick(object sender, TreeNodeMouseClickEventArgs e)
 		{
 		}
 
-		// Token: 0x06000164 RID: 356 RVA: 0x00027F14 File Offset: 0x00026114
 		private void tv_ListObjects_NodeMouseClick(object sender, TreeNodeMouseClickEventArgs e)
 		{
 			if (e.Button == MouseButtons.Right)
@@ -595,17 +572,14 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000165 RID: 357 RVA: 0x00002069 File Offset: 0x00000269
 		private void tv_ListObjects_MouseClick(object sender, MouseEventArgs e)
 		{
 		}
 
-		// Token: 0x06000166 RID: 358 RVA: 0x00002069 File Offset: 0x00000269
 		private void tv_ListObjects_MouseDoubleClick(object sender, MouseEventArgs e)
 		{
 		}
 
-		// Token: 0x06000167 RID: 359 RVA: 0x00027F94 File Offset: 0x00026194
 		private void tv_ListObjects_MouseDown(object sender, MouseEventArgs e)
 		{
 			if (e.Button == MouseButtons.Right)
@@ -628,32 +602,26 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000168 RID: 360 RVA: 0x00002069 File Offset: 0x00000269
 		private void tv_ListObjects_DragOver(object sender, DragEventArgs e)
 		{
 		}
 
-		// Token: 0x06000169 RID: 361 RVA: 0x00002069 File Offset: 0x00000269
 		private void tv_ListObjects_DragDrop(object sender, DragEventArgs e)
 		{
 		}
 
-		// Token: 0x0600016A RID: 362 RVA: 0x00002069 File Offset: 0x00000269
 		private void t_CutNode_Click(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x0600016B RID: 363 RVA: 0x00002069 File Offset: 0x00000269
 		private void t_Paste_Click(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x0600016E RID: 366 RVA: 0x00002069 File Offset: 0x00000269
 		private void FrmListObjects_FormClosed(object sender, FormClosedEventArgs e)
 		{
 		}
 
-		// Token: 0x0600016F RID: 367 RVA: 0x0000237E File Offset: 0x0000057E
 		private void FrmListObjects_FormClosing(object sender, FormClosingEventArgs e)
 		{
 			e.Cancel = true;
@@ -661,19 +629,14 @@ namespace TNVKTC_DHQLDT
 			base.Hide();
 		}
 
-		// Token: 0x040000F4 RID: 244
 		protected ToolBar mainToolBar;
 
-		// Token: 0x040000F5 RID: 245
 		public int isShow = 0;
 
-		// Token: 0x040000F6 RID: 246
 		private ArrayList NodeCut = null;
 
-		// Token: 0x040000F7 RID: 247
 		private ToolBarButton toolBarButton1;
 
-		// Token: 0x040000F8 RID: 248
 		private ToolBarButton toolBarButton2;
 	}
 }

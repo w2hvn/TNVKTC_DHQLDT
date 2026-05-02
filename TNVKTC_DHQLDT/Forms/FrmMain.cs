@@ -20,18 +20,14 @@ using TaoVungVaDemMau;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x0200001A RID: 26
 	public partial class FrmMain : Form
 	{
-		// Token: 0x06000170 RID: 368
 		[DllImport("user32.dll", SetLastError = true)]
 		private static extern IntPtr FindWindow(string lpClassName, string lpWindowName);
 
-		// Token: 0x06000171 RID: 369
 		[DllImport("user32.dll", EntryPoint = "FindWindow", SetLastError = true)]
 		private static extern IntPtr FindWindowByCaption(IntPtr ZeroOnly, string lpWindowName);
 
-		// Token: 0x06000172 RID: 370 RVA: 0x00028698 File Offset: 0x00026898
 		public FrmMain()
 		{
 			try
@@ -50,7 +46,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000173 RID: 371 RVA: 0x00028778 File Offset: 0x00026978
 		private void t_GiaiDoan_TextChanged(object sender, EventArgs e)
 		{
 			try
@@ -60,7 +55,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000174 RID: 372 RVA: 0x000287AC File Offset: 0x000269AC
 		private void t_DichTa_TextChanged(object sender, EventArgs e)
 		{
 			try
@@ -70,7 +64,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000175 RID: 373 RVA: 0x0001FD50 File Offset: 0x0001DF50
 		private void t_ConvertElementTo3DObject_Tick(object sender, EventArgs e)
 		{
 			try
@@ -79,7 +72,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000176 RID: 374 RVA: 0x000287E0 File Offset: 0x000269E0
 		public bool Init()
 		{
 			bool result;
@@ -231,7 +223,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x06000177 RID: 375 RVA: 0x00028D70 File Offset: 0x00026F70
 		private void t_GiaiDoan_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -298,7 +289,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000178 RID: 376 RVA: 0x00028F8C File Offset: 0x0002718C
 		private void t_DichTa_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -337,7 +327,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000179 RID: 377 RVA: 0x00029104 File Offset: 0x00027304
 		private void FrmMain_Resize(object sender, EventArgs e)
 		{
 			try
@@ -350,7 +339,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600017A RID: 378 RVA: 0x00029154 File Offset: 0x00027354
 		private void FrmMain_Load(object sender, EventArgs e)
 		{
 			try
@@ -365,7 +353,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600017B RID: 379 RVA: 0x000291BC File Offset: 0x000273BC
 		private void mnu_QuanLyMauSac_Click(object sender, EventArgs e)
 		{
 			try
@@ -381,12 +368,10 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600017C RID: 380 RVA: 0x00002069 File Offset: 0x00000269
 		private void t_DichTa_Click(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x0600017D RID: 381 RVA: 0x00029224 File Offset: 0x00027424
 		private void t_ShowControl_Click(object sender, EventArgs e)
 		{
 			try
@@ -406,7 +391,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600017E RID: 382 RVA: 0x00029288 File Offset: 0x00027488
 		private void mnu_UpdateColor_ToProgram_Click(object sender, EventArgs e)
 		{
 			try
@@ -430,7 +414,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600017F RID: 383 RVA: 0x00029328 File Offset: 0x00027528
 		private void mnu_UpdateColor_ToDataBase_Click(object sender, EventArgs e)
 		{
 			try
@@ -454,7 +437,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000180 RID: 384 RVA: 0x000293C8 File Offset: 0x000275C8
 		private void mnu_QuanLyKhuVuTacNghiep_Click(object sender, EventArgs e)
 		{
 			try
@@ -471,7 +453,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000181 RID: 385 RVA: 0x00029434 File Offset: 0x00027634
 		private void mnu_HideStart_Click(object sender, EventArgs e)
 		{
 			try
@@ -490,7 +471,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000182 RID: 386 RVA: 0x000294D0 File Offset: 0x000276D0
 		private void mnu_ShowStart_Click(object sender, EventArgs e)
 		{
 			try
@@ -509,7 +489,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000183 RID: 387 RVA: 0x0002956C File Offset: 0x0002776C
 		private void mnu_DanhSachDoiTuong_Click(object sender, EventArgs e)
 		{
 			try
@@ -523,7 +502,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000184 RID: 388 RVA: 0x000295C0 File Offset: 0x000277C0
 		private void mnu_ShowTop_Click(object sender, EventArgs e)
 		{
 			try
@@ -565,7 +543,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000185 RID: 389 RVA: 0x00029770 File Offset: 0x00027970
 		private void mnu_ShowButtom_Click(object sender, EventArgs e)
 		{
 			try
@@ -607,7 +584,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000186 RID: 390 RVA: 0x00029930 File Offset: 0x00027B30
 		private void mnu_ShowLeft_Click(object sender, EventArgs e)
 		{
 			try
@@ -649,7 +625,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000187 RID: 391 RVA: 0x00029AE0 File Offset: 0x00027CE0
 		private void mnu_ShowRight_Click(object sender, EventArgs e)
 		{
 			try
@@ -691,7 +666,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000188 RID: 392 RVA: 0x00029C90 File Offset: 0x00027E90
 		private void t_TaoVung_Click(object sender, EventArgs e)
 		{
 			try
@@ -712,7 +686,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000189 RID: 393 RVA: 0x00029D18 File Offset: 0x00027F18
 		private void t_DemMau_Click(object sender, EventArgs e)
 		{
 			try
@@ -745,7 +718,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600018A RID: 394 RVA: 0x00029DE8 File Offset: 0x00027FE8
 		private void t_ShowTabCell_Tick(object sender, EventArgs e)
 		{
 			try
@@ -763,7 +735,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600018B RID: 395 RVA: 0x00029E80 File Offset: 0x00028080
 		private void mnu_DatKyHieuBangLenh_Click(object sender, EventArgs e)
 		{
 			try
@@ -784,19 +755,16 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600018C RID: 396 RVA: 0x00002397 File Offset: 0x00000597
 		private void mnu_TaoVung_Click(object sender, EventArgs e)
 		{
 			this.t_TaoVung_Click(sender, e);
 		}
 
-		// Token: 0x0600018D RID: 397 RVA: 0x000023A3 File Offset: 0x000005A3
 		private void mnu_DemMau_Click(object sender, EventArgs e)
 		{
 			this.t_DemMau_Click(sender, e);
 		}
 
-		// Token: 0x0600018E RID: 398 RVA: 0x00029F08 File Offset: 0x00028108
 		private void mnu_NhayDenToaDo_RutGon_Click(object sender, EventArgs e)
 		{
 			try
@@ -817,7 +785,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600018F RID: 399 RVA: 0x00029F90 File Offset: 0x00028190
 		private void mnu_NhayDenToaDo_DayDu_Click(object sender, EventArgs e)
 		{
 			try
@@ -838,7 +805,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000190 RID: 400 RVA: 0x0002A018 File Offset: 0x00028218
 		private void mnu_XacDinhToaDo_Click(object sender, EventArgs e)
 		{
 			try
@@ -848,7 +814,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000191 RID: 401 RVA: 0x0002A058 File Offset: 0x00028258
 		private void mnu_KHTD_Click(object sender, EventArgs e)
 		{
 			try
@@ -874,7 +839,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000192 RID: 402 RVA: 0x0002A10C File Offset: 0x0002830C
 		private void t_SelectObject_Click(object sender, EventArgs e)
 		{
 			try
@@ -887,7 +851,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000193 RID: 403 RVA: 0x0002A168 File Offset: 0x00028368
 		private void t_BlackColor_Click(object sender, EventArgs e)
 		{
 			try
@@ -911,7 +874,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000194 RID: 404 RVA: 0x0002A248 File Offset: 0x00028448
 		private void t_RedColor_Click(object sender, EventArgs e)
 		{
 			try
@@ -926,7 +888,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000195 RID: 405 RVA: 0x0002A2D0 File Offset: 0x000284D0
 		private void t_BlueColor_Click(object sender, EventArgs e)
 		{
 			try
@@ -941,7 +902,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000196 RID: 406 RVA: 0x0002A358 File Offset: 0x00028558
 		private void t_DeletePartical_Click(object sender, EventArgs e)
 		{
 			try
@@ -954,7 +914,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000197 RID: 407 RVA: 0x0002A3B4 File Offset: 0x000285B4
 		private void t_DropCell_Click(object sender, EventArgs e)
 		{
 			try
@@ -967,7 +926,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000198 RID: 408 RVA: 0x0002A410 File Offset: 0x00028610
 		private void t_Rotation_Click(object sender, EventArgs e)
 		{
 			try
@@ -980,7 +938,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000199 RID: 409 RVA: 0x0002A46C File Offset: 0x0002866C
 		private void t_Mirror_Click(object sender, EventArgs e)
 		{
 			try
@@ -993,7 +950,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600019A RID: 410 RVA: 0x0002A4C8 File Offset: 0x000286C8
 		private void t_CopyElement_Click(object sender, EventArgs e)
 		{
 			try
@@ -1006,7 +962,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600019B RID: 411 RVA: 0x0002A524 File Offset: 0x00028724
 		private void t_MoveElement_Click(object sender, EventArgs e)
 		{
 			try
@@ -1019,7 +974,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600019C RID: 412 RVA: 0x0002A580 File Offset: 0x00028780
 		private void t_ScaleElement_Click(object sender, EventArgs e)
 		{
 			try
@@ -1032,7 +986,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600019D RID: 413 RVA: 0x0002A5DC File Offset: 0x000287DC
 		private void hànhĐộngTácChiếnToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 			try
@@ -1058,7 +1011,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600019E RID: 414 RVA: 0x0002A690 File Offset: 0x00028890
 		private void mnu_SoChiHuyTa_Click(object sender, EventArgs e)
 		{
 			try
@@ -1084,7 +1036,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600019F RID: 415 RVA: 0x0002A744 File Offset: 0x00028944
 		private void mnu_SoChiHuyDich_Click(object sender, EventArgs e)
 		{
 			try
@@ -1110,7 +1061,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001A0 RID: 416 RVA: 0x0002A7F8 File Offset: 0x000289F8
 		private void mnu_SoChiHuyBinhChung_Click(object sender, EventArgs e)
 		{
 			try
@@ -1136,7 +1086,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001A1 RID: 417 RVA: 0x0002A8AC File Offset: 0x00028AAC
 		private void mnu_SoChiHuyPhiaTruoc_Click(object sender, EventArgs e)
 		{
 			try
@@ -1162,7 +1111,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001A2 RID: 418 RVA: 0x0002A960 File Offset: 0x00028B60
 		private void mnu_SoChiHuyPhiaSau_Click(object sender, EventArgs e)
 		{
 			try
@@ -1188,7 +1136,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001A3 RID: 419 RVA: 0x0002AA14 File Offset: 0x00028C14
 		private void mnu_TangThietGiap_Click(object sender, EventArgs e)
 		{
 			try
@@ -1214,7 +1161,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001A4 RID: 420 RVA: 0x0002AAC8 File Offset: 0x00028CC8
 		private void mnu_PhaoBinh_Click(object sender, EventArgs e)
 		{
 			try
@@ -1240,7 +1186,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001A5 RID: 421 RVA: 0x0002AB7C File Offset: 0x00028D7C
 		private void mnu_PhongKhong_Click(object sender, EventArgs e)
 		{
 			try
@@ -1266,7 +1211,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001A6 RID: 422 RVA: 0x0002AC30 File Offset: 0x00028E30
 		private void mnu_KhongQuan_Click(object sender, EventArgs e)
 		{
 			try
@@ -1292,7 +1236,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001A7 RID: 423 RVA: 0x0002ACE4 File Offset: 0x00028EE4
 		private void mnu_TrinhSat_QuanBao_Click(object sender, EventArgs e)
 		{
 			try
@@ -1318,7 +1261,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001A8 RID: 424 RVA: 0x0002AD98 File Offset: 0x00028F98
 		private void mnu_DacCong_Click(object sender, EventArgs e)
 		{
 			try
@@ -1344,7 +1286,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001A9 RID: 425 RVA: 0x0002AE4C File Offset: 0x0002904C
 		private void mnu_HaiQuan_Click(object sender, EventArgs e)
 		{
 			try
@@ -1370,7 +1311,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001AA RID: 426 RVA: 0x0002AF00 File Offset: 0x00029100
 		private void mnu_ThongTin_Click(object sender, EventArgs e)
 		{
 			try
@@ -1396,7 +1336,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001AB RID: 427 RVA: 0x0002AFB4 File Offset: 0x000291B4
 		private void mnu_TacChienDienTu_Click(object sender, EventArgs e)
 		{
 			try
@@ -1422,7 +1361,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001AC RID: 428 RVA: 0x0002B068 File Offset: 0x00029268
 		private void mnu_CongBinh_Click(object sender, EventArgs e)
 		{
 			try
@@ -1448,7 +1386,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001AD RID: 429 RVA: 0x0002B11C File Offset: 0x0002931C
 		private void mnu_HoaHoc_Click(object sender, EventArgs e)
 		{
 			try
@@ -1474,7 +1411,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001AE RID: 430 RVA: 0x0002B1D0 File Offset: 0x000293D0
 		private void mnu_QuanSuDiaPhuong_Click(object sender, EventArgs e)
 		{
 			try
@@ -1500,7 +1436,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001AF RID: 431 RVA: 0x0002B284 File Offset: 0x00029484
 		private void mnu_DuBiDongVien_Click(object sender, EventArgs e)
 		{
 			try
@@ -1526,7 +1461,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001B0 RID: 432 RVA: 0x0002B338 File Offset: 0x00029538
 		private void mnu_BoDoiBienPhong_Click(object sender, EventArgs e)
 		{
 			try
@@ -1552,7 +1486,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001B1 RID: 433 RVA: 0x0002B3EC File Offset: 0x000295EC
 		private void mnu_BaoLoanLatDo_Click(object sender, EventArgs e)
 		{
 			try
@@ -1578,7 +1511,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001B2 RID: 434 RVA: 0x0002B4A0 File Offset: 0x000296A0
 		private void mnu_HauCan_Click(object sender, EventArgs e)
 		{
 			try
@@ -1604,7 +1536,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001B3 RID: 435 RVA: 0x0002B554 File Offset: 0x00029754
 		private void mnu_KyThuat_Click(object sender, EventArgs e)
 		{
 			try
@@ -1630,7 +1561,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001B4 RID: 436 RVA: 0x0002B608 File Offset: 0x00029808
 		private void mnu_QuanY_Click(object sender, EventArgs e)
 		{
 			try
@@ -1656,7 +1586,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001B5 RID: 437 RVA: 0x0002B6BC File Offset: 0x000298BC
 		private void mnu_CuuHoCuuNan_Click(object sender, EventArgs e)
 		{
 			try
@@ -1682,7 +1611,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001B6 RID: 438 RVA: 0x0002B770 File Offset: 0x00029970
 		private void mnu_TruongBanThaoTruongHuanLuyen_Click(object sender, EventArgs e)
 		{
 			try
@@ -1708,7 +1636,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001B7 RID: 439 RVA: 0x0002B824 File Offset: 0x00029A24
 		private void mnu_HuongTienCongChuYeu_Click(object sender, EventArgs e)
 		{
 			try
@@ -1722,7 +1649,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001B8 RID: 440 RVA: 0x0002B87C File Offset: 0x00029A7C
 		private void mnu_HuongTienCongChuYeu_ChienThuat_Click(object sender, EventArgs e)
 		{
 			try
@@ -1736,7 +1662,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001B9 RID: 441 RVA: 0x0002B8D4 File Offset: 0x00029AD4
 		private void mnu_HuongTienCongThuYeu_NetDut_Click(object sender, EventArgs e)
 		{
 			try
@@ -1750,7 +1675,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001BA RID: 442 RVA: 0x0002B92C File Offset: 0x00029B2C
 		private void mnu_HuongTienCongThuYeu_NetManh_Click(object sender, EventArgs e)
 		{
 			try
@@ -1764,7 +1688,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001BB RID: 443 RVA: 0x0002B984 File Offset: 0x00029B84
 		private void mnu_HangRaoDayThepGaiBungNhung_Click(object sender, EventArgs e)
 		{
 			try
@@ -1778,7 +1701,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001BC RID: 444 RVA: 0x0002B9DC File Offset: 0x00029BDC
 		private void mnu_HangRaoVuongChan_Click(object sender, EventArgs e)
 		{
 			try
@@ -1792,7 +1714,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001BD RID: 445 RVA: 0x0002BA34 File Offset: 0x00029C34
 		private void mnu_HangRaoThepGai_Click(object sender, EventArgs e)
 		{
 			try
@@ -1806,7 +1727,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001BE RID: 446 RVA: 0x0002BA8C File Offset: 0x00029C8C
 		private void mnu_HangRaoKemGai_Click(object sender, EventArgs e)
 		{
 			try
@@ -1820,7 +1740,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001BF RID: 447 RVA: 0x0002BAE4 File Offset: 0x00029CE4
 		private void mnu_HangRaoCayDo1_Click(object sender, EventArgs e)
 		{
 			try
@@ -1834,7 +1753,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001C0 RID: 448 RVA: 0x0002BB3C File Offset: 0x00029D3C
 		private void mnu_HangRaoCayDo2_Click(object sender, EventArgs e)
 		{
 			try
@@ -1848,7 +1766,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001C1 RID: 449 RVA: 0x0002BB94 File Offset: 0x00029D94
 		private void mnu_HangRaoCayDoCoMin1_Click(object sender, EventArgs e)
 		{
 			try
@@ -1862,7 +1779,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001C2 RID: 450 RVA: 0x0002BBEC File Offset: 0x00029DEC
 		private void mnu_HangRaoCayDoCoMin2_Click(object sender, EventArgs e)
 		{
 			try
@@ -1876,7 +1792,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001C3 RID: 451 RVA: 0x0002BC44 File Offset: 0x00029E44
 		private void mnu_HaoChongTang_Click(object sender, EventArgs e)
 		{
 			try
@@ -1890,7 +1805,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001C4 RID: 452 RVA: 0x0002BC9C File Offset: 0x00029E9C
 		private void mnu_HaoChongBoBinh_Click(object sender, EventArgs e)
 		{
 			try
@@ -1904,7 +1818,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001C5 RID: 453 RVA: 0x0002BCF4 File Offset: 0x00029EF4
 		private void mnu_DayHuuTuyenDien_Click(object sender, EventArgs e)
 		{
 			try
@@ -1918,7 +1831,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001C6 RID: 454 RVA: 0x0002BD4C File Offset: 0x00029F4C
 		private void mnu_CapDaChien_Click(object sender, EventArgs e)
 		{
 			try
@@ -1932,7 +1844,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001C7 RID: 455 RVA: 0x0002BDA4 File Offset: 0x00029FA4
 		private void mnu_RaDaPhatHienKhongLienTuc_Click(object sender, EventArgs e)
 		{
 			try
@@ -1946,7 +1857,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001C8 RID: 456 RVA: 0x0002BDFC File Offset: 0x00029FFC
 		private void mnu_RanhGioiQuocGia_Click(object sender, EventArgs e)
 		{
 			try
@@ -1960,7 +1870,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001C9 RID: 457 RVA: 0x0002BE54 File Offset: 0x0002A054
 		private void mnu_RanhGioiTinh_Click(object sender, EventArgs e)
 		{
 			try
@@ -1974,7 +1883,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001CA RID: 458 RVA: 0x0002BEAC File Offset: 0x0002A0AC
 		private void mnu_RanhGioiHuyen_Click(object sender, EventArgs e)
 		{
 			try
@@ -1988,7 +1896,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001CB RID: 459 RVA: 0x0002BF04 File Offset: 0x0002A104
 		private void mnu_RanhGioiXa_Click(object sender, EventArgs e)
 		{
 			try
@@ -2002,7 +1909,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001CC RID: 460 RVA: 0x0002BF5C File Offset: 0x0002A15C
 		private void mnu_RanhGioi1_Click(object sender, EventArgs e)
 		{
 			try
@@ -2016,7 +1922,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001CD RID: 461 RVA: 0x0002BE54 File Offset: 0x0002A054
 		private void mnu_RanhGioi2_Click(object sender, EventArgs e)
 		{
 			try
@@ -2030,7 +1935,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001CE RID: 462 RVA: 0x0002BFB4 File Offset: 0x0002A1B4
 		private void mnu_GioiHanKhuVucHiepDong_Click(object sender, EventArgs e)
 		{
 			try
@@ -2044,7 +1948,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001CF RID: 463 RVA: 0x0002C00C File Offset: 0x0002A20C
 		private void mnu_DuongOngDanXangDau_CoDinh_Click(object sender, EventArgs e)
 		{
 			try
@@ -2058,7 +1961,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001D0 RID: 464 RVA: 0x0002C064 File Offset: 0x0002A264
 		private void mnu_DuongOngDanXangDau_DaChien_Click(object sender, EventArgs e)
 		{
 			try
@@ -2072,7 +1974,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001D1 RID: 465 RVA: 0x0002C0BC File Offset: 0x0002A2BC
 		private void mnu_DoiHinhHanhQuan_Click(object sender, EventArgs e)
 		{
 			try
@@ -2086,7 +1987,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001D2 RID: 466 RVA: 0x0002C114 File Offset: 0x0002A314
 		private void mnu_CanCuChienDau_Click(object sender, EventArgs e)
 		{
 			try
@@ -2100,7 +2000,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001D3 RID: 467 RVA: 0x0002C16C File Offset: 0x0002A36C
 		private void mnu_CuaMo_Click(object sender, EventArgs e)
 		{
 			try
@@ -2114,14 +2013,12 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001D4 RID: 468 RVA: 0x0002C1C4 File Offset: 0x0002A3C4
 		private void mnu_About_Click(object sender, EventArgs e)
 		{
 			AboutBox1 aboutBox = new AboutBox1();
 			aboutBox.ShowDialog(this);
 		}
 
-		// Token: 0x060001D5 RID: 469 RVA: 0x0002C1E0 File Offset: 0x0002A3E0
 		private void mnu_ShowLineStyleControl_Click(object sender, EventArgs e)
 		{
 			if (!StaticObjects.DefineObject.ShowLineStyleControl)
@@ -2136,14 +2033,12 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001D6 RID: 470 RVA: 0x0002C22C File Offset: 0x0002A42C
 		private void mnu_NamAnh_Click(object sender, EventArgs e)
 		{
 			Transform transform = new Transform();
 			transform.RunImageTransform(this);
 		}
 
-		// Token: 0x060001D7 RID: 471 RVA: 0x0002C248 File Offset: 0x0002A448
 		private void testImageToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 			ElementEnumerator selectedElements =  StaticObjects.DefineObject.MicroApp.ActiveModelReference.GetSelectedElements();
@@ -2167,24 +2062,20 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001D8 RID: 472 RVA: 0x0002C2E8 File Offset: 0x0002A4E8
 		private void mnu_DatKhoGiay_Click(object sender, EventArgs e)
 		{
 			FrmDatKhoGiay frmDatKhoGiay = new FrmDatKhoGiay();
 			frmDatKhoGiay.Show(this);
 		}
 
-		// Token: 0x060001D9 RID: 473 RVA: 0x00002069 File Offset: 0x00000269
 		private void mnu_ChuyenSang3D_Click(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x060001DA RID: 474 RVA: 0x00002069 File Offset: 0x00000269
 		private void mnu_DatCacDiemChuan_Click(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x060001DB RID: 475 RVA: 0x0002C304 File Offset: 0x0002A504
 		private void mnu_ChuyenDiemChuanSangSkyLine_Click(object sender, EventArgs e)
 		{
 			try
@@ -2207,12 +2098,10 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x060001DC RID: 476 RVA: 0x00002069 File Offset: 0x00000269
 		private void mnu_ChuanHoa_Click(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x060001DD RID: 477 RVA: 0x0002C390 File Offset: 0x0002A590
 		private void mnu_DatDiemChuan_Click(object sender, EventArgs e)
 		{
 			try
@@ -2234,7 +2123,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001DE RID: 478 RVA: 0x0002C420 File Offset: 0x0002A620
 		private void mnu_ChuyenSangSKL_Click(object sender, EventArgs e)
 		{
 			try
@@ -2249,7 +2137,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001DF RID: 479 RVA: 0x0002C47C File Offset: 0x0002A67C
 		private void toolStripButton_LoaiBoDiemThua_Click(object sender, EventArgs e)
 		{
 			try
@@ -2266,23 +2153,19 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x060001E0 RID: 480 RVA: 0x00002069 File Offset: 0x00000269
 		private void t_GiaiDoan_Click(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x060001E1 RID: 481 RVA: 0x000023AF File Offset: 0x000005AF
 		public void TestParen()
 		{
 			MessageBox.Show("Testparen");
 		}
 
-		// Token: 0x060001E2 RID: 482 RVA: 0x00002069 File Offset: 0x00000269
 		private void thanhStartToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x060001E3 RID: 483 RVA: 0x0002C4F0 File Offset: 0x0002A6F0
 		private void mnu_ChuyenFont_Click(object sender, EventArgs e)
 		{
 			try
@@ -2293,7 +2176,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x060001E4 RID: 484 RVA: 0x0002C528 File Offset: 0x0002A728
 		private void t_DoiMauDoiTuong_Click(object sender, EventArgs e)
 		{
 			try
@@ -2354,7 +2236,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x060001E5 RID: 485 RVA: 0x0002C708 File Offset: 0x0002A908
 		private void timer_DichTa_Tick(object sender, EventArgs e)
 		{
 			try
@@ -2365,7 +2246,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x04000102 RID: 258
 		private Timer t_ShowTabCell = new Timer();
 	}
 }

@@ -11,27 +11,22 @@ using StaticObjects;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000010 RID: 16
 	public partial class FrmDatCell : Form
 	{
-		// Token: 0x06000107 RID: 263 RVA: 0x000021E5 File Offset: 0x000003E5
 		public FrmDatCell()
 		{
 			this.InitializeComponent();
 		}
 
-		// Token: 0x06000108 RID: 264 RVA: 0x00002205 File Offset: 0x00000405
 		public void Init(CellInfo _CellActive)
 		{
 			this.CellActive = _CellActive;
 		}
 
-		// Token: 0x06000109 RID: 265 RVA: 0x00002069 File Offset: 0x00000269
 		private void FrmDatCell_Load(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x0600010A RID: 266 RVA: 0x000200A0 File Offset: 0x0001E2A0
 		private void button1_Click(object sender, EventArgs e)
 		{
 			try
@@ -131,12 +126,10 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600010B RID: 267 RVA: 0x00002069 File Offset: 0x00000269
 		private void tb_ToaDo_TextChanged(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x0600010C RID: 268 RVA: 0x000204F0 File Offset: 0x0001E6F0
 		private void tb_ToaDo_KeyUp(object sender, KeyEventArgs e)
 		{
 			try
@@ -168,13 +161,11 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600010F RID: 271 RVA: 0x0000220F File Offset: 0x0000040F
 		private void FrmDatCell_FormClosed(object sender, FormClosedEventArgs e)
 		{
 			this.isShow = false;
 		}
 
-		// Token: 0x04000096 RID: 150
 		public CellInfo CellActive;
 	}
 }

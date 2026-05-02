@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000015 RID: 21
 	public partial class FrmDoiMauChoElement : global::System.Windows.Forms.Form
 	{
-		// Token: 0x06000134 RID: 308 RVA: 0x00024FAC File Offset: 0x000231AC
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -13,7 +11,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x06000135 RID: 309 RVA: 0x00024FE4 File Offset: 0x000231E4
 		private void InitializeComponent()
 		{
 			this.dataGridView1 = new global::System.Windows.Forms.DataGridView();
@@ -71,22 +68,16 @@
 			base.PerformLayout();
 		}
 
-		// Token: 0x040000CF RID: 207
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x040000D0 RID: 208
 		private global::System.Windows.Forms.DataGridView dataGridView1;
 
-		// Token: 0x040000D1 RID: 209
 		private global::System.Windows.Forms.DataGridViewTextBoxColumn MauChinh;
 
-		// Token: 0x040000D2 RID: 210
 		private global::System.Windows.Forms.DataGridViewTextBoxColumn MauThayThe;
 
-		// Token: 0x040000D3 RID: 211
 		private global::System.Windows.Forms.Label label1;
 
-		// Token: 0x040000D4 RID: 212
 		private global::System.Windows.Forms.Button b_ChapNhan;
 	}
 }

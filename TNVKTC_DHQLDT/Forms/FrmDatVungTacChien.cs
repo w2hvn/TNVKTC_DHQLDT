@@ -9,21 +9,17 @@ using TNVKTC_DHQLDT.Properties;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000013 RID: 19
 	public partial class FrmDatVungTacChien : Form
 	{
-		// Token: 0x06000121 RID: 289 RVA: 0x0000226F File Offset: 0x0000046F
 		public FrmDatVungTacChien()
 		{
 			this.InitializeComponent();
 		}
 
-		// Token: 0x06000122 RID: 290 RVA: 0x00002069 File Offset: 0x00000269
 		private void FrmDatVungTacChien_Load(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x06000123 RID: 291 RVA: 0x00023040 File Offset: 0x00021240
 		private void b_Scan_Click(object sender, EventArgs e)
 		{
 			try
@@ -112,7 +108,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000124 RID: 292 RVA: 0x00023354 File Offset: 0x00021554
 		private void b_ChapNhan_Click(object sender, EventArgs e)
 		{
 			try
@@ -145,10 +140,8 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x040000B2 RID: 178
 		public Bentley.Interop.MicroStationDGN.Application MicroApp;
 
-		// Token: 0x040000B3 RID: 179
 		public KhuVucTacNghiep cVungTacNgiep;
 	}
 }

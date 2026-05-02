@@ -9,22 +9,18 @@ using StaticObjects;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000021 RID: 33
 	public partial class FrmThongTinChuyenDoi : Form
 	{
-		// Token: 0x0600025B RID: 603 RVA: 0x00002517 File Offset: 0x00000717
 		public FrmThongTinChuyenDoi()
 		{
 			this.InitializeComponent();
 		}
 
-		// Token: 0x0600025C RID: 604 RVA: 0x000021C2 File Offset: 0x000003C2
 		private void b_Thoat_Click(object sender, EventArgs e)
 		{
 			this.DestroyHandle();
 		}
 
-		// Token: 0x0600025D RID: 605 RVA: 0x0003AE8C File Offset: 0x0003908C
 		private void b_ThucHien_Click(object sender, EventArgs e)
 		{
 			try
@@ -120,7 +116,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x0600025E RID: 606 RVA: 0x0003B2DC File Offset: 0x000394DC
 		private void FrmThongTinChuyenDoi_Load(object sender, EventArgs e)
 		{
 			try
@@ -140,13 +135,10 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x0400023F RID: 575
 		public bool isCancel = true;
 
-		// Token: 0x04000240 RID: 576
 		public double kinhtuyentruc;
 
-		// Token: 0x04000241 RID: 577
 		public int Zone;
 	}
 }

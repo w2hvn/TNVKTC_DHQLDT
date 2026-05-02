@@ -7,17 +7,14 @@ using StaticObjects;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000024 RID: 36
 	public partial class FrmHieuUng : Form
 	{
-		// Token: 0x06000274 RID: 628 RVA: 0x00002563 File Offset: 0x00000763
 		public FrmHieuUng()
 		{
 			this.InitializeComponent();
 			this.dgr_HieuUng.CellContentClick += this.dgr_HieuUng_CellContentClick;
 		}
 
-		// Token: 0x06000275 RID: 629 RVA: 0x0003C568 File Offset: 0x0003A768
 		private void dgr_HieuUng_CellContentClick(object sender, DataGridViewCellEventArgs e)
 		{
 			string text =  StaticObjects.DefineObject.MicroApp.ActiveDesignFile.Name;
@@ -95,7 +92,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000276 RID: 630 RVA: 0x0003C96C File Offset: 0x0003AB6C
 		private void mnu_BayDenViTriHienTai_Click(object sender, EventArgs e)
 		{
 			if (this.ArrHieuUng == null)
@@ -154,7 +150,6 @@ namespace TNVKTC_DHQLDT
 			taoHieuUng.WriteInfo(text2, this.ArrHieuUng);
 		}
 
-		// Token: 0x06000277 RID: 631 RVA: 0x0003CB90 File Offset: 0x0003AD90
 		public void TaoHieuUngNhapNhay(ArrayList arrIdElement)
 		{
 			try
@@ -218,7 +213,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000278 RID: 632 RVA: 0x0003CDE4 File Offset: 0x0003AFE4
 		public void TaoHieuUngAnDoiTuong(ArrayList arrIdElement)
 		{
 			try
@@ -282,7 +276,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000279 RID: 633 RVA: 0x0003D038 File Offset: 0x0003B238
 		public void TaoHieuUngHienDoiTuong(ArrayList arrIdElement)
 		{
 			try
@@ -346,13 +339,11 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x0600027A RID: 634 RVA: 0x0000259F File Offset: 0x0000079F
 		private void FrmHieuUng_Load(object sender, EventArgs e)
 		{
 			this.LoadHieuUng();
 		}
 
-		// Token: 0x0600027B RID: 635 RVA: 0x0003D28C File Offset: 0x0003B48C
 		private string ChuyenTuSoSangKieuHieuUng(int kieuhieuung)
 		{
 			string result;
@@ -390,7 +381,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600027C RID: 636 RVA: 0x0003D314 File Offset: 0x0003B514
 		private void LoadHieuUng()
 		{
 			try
@@ -416,7 +406,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x0600027D RID: 637 RVA: 0x0003D438 File Offset: 0x0003B638
 		private void mnu_LuHieuUng_Click(object sender, EventArgs e)
 		{
 			try
@@ -468,7 +457,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600027E RID: 638 RVA: 0x0003D5C4 File Offset: 0x0003B7C4
 		private void mnu_QuayQuanhMotViTri_Click(object sender, EventArgs e)
 		{
 			if (this.ArrHieuUng == null)
@@ -530,7 +518,6 @@ namespace TNVKTC_DHQLDT
 			taoHieuUng.WriteInfo(text2, this.ArrHieuUng);
 		}
 
-		// Token: 0x0600027F RID: 639 RVA: 0x0003D808 File Offset: 0x0003BA08
 		private void nhấpNháyĐốiTượngToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 			FrmDSDoiTuongAn frmDSDoiTuongAn = new FrmDSDoiTuongAn();
@@ -540,12 +527,10 @@ namespace TNVKTC_DHQLDT
 			frmDSDoiTuongAn.Show(this);
 		}
 
-		// Token: 0x06000280 RID: 640 RVA: 0x00002069 File Offset: 0x00000269
 		private void dgr_HieuUng_CellContentClick_1(object sender, DataGridViewCellEventArgs e)
 		{
 		}
 
-		// Token: 0x06000281 RID: 641 RVA: 0x0003D83C File Offset: 0x0003BA3C
 		private void ẩnĐốiTượngToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 			try
@@ -559,7 +544,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000282 RID: 642 RVA: 0x0003D888 File Offset: 0x0003BA88
 		private void hiệnĐốiTượngToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 			try
@@ -573,7 +557,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x04000259 RID: 601
 		public ArrayList ArrHieuUng = new ArrayList();
 	}
 }

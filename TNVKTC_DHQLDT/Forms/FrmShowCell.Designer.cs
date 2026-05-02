@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x0200001D RID: 29
 	public partial class FrmShowCell : global::System.Windows.Forms.Form
 	{
-		// Token: 0x06000210 RID: 528 RVA: 0x00033D48 File Offset: 0x00031F48
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -13,7 +11,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x06000211 RID: 529 RVA: 0x00033D80 File Offset: 0x00031F80
 		private void InitializeComponent()
 		{
 			this.components = new global::System.ComponentModel.Container();
@@ -77,28 +74,20 @@
 			base.ResumeLayout(false);
 		}
 
-		// Token: 0x040001C4 RID: 452
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x040001C5 RID: 453
 		private global::System.Windows.Forms.ContextMenuStrip contextMenuStrip1;
 
-		// Token: 0x040001C6 RID: 454
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_25;
 
-		// Token: 0x040001C7 RID: 455
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_30;
 
-		// Token: 0x040001C8 RID: 456
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_35;
 
-		// Token: 0x040001C9 RID: 457
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_40;
 
-		// Token: 0x040001CA RID: 458
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_45;
 
-		// Token: 0x040001CB RID: 459
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_50;
 	}
 }

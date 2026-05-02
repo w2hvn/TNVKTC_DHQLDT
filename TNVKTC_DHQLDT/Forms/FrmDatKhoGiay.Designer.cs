@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000012 RID: 18
 	public partial class FrmDatKhoGiay : global::System.Windows.Forms.Form
 	{
-		// Token: 0x0600011F RID: 287 RVA: 0x00022320 File Offset: 0x00020520
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -13,7 +11,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x06000120 RID: 288 RVA: 0x00022358 File Offset: 0x00020558
 		private void InitializeComponent()
 		{
 			this.button1 = new global::System.Windows.Forms.Button();
@@ -205,61 +202,42 @@
 			base.PerformLayout();
 		}
 
-		// Token: 0x0400009F RID: 159
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x040000A0 RID: 160
 		private global::System.Windows.Forms.Button button1;
 
-		// Token: 0x040000A1 RID: 161
 		private global::System.Windows.Forms.Label label1;
 
-		// Token: 0x040000A2 RID: 162
 		private global::System.Windows.Forms.ComboBox cb_KhoGiay;
 
-		// Token: 0x040000A3 RID: 163
 		private global::System.Windows.Forms.Label label2;
 
-		// Token: 0x040000A4 RID: 164
 		private global::System.Windows.Forms.ComboBox cb_NgangDoc;
 
-		// Token: 0x040000A5 RID: 165
 		private global::System.Windows.Forms.Label label3;
 
-		// Token: 0x040000A6 RID: 166
 		private global::System.Windows.Forms.Label label4;
 
-		// Token: 0x040000A7 RID: 167
 		private global::System.Windows.Forms.TextBox tb_LeTrai;
 
-		// Token: 0x040000A8 RID: 168
 		private global::System.Windows.Forms.Label label5;
 
-		// Token: 0x040000A9 RID: 169
 		private global::System.Windows.Forms.Label label6;
 
-		// Token: 0x040000AA RID: 170
 		private global::System.Windows.Forms.Label label7;
 
-		// Token: 0x040000AB RID: 171
 		private global::System.Windows.Forms.TextBox tb_LePhai;
 
-		// Token: 0x040000AC RID: 172
 		private global::System.Windows.Forms.Label label8;
 
-		// Token: 0x040000AD RID: 173
 		private global::System.Windows.Forms.Label label9;
 
-		// Token: 0x040000AE RID: 174
 		private global::System.Windows.Forms.Label label10;
 
-		// Token: 0x040000AF RID: 175
 		private global::System.Windows.Forms.Label label11;
 
-		// Token: 0x040000B0 RID: 176
 		private global::System.Windows.Forms.TextBox tb_LeTren;
 
-		// Token: 0x040000B1 RID: 177
 		private global::System.Windows.Forms.TextBox tb_LeDuoi;
 	}
 }

@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x0200000F RID: 15
 	public partial class FrmDanhMucTyLe : global::System.Windows.Forms.Form
 	{
-		// Token: 0x06000105 RID: 261 RVA: 0x0001FFFC File Offset: 0x0001E1FC
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -13,7 +11,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x06000106 RID: 262 RVA: 0x00020034 File Offset: 0x0001E234
 		private void InitializeComponent()
 		{
 			base.SuspendLayout();
@@ -25,7 +22,6 @@
 			base.ResumeLayout(false);
 		}
 
-		// Token: 0x04000094 RID: 148
 		private global::System.ComponentModel.IContainer components = null;
 	}
 }

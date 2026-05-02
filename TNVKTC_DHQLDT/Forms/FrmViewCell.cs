@@ -9,17 +9,14 @@ using StaticObjects;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000022 RID: 34
 	public partial class FrmViewCell : Form
 	{
-		// Token: 0x06000261 RID: 609 RVA: 0x0003BC54 File Offset: 0x00039E54
 		public FrmViewCell()
 		{
 			this.InitializeComponent();
 			this.width = (this.height = 16);
 		}
 
-		// Token: 0x06000262 RID: 610 RVA: 0x0003BCA8 File Offset: 0x00039EA8
 		private void listview_SelectedIndexChanged(object sender, EventArgs e)
 		{
 			try
@@ -105,7 +102,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000263 RID: 611 RVA: 0x0003BFA0 File Offset: 0x0003A1A0
 		private void Form1_Load(object sender, EventArgs e)
 		{
 			this.listview.ItemSelectionChanged += this.listview_ItemSelectionChanged;
@@ -114,25 +110,21 @@ namespace TNVKTC_DHQLDT
 			this.listview.ItemCheck += this.listview_ItemCheck;
 		}
 
-		// Token: 0x06000264 RID: 612 RVA: 0x00002537 File Offset: 0x00000737
 		private void listview_ItemCheck(object sender, ItemCheckEventArgs e)
 		{
 			MessageBox.Show("afasdfasdfas");
 		}
 
-		// Token: 0x06000265 RID: 613 RVA: 0x0003C000 File Offset: 0x0003A200
 		private void listview_ColumnClick(object sender, ColumnClickEventArgs e)
 		{
 			MessageBox.Show(e.Column.ToString());
 		}
 
-		// Token: 0x06000266 RID: 614 RVA: 0x00002545 File Offset: 0x00000745
 		private void listview_ItemSelectionChanged(object sender, ListViewItemSelectionChangedEventArgs e)
 		{
 			MessageBox.Show(e.Item.Name);
 		}
 
-		// Token: 0x06000267 RID: 615 RVA: 0x0003C024 File Offset: 0x0003A224
 		public void LoadCell(bool create)
 		{
 			try
@@ -160,27 +152,21 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000268 RID: 616 RVA: 0x00002069 File Offset: 0x00000269
 		private void listView1_SelectedIndexChanged(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x0600026B RID: 619 RVA: 0x00002559 File Offset: 0x00000759
 		private void FrmViewCell_FormClosed(object sender, FormClosedEventArgs e)
 		{
 			this.show = false;
 		}
 
-		// Token: 0x0400024F RID: 591
 		private ImageList imagelist = new ImageList();
 
-		// Token: 0x04000251 RID: 593
 		public string ThuMuc = "";
 
-		// Token: 0x04000252 RID: 594
 		public int width;
 
-		// Token: 0x04000253 RID: 595
 		public int height;
 	}
 }

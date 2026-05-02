@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000020 RID: 32
 	public partial class FrmTabCell : global::System.Windows.Forms.Form
 	{
-		// Token: 0x06000257 RID: 599 RVA: 0x00039814 File Offset: 0x00037A14
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -13,7 +11,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x06000258 RID: 600 RVA: 0x0003984C File Offset: 0x00037A4C
 		private void InitializeComponent()
 		{
 			this.components = new global::System.ComponentModel.Container();
@@ -360,115 +357,78 @@
 			base.ResumeLayout(false);
 		}
 
-		// Token: 0x0400021A RID: 538
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x0400021B RID: 539
 		private global::System.Windows.Forms.TabControl Tab_Main;
 
-		// Token: 0x0400021C RID: 540
 		private global::System.Windows.Forms.TabPage t_KHQSTD;
 
-		// Token: 0x0400021D RID: 541
 		private global::System.Windows.Forms.TabPage t_HDTC;
 
-		// Token: 0x0400021E RID: 542
 		private global::System.Windows.Forms.TabPage t_CoChiHuyTa;
 
-		// Token: 0x0400021F RID: 543
 		private global::System.Windows.Forms.TabPage t_CoChiHuyDich;
 
-		// Token: 0x04000220 RID: 544
 		private global::System.Windows.Forms.TabPage t_CoBinhChung;
 
-		// Token: 0x04000221 RID: 545
 		private global::System.Windows.Forms.TabPage t_SCHPT;
 
-		// Token: 0x04000222 RID: 546
 		private global::System.Windows.Forms.TabPage t_SCHPS;
 
-		// Token: 0x04000223 RID: 547
 		private global::System.Windows.Forms.TabPage t_BB;
 
-		// Token: 0x04000224 RID: 548
 		private global::System.Windows.Forms.TabPage t_TTG;
 
-		// Token: 0x04000225 RID: 549
 		private global::System.Windows.Forms.TabPage t_PB;
 
-		// Token: 0x04000226 RID: 550
 		private global::System.Windows.Forms.TabPage t_PK;
 
-		// Token: 0x04000227 RID: 551
 		private global::System.Windows.Forms.TabPage t_KQ;
 
-		// Token: 0x04000228 RID: 552
 		private global::System.Windows.Forms.TabPage t_TS;
 
-		// Token: 0x04000229 RID: 553
 		private global::System.Windows.Forms.TabPage t_DC;
 
-		// Token: 0x0400022A RID: 554
 		private global::System.Windows.Forms.TabPage t_TT;
 
-		// Token: 0x0400022B RID: 555
 		private global::System.Windows.Forms.TabPage t_TCDT;
 
-		// Token: 0x0400022C RID: 556
 		private global::System.Windows.Forms.TabPage t_CB;
 
-		// Token: 0x0400022D RID: 557
 		private global::System.Windows.Forms.TabPage t_HH;
 
-		// Token: 0x0400022E RID: 558
 		private global::System.Windows.Forms.TabPage t_HQ;
 
-		// Token: 0x0400022F RID: 559
 		private global::System.Windows.Forms.TabPage t_QSDP;
 
-		// Token: 0x04000230 RID: 560
 		private global::System.Windows.Forms.TabPage t_DBDV;
 
-		// Token: 0x04000231 RID: 561
 		private global::System.Windows.Forms.TabPage t_BDBP;
 
-		// Token: 0x04000232 RID: 562
 		private global::System.Windows.Forms.TabPage t_BLLD;
 
-		// Token: 0x04000233 RID: 563
 		private global::System.Windows.Forms.TabPage t_HC;
 
-		// Token: 0x04000234 RID: 564
 		private global::System.Windows.Forms.TabPage t_KT;
 
-		// Token: 0x04000235 RID: 565
 		private global::System.Windows.Forms.TabPage t_QY;
 
-		// Token: 0x04000236 RID: 566
 		private global::System.Windows.Forms.TabPage t_CHCN;
 
-		// Token: 0x04000237 RID: 567
 		private global::System.Windows.Forms.TabPage t_TBTTHL;
 
-		// Token: 0x04000238 RID: 568
 		private global::System.Windows.Forms.ContextMenuStrip contextMenuStrip1;
 
-		// Token: 0x04000239 RID: 569
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_ShowTop;
 
-		// Token: 0x0400023A RID: 570
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_ShowButtom;
 
-		// Token: 0x0400023B RID: 571
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_ShowLeft;
 
-		// Token: 0x0400023C RID: 572
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_ShowRight;
 
-		// Token: 0x0400023D RID: 573
 		private global::System.Windows.Forms.ToolStripSeparator toolStripSeparator1;
 
-		// Token: 0x0400023E RID: 574
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_Hide;
 	}
 }

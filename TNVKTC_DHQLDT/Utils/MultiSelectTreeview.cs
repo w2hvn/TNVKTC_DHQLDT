@@ -5,12 +5,8 @@ using System.Windows.Forms;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000031 RID: 49
 	public class MultiSelectTreeview : TreeView
 	{
-		// Token: 0x1700004C RID: 76
-		// (get) Token: 0x06000352 RID: 850 RVA: 0x00042940 File Offset: 0x00040B40
-		// (set) Token: 0x06000353 RID: 851 RVA: 0x00042958 File Offset: 0x00040B58
 		public List<TreeNode> SelectedNodes
 		{
 			get
@@ -30,9 +26,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x1700004D RID: 77
-		// (get) Token: 0x06000354 RID: 852 RVA: 0x000429C4 File Offset: 0x00040BC4
-		// (set) Token: 0x06000355 RID: 853 RVA: 0x000429DC File Offset: 0x00040BDC
 		public new TreeNode SelectedNode
 		{
 			get
@@ -49,14 +42,12 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000356 RID: 854 RVA: 0x000028FA File Offset: 0x00000AFA
 		public MultiSelectTreeview()
 		{
 			this.m_SelectedNodes = new List<TreeNode>();
 			base.SelectedNode = null;
 		}
 
-		// Token: 0x06000357 RID: 855 RVA: 0x00042A04 File Offset: 0x00040C04
 		protected override void OnGotFocus(EventArgs e)
 		{
 			try
@@ -73,7 +64,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000358 RID: 856 RVA: 0x00042A68 File Offset: 0x00040C68
 		protected override void OnMouseDown(MouseEventArgs e)
 		{
 			try
@@ -100,7 +90,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000359 RID: 857 RVA: 0x00042B48 File Offset: 0x00040D48
 		protected override void OnMouseUp(MouseEventArgs e)
 		{
 			try
@@ -126,7 +115,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600035A RID: 858 RVA: 0x00042C1C File Offset: 0x00040E1C
 		protected override void OnItemDrag(ItemDragEventArgs e)
 		{
 			try
@@ -148,7 +136,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600035B RID: 859 RVA: 0x00042C90 File Offset: 0x00040E90
 		protected override void OnBeforeSelect(TreeViewCancelEventArgs e)
 		{
 			try
@@ -163,7 +150,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600035C RID: 860 RVA: 0x00042CD8 File Offset: 0x00040ED8
 		protected override void OnAfterSelect(TreeViewEventArgs e)
 		{
 			try
@@ -177,7 +163,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600035D RID: 861 RVA: 0x00042D18 File Offset: 0x00040F18
 		protected override void OnKeyDown(KeyEventArgs e)
 		{
 			base.OnKeyDown(e);
@@ -324,7 +309,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600035E RID: 862 RVA: 0x000431F4 File Offset: 0x000413F4
 		private void SelectNode(TreeNode node)
 		{
 			try
@@ -448,7 +432,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600035F RID: 863 RVA: 0x0004350C File Offset: 0x0004170C
 		private void ClearSelectedNodes()
 		{
 			try
@@ -466,7 +449,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000360 RID: 864 RVA: 0x000435A4 File Offset: 0x000417A4
 		private void SelectSingleNode(TreeNode node)
 		{
 			if (node != null)
@@ -477,7 +459,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000361 RID: 865 RVA: 0x000435D8 File Offset: 0x000417D8
 		private void ToggleNode(TreeNode node, bool bSelectNode)
 		{
 			if (bSelectNode)
@@ -498,16 +479,13 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000362 RID: 866 RVA: 0x0000291F File Offset: 0x00000B1F
 		private void HandleException(Exception ex)
 		{
 			MessageBox.Show(ex.Message);
 		}
 
-		// Token: 0x040002BD RID: 701
 		private List<TreeNode> m_SelectedNodes = null;
 
-		// Token: 0x040002BE RID: 702
 		private TreeNode m_SelectedNode;
 	}
 }

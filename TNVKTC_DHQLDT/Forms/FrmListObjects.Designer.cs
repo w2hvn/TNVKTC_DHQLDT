@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000019 RID: 25
 	public partial class FrmListObjects : global::System.Windows.Forms.Form
 	{
-		// Token: 0x0600016C RID: 364 RVA: 0x0002804C File Offset: 0x0002624C
 		protected override void Dispose(bool disposing)
 		{
 			disposing = false;
@@ -14,7 +12,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x0600016D RID: 365 RVA: 0x00028088 File Offset: 0x00026288
 		private void InitializeComponent()
 		{
 			this.components = new global::System.ComponentModel.Container();
@@ -105,31 +102,22 @@
 			base.ResumeLayout(false);
 		}
 
-		// Token: 0x040000F9 RID: 249
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x040000FA RID: 250
 		private global::System.Windows.Forms.Timer t_Save;
 
-		// Token: 0x040000FB RID: 251
 		private global::System.Windows.Forms.ContextMenuStrip mnu_ListObjects;
 
-		// Token: 0x040000FC RID: 252
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_AddGroupElem;
 
-		// Token: 0x040000FD RID: 253
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_SaveObjects;
 
-		// Token: 0x040000FE RID: 254
 		private global::TNVKTC_DHQLDT.MultiSelectTreeview tv_ListObjects;
 
-		// Token: 0x040000FF RID: 255
 		private global::System.Windows.Forms.ImageList imageList1;
 
-		// Token: 0x04000100 RID: 256
 		private global::System.Windows.Forms.TextBox tb_KeyIn;
 
-		// Token: 0x04000101 RID: 257
 		private global::System.Windows.Forms.TableLayoutPanel tableLayoutPanel1;
 	}
 }

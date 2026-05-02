@@ -11,10 +11,8 @@ using StaticObjects;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000030 RID: 48
 	public class LoadCell
 	{
-		// Token: 0x0600033A RID: 826 RVA: 0x00040518 File Offset: 0x0003E718
 		public void Init(string _ThuMuc, int ButtonSize)
 		{
 			try
@@ -29,7 +27,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600033B RID: 827 RVA: 0x00040574 File Offset: 0x0003E774
 		protected bool LoadInofCell()
 		{
 			bool result;
@@ -53,7 +50,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600033C RID: 828 RVA: 0x000405E8 File Offset: 0x0003E7E8
 		protected int SumCell()
 		{
 			int result;
@@ -82,7 +78,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600033D RID: 829 RVA: 0x0004066C File Offset: 0x0003E86C
 		protected bool InsertControl(int numcell, TabPage tabpage)
 		{
 			bool result;
@@ -164,7 +159,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600033E RID: 830 RVA: 0x000409D0 File Offset: 0x0003EBD0
 		private void layout_MouseClick(object sender, MouseEventArgs e)
 		{
 			if (e.Button == MouseButtons.Left)
@@ -172,7 +166,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600033F RID: 831 RVA: 0x000409F4 File Offset: 0x0003EBF4
 		protected bool InsertControl(int sohang, ArrayList arrcellname, string ThuMuc, TabPage tabpage)
 		{
 			bool result;
@@ -259,7 +252,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x06000340 RID: 832 RVA: 0x00040E24 File Offset: 0x0003F024
 		protected bool InsertControl(ArrayList arrcellname, string ThuMuc, Form tabpage)
 		{
 			bool result;
@@ -370,7 +362,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x06000341 RID: 833 RVA: 0x00041390 File Offset: 0x0003F590
 		public bool LoadThuVienCell(CellInfo cell)
 		{
 			bool result;
@@ -445,7 +436,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x06000342 RID: 834 RVA: 0x000415E8 File Offset: 0x0003F7E8
 		private void Button_Click(object sender, EventArgs e)
 		{
 			try
@@ -485,7 +475,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000343 RID: 835 RVA: 0x00041748 File Offset: 0x0003F948
 		protected void GetCellName(ref string[] cellname, int cellcount)
 		{
 			try
@@ -509,7 +498,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000344 RID: 836 RVA: 0x000417E0 File Offset: 0x0003F9E0
 		protected void GetCell(ref CellElement[] cell, int cellcount)
 		{
 			try
@@ -534,7 +522,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000345 RID: 837 RVA: 0x00041894 File Offset: 0x0003FA94
 		protected string LayTenCell(string TenCell)
 		{
 			string result;
@@ -565,7 +552,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x06000346 RID: 838 RVA: 0x00041960 File Offset: 0x0003FB60
 		protected void DrawCell(Button button, CellElement ocell, CellElement[] allcell)
 		{
 			try
@@ -710,7 +696,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000347 RID: 839 RVA: 0x00041EBC File Offset: 0x000400BC
 		protected string DrawCell(CellElement ocell, CellElement[] allcell)
 		{
 			string result;
@@ -857,7 +842,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x06000348 RID: 840 RVA: 0x000423E8 File Offset: 0x000405E8
 		public void ShowCell(TabPage tabpage)
 		{
 			try
@@ -893,7 +877,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000349 RID: 841 RVA: 0x000424B4 File Offset: 0x000406B4
 		private void DeleteAllObject(TabPage tabpage)
 		{
 			try
@@ -916,7 +899,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600034A RID: 842 RVA: 0x00042558 File Offset: 0x00040758
 		public void ReShowCell(TabPage tabpage)
 		{
 			try
@@ -953,7 +935,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600034B RID: 843 RVA: 0x0004262C File Offset: 0x0004082C
 		protected string GetTempEnhMetafile(string cellname)
 		{
 			string result;
@@ -978,7 +959,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600034C RID: 844 RVA: 0x000426DC File Offset: 0x000408DC
 		protected void DrawToFile(Element ele, string strEnhMetafileName, long Width, long Height, bool drawBG)
 		{
 			try
@@ -991,7 +971,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600034D RID: 845 RVA: 0x0004273C File Offset: 0x0004093C
 		public void EmptyObject()
 		{
 			try
@@ -1007,7 +986,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600034E RID: 846 RVA: 0x000427A8 File Offset: 0x000409A8
 		public ArrayList GetTempFile()
 		{
 			ArrayList result;
@@ -1023,7 +1001,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600034F RID: 847 RVA: 0x000427F8 File Offset: 0x000409F8
 		public void ShowCell(TabPage tabpage, int sohang, string ThuMuc)
 		{
 			try
@@ -1044,7 +1021,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000350 RID: 848 RVA: 0x0004289C File Offset: 0x00040A9C
 		public void ShowCell(Form tabpage, string ThuMuc)
 		{
 			try
@@ -1065,25 +1041,18 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x040002B6 RID: 694
 		public string ThuMuc = "";
 
-		// Token: 0x040002B7 RID: 695
 		private Button[] button;
 
-		// Token: 0x040002B8 RID: 696
 		private ToolTip[] tollTip;
 
-		// Token: 0x040002B9 RID: 697
 		private TableLayoutPanel layout;
 
-		// Token: 0x040002BA RID: 698
 		private ArrayList ArrFileName = new ArrayList();
 
-		// Token: 0x040002BB RID: 699
 		public int b_Width = 30;
 
-		// Token: 0x040002BC RID: 700
 		public int b_Height = 30;
 	}
 }

@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000024 RID: 36
 	public partial class FrmHieuUng : global::System.Windows.Forms.Form
 	{
-		// Token: 0x06000283 RID: 643 RVA: 0x0003D8D4 File Offset: 0x0003BAD4
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -13,7 +11,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x06000284 RID: 644 RVA: 0x0003D90C File Offset: 0x0003BB0C
 		private void InitializeComponent()
 		{
 			this.menuStrip1 = new global::System.Windows.Forms.MenuStrip();
@@ -138,52 +135,36 @@
 			base.PerformLayout();
 		}
 
-		// Token: 0x0400025A RID: 602
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x0400025B RID: 603
 		private global::System.Windows.Forms.MenuStrip menuStrip1;
 
-		// Token: 0x0400025C RID: 604
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_BayDenViTriHienTai;
 
-		// Token: 0x0400025D RID: 605
 		private global::System.Windows.Forms.ToolStripMenuItem nhấpNháyĐốiTượngToolStripMenuItem;
 
-		// Token: 0x0400025E RID: 606
 		private global::System.Windows.Forms.DataGridView dgr_HieuUng;
 
-		// Token: 0x0400025F RID: 607
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_LuHieuUng;
 
-		// Token: 0x04000260 RID: 608
 		private global::System.Windows.Forms.DataGridViewTextBoxColumn ID;
 
-		// Token: 0x04000261 RID: 609
 		private global::System.Windows.Forms.DataGridViewTextBoxColumn Canh;
 
-		// Token: 0x04000262 RID: 610
 		private global::System.Windows.Forms.DataGridViewTextBoxColumn TenCanh;
 
-		// Token: 0x04000263 RID: 611
 		private global::System.Windows.Forms.DataGridViewTextBoxColumn HieuUng;
 
-		// Token: 0x04000264 RID: 612
 		private global::System.Windows.Forms.DataGridViewButtonColumn Len;
 
-		// Token: 0x04000265 RID: 613
 		private global::System.Windows.Forms.DataGridViewButtonColumn Xuong;
 
-		// Token: 0x04000266 RID: 614
 		private global::System.Windows.Forms.DataGridViewButtonColumn Huy;
 
-		// Token: 0x04000267 RID: 615
 		private global::System.Windows.Forms.ToolStripMenuItem mnu_QuayQuanhMotViTri;
 
-		// Token: 0x04000268 RID: 616
 		private global::System.Windows.Forms.ToolStripMenuItem ẩnĐốiTượngToolStripMenuItem;
 
-		// Token: 0x04000269 RID: 617
 		private global::System.Windows.Forms.ToolStripMenuItem hiệnĐốiTượngToolStripMenuItem;
 	}
 }

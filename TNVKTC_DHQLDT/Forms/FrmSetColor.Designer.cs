@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x0200001C RID: 28
 	public partial class FrmSetColor : global::System.Windows.Forms.Form
 	{
-		// Token: 0x060001F9 RID: 505 RVA: 0x000313EC File Offset: 0x0002F5EC
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -13,7 +11,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x060001FA RID: 506 RVA: 0x00031424 File Offset: 0x0002F624
 		private void InitializeComponent()
 		{
 			global::System.ComponentModel.ComponentResourceManager componentResourceManager = new global::System.ComponentModel.ComponentResourceManager(typeof(global::TNVKTC_DHQLDT.FrmSetColor));
@@ -372,109 +369,74 @@
 			base.PerformLayout();
 		}
 
-		// Token: 0x0400019C RID: 412
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x0400019D RID: 413
 		private global::System.Windows.Forms.Label label1;
 
-		// Token: 0x0400019E RID: 414
 		private global::System.Windows.Forms.Button b_ChapNhan;
 
-		// Token: 0x0400019F RID: 415
 		private global::System.Windows.Forms.Button b_Thoat;
 
-		// Token: 0x040001A0 RID: 416
 		private global::System.Windows.Forms.GroupBox groupBox1;
 
-		// Token: 0x040001A1 RID: 417
 		private global::System.Windows.Forms.Label label11;
 
-		// Token: 0x040001A2 RID: 418
 		private global::System.Windows.Forms.Label label12;
 
-		// Token: 0x040001A3 RID: 419
 		private global::System.Windows.Forms.ComboBox Chinh_Ta;
 
-		// Token: 0x040001A4 RID: 420
 		private global::System.Windows.Forms.ComboBox Chinh_Dich;
 
-		// Token: 0x040001A5 RID: 421
 		private global::System.Windows.Forms.GroupBox groupBox2;
 
-		// Token: 0x040001A6 RID: 422
 		private global::System.Windows.Forms.Label label4;
 
-		// Token: 0x040001A7 RID: 423
 		private global::System.Windows.Forms.Label label3;
 
-		// Token: 0x040001A8 RID: 424
 		private global::System.Windows.Forms.Label label6;
 
-		// Token: 0x040001A9 RID: 425
 		private global::System.Windows.Forms.Label label2;
 
-		// Token: 0x040001AA RID: 426
 		private global::System.Windows.Forms.Label label5;
 
-		// Token: 0x040001AB RID: 427
 		private global::System.Windows.Forms.ComboBox Ta_GD1;
 
-		// Token: 0x040001AC RID: 428
 		private global::System.Windows.Forms.ComboBox Dich_GD7;
 
-		// Token: 0x040001AD RID: 429
 		private global::System.Windows.Forms.Label label7;
 
-		// Token: 0x040001AE RID: 430
 		private global::System.Windows.Forms.ComboBox Dich_GD6;
 
-		// Token: 0x040001AF RID: 431
 		private global::System.Windows.Forms.ComboBox Ta_GD2;
 
-		// Token: 0x040001B0 RID: 432
 		private global::System.Windows.Forms.ComboBox Dich_GD5;
 
-		// Token: 0x040001B1 RID: 433
 		private global::System.Windows.Forms.Label label8;
 
-		// Token: 0x040001B2 RID: 434
 		private global::System.Windows.Forms.ComboBox Dich_GD4;
 
-		// Token: 0x040001B3 RID: 435
 		private global::System.Windows.Forms.ComboBox Ta_GD3;
 
-		// Token: 0x040001B4 RID: 436
 		private global::System.Windows.Forms.ComboBox Dich_GD3;
 
-		// Token: 0x040001B5 RID: 437
 		private global::System.Windows.Forms.Label label9;
 
-		// Token: 0x040001B6 RID: 438
 		private global::System.Windows.Forms.ComboBox Dich_GD2;
 
-		// Token: 0x040001B7 RID: 439
 		private global::System.Windows.Forms.ComboBox Ta_GD4;
 
-		// Token: 0x040001B8 RID: 440
 		private global::System.Windows.Forms.ComboBox Dich_GD1;
 
-		// Token: 0x040001B9 RID: 441
 		private global::System.Windows.Forms.Label label10;
 
-		// Token: 0x040001BA RID: 442
 		private global::System.Windows.Forms.ComboBox Ta_GD7;
 
-		// Token: 0x040001BB RID: 443
 		private global::System.Windows.Forms.ComboBox Ta_GD5;
 
-		// Token: 0x040001BC RID: 444
 		private global::System.Windows.Forms.ComboBox Ta_GD6;
 
-		// Token: 0x040001BD RID: 445
 		private global::System.Windows.Forms.Label label13;
 
-		// Token: 0x040001BE RID: 446
 		private global::System.Windows.Forms.ComboBox cb_BinhChung;
 	}
 }

@@ -10,30 +10,25 @@ using StaticObjects;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x0200001D RID: 29
 	public partial class FrmShowCell : Form
 	{
-		// Token: 0x060001FB RID: 507 RVA: 0x00002417 File Offset: 0x00000617
 		public void Init(string _ThuMuc, string _FileCell)
 		{
 			this.ThuMuc = _ThuMuc;
 			this.FileCell = _FileCell;
 		}
 
-		// Token: 0x060001FC RID: 508 RVA: 0x00002428 File Offset: 0x00000628
 		public void Init(int _ButtonSize, string _ThuMuc)
 		{
 			this.ButtonSize = _ButtonSize;
 			this.ThuMuc = _ThuMuc;
 		}
 
-		// Token: 0x060001FD RID: 509 RVA: 0x00002439 File Offset: 0x00000639
 		public FrmShowCell()
 		{
 			this.InitializeComponent();
 		}
 
-		// Token: 0x060001FE RID: 510 RVA: 0x00032DD4 File Offset: 0x00030FD4
 		protected bool LoadCellAttach()
 		{
 			bool result;
@@ -57,7 +52,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x060001FF RID: 511 RVA: 0x00032E3C File Offset: 0x0003103C
 		protected int SumCell()
 		{
 			int result;
@@ -86,7 +80,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x06000200 RID: 512 RVA: 0x00032EBC File Offset: 0x000310BC
 		protected bool InsertControl(int obj)
 		{
 			bool result;
@@ -188,7 +181,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x06000201 RID: 513 RVA: 0x000332E8 File Offset: 0x000314E8
 		private void Button_Click(object sender, EventArgs e)
 		{
 			try
@@ -222,7 +214,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000202 RID: 514 RVA: 0x000333EC File Offset: 0x000315EC
 		protected void GetCellName(ref string[] cellname, int cellcount)
 		{
 			try
@@ -246,7 +237,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000203 RID: 515 RVA: 0x0003347C File Offset: 0x0003167C
 		protected void GetCell(ref CellElement[] cell, int cellcount)
 		{
 			try
@@ -271,7 +261,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000204 RID: 516 RVA: 0x00033528 File Offset: 0x00031728
 		protected void DrawCell(Button button, CellElement ocell, CellElement[] allcell)
 		{
 			try
@@ -411,14 +400,12 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000205 RID: 517 RVA: 0x00033A34 File Offset: 0x00031C34
 		private void Form1_Load(object sender, EventArgs e)
 		{
 			LoadCell loadCell = new LoadCell();
 			loadCell.ShowCell(this, this.ThuMuc);
 		}
 
-		// Token: 0x06000206 RID: 518 RVA: 0x00033A58 File Offset: 0x00031C58
 		protected string GetTempEnhMetafile(string cellname)
 		{
 			string result;
@@ -443,7 +430,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x06000207 RID: 519 RVA: 0x00033AFC File Offset: 0x00031CFC
 		protected void DrawToFile(Element ele, string strEnhMetafileName, long Width, long Height, bool drawBG)
 		{
 			try
@@ -456,7 +442,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000208 RID: 520 RVA: 0x00033B50 File Offset: 0x00031D50
 		public void EmptyObject()
 		{
 			try
@@ -472,7 +457,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000209 RID: 521 RVA: 0x00033BB4 File Offset: 0x00031DB4
 		public ArrayList GetTempFile()
 		{
 			ArrayList result;
@@ -488,7 +472,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600020A RID: 522 RVA: 0x00033BF8 File Offset: 0x00031DF8
 		private void mnu_25_Click(object sender, EventArgs e)
 		{
 			base.Controls.Clear();
@@ -497,7 +480,6 @@ namespace TNVKTC_DHQLDT
 			loadCell.ShowCell(this, this.ThuMuc);
 		}
 
-		// Token: 0x0600020B RID: 523 RVA: 0x00033C30 File Offset: 0x00031E30
 		private void mnu_30_Click(object sender, EventArgs e)
 		{
 			base.Controls.Clear();
@@ -506,7 +488,6 @@ namespace TNVKTC_DHQLDT
 			loadCell.ShowCell(this, this.ThuMuc);
 		}
 
-		// Token: 0x0600020C RID: 524 RVA: 0x00033C68 File Offset: 0x00031E68
 		private void mnu_35_Click(object sender, EventArgs e)
 		{
 			base.Controls.Clear();
@@ -515,7 +496,6 @@ namespace TNVKTC_DHQLDT
 			loadCell.ShowCell(this, this.ThuMuc);
 		}
 
-		// Token: 0x0600020D RID: 525 RVA: 0x00033CA0 File Offset: 0x00031EA0
 		private void mnu_40_Click(object sender, EventArgs e)
 		{
 			base.Controls.Clear();
@@ -524,7 +504,6 @@ namespace TNVKTC_DHQLDT
 			loadCell.ShowCell(this, this.ThuMuc);
 		}
 
-		// Token: 0x0600020E RID: 526 RVA: 0x00033CD8 File Offset: 0x00031ED8
 		private void mnu_45_Click(object sender, EventArgs e)
 		{
 			base.Controls.Clear();
@@ -533,7 +512,6 @@ namespace TNVKTC_DHQLDT
 			loadCell.ShowCell(this, this.ThuMuc);
 		}
 
-		// Token: 0x0600020F RID: 527 RVA: 0x00033D10 File Offset: 0x00031F10
 		private void mnu_50_Click(object sender, EventArgs e)
 		{
 			base.Controls.Clear();
@@ -542,29 +520,22 @@ namespace TNVKTC_DHQLDT
 			loadCell.ShowCell(this, this.ThuMuc);
 		}
 
-		// Token: 0x06000212 RID: 530 RVA: 0x00002069 File Offset: 0x00000269
 		private void FrmShowCell_FormClosed(object sender, FormClosedEventArgs e)
 		{
 		}
 
-		// Token: 0x06000213 RID: 531 RVA: 0x00002069 File Offset: 0x00000269
 		private void FrmShowCell_FormClosed(object sender, FormClosingEventArgs e)
 		{
 		}
 
-		// Token: 0x040001BF RID: 447
 		private string ThuMuc;
 
-		// Token: 0x040001C0 RID: 448
 		private Button[] button;
 
-		// Token: 0x040001C1 RID: 449
 		public string FileCell = "";
 
-		// Token: 0x040001C2 RID: 450
 		private ArrayList ArrFileName = new ArrayList();
 
-		// Token: 0x040001C3 RID: 451
 		public int ButtonSize;
 	}
 }

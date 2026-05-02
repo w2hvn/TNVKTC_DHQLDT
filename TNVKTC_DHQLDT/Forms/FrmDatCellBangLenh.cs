@@ -12,21 +12,17 @@ using StaticObjects;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000011 RID: 17
 	public partial class FrmDatCellBangLenh : Form
 	{
-		// Token: 0x06000110 RID: 272 RVA: 0x00002219 File Offset: 0x00000419
 		public FrmDatCellBangLenh()
 		{
 			this.InitializeComponent();
 		}
 
-		// Token: 0x06000111 RID: 273 RVA: 0x00002069 File Offset: 0x00000269
 		private void FrmDatCellBangLenh_Load(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x06000112 RID: 274 RVA: 0x00020994 File Offset: 0x0001EB94
 		protected bool LoadInofCell(string FileCell)
 		{
 			bool result;
@@ -50,7 +46,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x06000113 RID: 275 RVA: 0x000209F8 File Offset: 0x0001EBF8
 		private void DatCell(string FileCell, string CellName, string ToaDo, string GiaiDoan)
 		{
 			try
@@ -123,7 +118,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000114 RID: 276 RVA: 0x00020D24 File Offset: 0x0001EF24
 		private void DatCell(CellInfo elem, string ToaDo)
 		{
 			try
@@ -197,7 +191,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000115 RID: 277 RVA: 0x00021060 File Offset: 0x0001F260
 		private bool LoadThuVienCell(string DirInst, CellInfo cell)
 		{
 			bool result;
@@ -274,7 +267,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x06000116 RID: 278 RVA: 0x000212C0 File Offset: 0x0001F4C0
 		protected string LayTenCell(string TenCell)
 		{
 			string result;
@@ -305,7 +297,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x06000117 RID: 279 RVA: 0x00021380 File Offset: 0x0001F580
 		private void LoadCell(CellInfo elem)
 		{
 			try
@@ -374,7 +365,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000118 RID: 280 RVA: 0x000215EC File Offset: 0x0001F7EC
 		private void tb_KeyIn_KeyUp(object sender, KeyEventArgs e)
 		{
 			try
@@ -493,12 +483,10 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000119 RID: 281 RVA: 0x00002069 File Offset: 0x00000269
 		private void tb_KeyIn_TextChanged(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x0400009B RID: 155
 		public bool isShow = false;
 	}
 }

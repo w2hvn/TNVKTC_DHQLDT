@@ -3,10 +3,8 @@ using System.Drawing;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000002 RID: 2
 	internal partial class AboutBox1 : global::System.Windows.Forms.Form
 	{
-		// Token: 0x06000009 RID: 9 RVA: 0x00002C0C File Offset: 0x00000E0C
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -16,7 +14,6 @@ namespace TNVKTC_DHQLDT
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x0600000A RID: 10 RVA: 0x00002C44 File Offset: 0x00000E44
 		private void InitializeComponent()
 		{
             this.tableLayoutPanel = new System.Windows.Forms.TableLayoutPanel();
@@ -160,31 +157,22 @@ namespace TNVKTC_DHQLDT
 
 		}
 
-		// Token: 0x04000001 RID: 1
 		private global::System.ComponentModel.IContainer components = null;
 
-		// Token: 0x04000002 RID: 2
 		private global::System.Windows.Forms.TableLayoutPanel tableLayoutPanel;
 
-		// Token: 0x04000003 RID: 3
 		private global::System.Windows.Forms.PictureBox logoPictureBox;
 
-		// Token: 0x04000004 RID: 4
 		private global::System.Windows.Forms.Label labelProductName;
 
-		// Token: 0x04000005 RID: 5
 		private global::System.Windows.Forms.TextBox textBoxDescription;
 
-		// Token: 0x04000006 RID: 6
 		private global::System.Windows.Forms.Button okButton;
 
-		// Token: 0x04000007 RID: 7
 		private global::System.Windows.Forms.Label label1;
 
-		// Token: 0x04000008 RID: 8
 		private global::System.Windows.Forms.Label label2;
 
-		// Token: 0x04000009 RID: 9
 		private global::System.Windows.Forms.Label label3;
 	}
 }

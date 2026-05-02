@@ -9,29 +9,24 @@ using StaticObjects;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000017 RID: 23
 	public partial class FrmGoToFullXY : Form
 	{
-		// Token: 0x06000140 RID: 320 RVA: 0x000022A8 File Offset: 0x000004A8
 		public FrmGoToFullXY()
 		{
 			this.InitializeComponent();
 			base.FormClosed += this.FrmGoToFullXY_FormClosed;
 		}
 
-		// Token: 0x06000141 RID: 321 RVA: 0x000022DB File Offset: 0x000004DB
 		private void FrmGoToFullXY_FormClosed(object sender, FormClosedEventArgs e)
 		{
 			this.isShow = false;
 		}
 
-		// Token: 0x06000142 RID: 322 RVA: 0x000022E5 File Offset: 0x000004E5
 		private void FrmDatVungTacChien_Load(object sender, EventArgs e)
 		{
 			this.isShow = true;
 		}
 
-		// Token: 0x06000143 RID: 323 RVA: 0x00025CF4 File Offset: 0x00023EF4
 		private void b_Scan_Click(object sender, EventArgs e)
 		{
 			ElementEnumerator selectedElements =  StaticObjects.DefineObject.MicroApp.ActiveModelReference.GetSelectedElements();
@@ -107,7 +102,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000144 RID: 324 RVA: 0x00025F84 File Offset: 0x00024184
 		private void TinhToan(Point3d tempextents, Point3d centerpoint, ref Point3d Origin, ref Point3d Extents)
 		{
 			try
@@ -126,7 +120,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000145 RID: 325 RVA: 0x00026050 File Offset: 0x00024250
 		private void b_ChapNhan_Click(object sender, EventArgs e)
 		{
 			if (this.t_XLeft.Text.Trim() == "" || this.t_YLeft.Text.Trim() == "")
@@ -171,7 +164,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x040000E4 RID: 228
 		public bool isShow = false;
 	}
 }

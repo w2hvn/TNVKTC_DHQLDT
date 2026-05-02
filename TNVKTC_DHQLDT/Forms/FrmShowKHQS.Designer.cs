@@ -1,9 +1,7 @@
 ﻿namespace TNVKTC_DHQLDT
 {
-	// Token: 0x0200001F RID: 31
 	public partial class FrmShowKHQS : global::System.Windows.Forms.Form
 	{
-		// Token: 0x06000224 RID: 548 RVA: 0x00034EA4 File Offset: 0x000330A4
 		protected override void Dispose(bool disposing)
 		{
 			if (disposing && this.components != null)
@@ -13,7 +11,6 @@
 			base.Dispose(disposing);
 		}
 
-		// Token: 0x06000225 RID: 549 RVA: 0x00034EDC File Offset: 0x000330DC
 		private void InitializeComponent()
 		{
 			base.SuspendLayout();
@@ -26,7 +23,6 @@
 			base.ResumeLayout(false);
 		}
 
-		// Token: 0x040001D6 RID: 470
 		private global::System.ComponentModel.IContainer components = null;
 	}
 }

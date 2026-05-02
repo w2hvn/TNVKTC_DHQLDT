@@ -8,10 +8,8 @@ using StaticObjects;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000015 RID: 21
 	public partial class FrmDoiMauChoElement : Form
 	{
-		// Token: 0x0600012F RID: 303 RVA: 0x00024740 File Offset: 0x00022940
 		public FrmDoiMauChoElement()
 		{
 			this.InitializeComponent();
@@ -19,7 +17,6 @@ namespace TNVKTC_DHQLDT
 			this.dataGridView1.CellClick += this.dataGridView1_CellClick;
 		}
 
-		// Token: 0x06000130 RID: 304 RVA: 0x00024794 File Offset: 0x00022994
 		private void dataGridView1_CellClick(object sender, DataGridViewCellEventArgs e)
 		{
 			try
@@ -47,7 +44,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000131 RID: 305 RVA: 0x00024948 File Offset: 0x00022B48
 		private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
 		{
 			try
@@ -74,7 +70,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000132 RID: 306 RVA: 0x00024ACC File Offset: 0x00022CCC
 		private void FrmDoiMauChoElement_Load(object sender, EventArgs e)
 		{
 			try
@@ -112,7 +107,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000133 RID: 307 RVA: 0x00024CAC File Offset: 0x00022EAC
 		private void b_ChapNhan_Click(object sender, EventArgs e)
 		{
 			try
@@ -162,10 +156,8 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x040000CD RID: 205
 		public ArrayList arrColor;
 
-		// Token: 0x040000CE RID: 206
 		public ArrayList IdElement;
 	}
 }

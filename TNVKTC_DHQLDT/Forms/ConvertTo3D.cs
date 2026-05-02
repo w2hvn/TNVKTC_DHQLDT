@@ -13,10 +13,8 @@ using TerraExplorerX;
 
 namespace TNVKTC_DHQLDT
 {
-	// Token: 0x02000005 RID: 5
 	public partial class ConvertTo3D : Form
 	{
-		// Token: 0x06000068 RID: 104 RVA: 0x00012954 File Offset: 0x00010B54
 		public ConvertTo3D()
 		{
 			this.InitializeComponent();
@@ -24,7 +22,6 @@ namespace TNVKTC_DHQLDT
 			base.FormClosing += this.ConvertTo3D_FormClosing;
 		}
 
-		// Token: 0x06000069 RID: 105 RVA: 0x000129E0 File Offset: 0x00010BE0
 		private void ConvertTo3D_FormClosing(object sender, FormClosingEventArgs e)
 		{
 			try
@@ -37,7 +34,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x0600006A RID: 106 RVA: 0x00012A30 File Offset: 0x00010C30
 		private bool sgworld_OnLButtonDown(int Flags, int X, int Y)
 		{
 			bool result;
@@ -191,7 +187,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600006B RID: 107 RVA: 0x00013100 File Offset: 0x00011300
 		private void time_nhapnhay_Tick(object sender, EventArgs e)
 		{
 			try
@@ -222,7 +217,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		} 
 
-		// Token: 0x0600006C RID: 108 RVA: 0x000131F8 File Offset: 0x000113F8
 		private void t_HieuUngXoay_Tick(object sender, EventArgs e)
 		{
 			try
@@ -238,7 +232,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600006D RID: 109 RVA: 0x00013274 File Offset: 0x00011474
 		private void ConvertTo3D_Load(object sender, EventArgs e)
 		{
 			try
@@ -349,7 +342,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600006E RID: 110 RVA: 0x000136FC File Offset: 0x000118FC
 		private bool sgworld_OnMouseWheel(int Flags, short zDelta, int X, int Y)
 		{
 			bool result;
@@ -529,12 +521,10 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600006F RID: 111 RVA: 0x00002069 File Offset: 0x00000269
 		private void HookManager_KeyPress(object sender, KeyPressEventArgs e)
 		{
 		}
 
-		// Token: 0x06000070 RID: 112 RVA: 0x00013E64 File Offset: 0x00012064
 		private void HookManager_KeyDown(object sender, KeyEventArgs e)
 		{
 			try
@@ -558,12 +548,10 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000071 RID: 113 RVA: 0x00002069 File Offset: 0x00000269
 		private void HookManager_KeyUp(object sender, KeyEventArgs e)
 		{
 		}
 
-		// Token: 0x06000072 RID: 114 RVA: 0x00013F54 File Offset: 0x00012154
 		private bool sgworld_OnRButtonDown(int Flags, int X, int Y)
 		{
 			this.ObjectSelected = null;
@@ -589,22 +577,18 @@ namespace TNVKTC_DHQLDT
 			return false;
 		}
 
-		// Token: 0x06000073 RID: 115 RVA: 0x00002069 File Offset: 0x00000269
 		private void OnProjectLoadFinished()
 		{
 		}
 
-		// Token: 0x06000074 RID: 116 RVA: 0x00002069 File Offset: 0x00000269
 		private void scanToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x06000075 RID: 117 RVA: 0x00002069 File Offset: 0x00000269
 		private void điểmChuẩnToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x06000076 RID: 118 RVA: 0x0001404C File Offset: 0x0001224C
 		private void mnu_TinhDoLech_Click(object sender, EventArgs e)
 		{
 			try
@@ -614,7 +598,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000077 RID: 119 RVA: 0x00014080 File Offset: 0x00012280
 		private void mnu_QuetDiemChuan_Click(object sender, EventArgs e)
 		{
 			try
@@ -624,7 +607,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000078 RID: 120 RVA: 0x000140B4 File Offset: 0x000122B4
 		private void mnu_MoFileDoLech_Click(object sender, EventArgs e)
 		{
 			try
@@ -637,7 +619,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000079 RID: 121 RVA: 0x00014108 File Offset: 0x00012308
 		private void mnu_ChuyenDoi_Click(object sender, EventArgs e)
 		{
 			try
@@ -647,34 +628,28 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x0600007A RID: 122 RVA: 0x00002069 File Offset: 0x00000269
 		private void updateToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x0600007B RID: 123 RVA: 0x00002069 File Offset: 0x00000269
 		private void lưuFileToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x0600007C RID: 124 RVA: 0x00014140 File Offset: 0x00012340
 		private void mnu_DatLaiThongTinChuyenDoi_Click(object sender, EventArgs e)
 		{
 			FrmThongTinChuyenDoi frmThongTinChuyenDoi = new FrmThongTinChuyenDoi();
 			frmThongTinChuyenDoi.ShowDialog();
 		}
 
-		// Token: 0x0600007D RID: 125 RVA: 0x00002069 File Offset: 0x00000269
 		private void chuyểnThànhĐốiTượng3DToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x0600007E RID: 126 RVA: 0x00002069 File Offset: 0x00000269
 		private void chuyểnThànhĐốiTượng2DToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x0600007F RID: 127 RVA: 0x0001415C File Offset: 0x0001235C
 		public void AnHienDoiTuong(string Id, bool hide)
 		{
 			try
@@ -684,7 +659,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000080 RID: 128 RVA: 0x00014198 File Offset: 0x00012398
 		private void ẩnĐốiTượngToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 			try
@@ -699,7 +673,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000081 RID: 129 RVA: 0x00014200 File Offset: 0x00012400
 		private void hiệnĐốiTượngToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 			try
@@ -718,7 +691,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000082 RID: 130 RVA: 0x000142A8 File Offset: 0x000124A8
 		private void mnu_SaveFile_Click(object sender, EventArgs e)
 		{
 			string text =  StaticObjects.DefineObject.MicroApp.ActiveDesignFile.Name;
@@ -762,7 +734,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000083 RID: 131 RVA: 0x000142A8 File Offset: 0x000124A8
 		public void SaveFile()
 		{
 			string text =  StaticObjects.DefineObject.MicroApp.ActiveDesignFile.Name;
@@ -806,7 +777,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000084 RID: 132 RVA: 0x000143DC File Offset: 0x000125DC
 		private void mnu_ChuyenDoiTuong2DThanh3D_Click(object sender, EventArgs e)
 		{
 			try
@@ -831,7 +801,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000085 RID: 133 RVA: 0x000144B4 File Offset: 0x000126B4
 		private void mnu_ChuyenDoiTuong3DThanh2D_Click(object sender, EventArgs e)
 		{
 			try
@@ -856,7 +825,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000086 RID: 134 RVA: 0x0001458C File Offset: 0x0001278C
 		private void GoFullscreen(bool fullscreen)
 		{
 			if (fullscreen)
@@ -872,7 +840,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000087 RID: 135 RVA: 0x000145DC File Offset: 0x000127DC
 		private void toànMànHìnhToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 			try
@@ -890,7 +857,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000088 RID: 136 RVA: 0x00014668 File Offset: 0x00012868
 		private void mnu_TaoTrinhChieu_Click(object sender, EventArgs e)
 		{
 			try
@@ -904,7 +870,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000089 RID: 137 RVA: 0x000146B8 File Offset: 0x000128B8
 		private void thanhĐiềuKhiểnSángTốiToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 			try
@@ -914,7 +879,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x0600008A RID: 138 RVA: 0x000146FC File Offset: 0x000128FC
 		public IPosition65 GetPosittion()
 		{
 			IPosition65 result;
@@ -930,7 +894,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600008B RID: 139 RVA: 0x0001473C File Offset: 0x0001293C
 		private void mnu_TrinhChieu_Click(object sender, EventArgs e)
 		{
 			try
@@ -954,7 +917,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x0600008C RID: 140 RVA: 0x000147F0 File Offset: 0x000129F0
 		private void PrintRecursive(TreeNode treeNode)
 		{
 			Debug.WriteLine(treeNode.Text);
@@ -966,7 +928,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600008D RID: 141 RVA: 0x00014870 File Offset: 0x00012A70
 		private void CallRecursive(TreeView treeView)
 		{
 			TreeNodeCollection nodes = treeView.Nodes;
@@ -977,7 +938,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x0600008E RID: 142 RVA: 0x000148DC File Offset: 0x00012ADC
 		public string IdGetNode(string IdElement)
 		{
 			string result;
@@ -1025,7 +985,6 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x0600008F RID: 143 RVA: 0x000148DC File Offset: 0x00012ADC
 		public string GetIdObjetFromIdElement(string IdElement)
 		{
 			string result;
@@ -1073,12 +1032,10 @@ namespace TNVKTC_DHQLDT
 			return result;
 		}
 
-		// Token: 0x06000090 RID: 144 RVA: 0x00002069 File Offset: 0x00000269
 		private void mnu_Open_Click(object sender, EventArgs e)
 		{
 		}
 
-		// Token: 0x06000091 RID: 145 RVA: 0x00014A08 File Offset: 0x00012C08
 		private void mnu_MoTrinhChieu_Click(object sender, EventArgs e)
 		{
 			try
@@ -1100,7 +1057,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000092 RID: 146 RVA: 0x00014AA4 File Offset: 0x00012CA4
 		private void tắtTrìnhChiếuToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 			if (this.t_HieuUngXoay != null)
@@ -1117,7 +1073,6 @@ namespace TNVKTC_DHQLDT
 			this.indextrinhchieu = 0;
 		}
 
-		// Token: 0x06000093 RID: 147 RVA: 0x00014B60 File Offset: 0x00012D60
 		private void mnu_ChuyenNhanh_Click(object sender, EventArgs e)
 		{
 			try
@@ -1133,7 +1088,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000094 RID: 148 RVA: 0x00014BC8 File Offset: 0x00012DC8
 		private void mnu_ChuyenCacDoiTuongDuocChon_Click(object sender, EventArgs e)
 		{
 			try
@@ -1157,7 +1111,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000095 RID: 149 RVA: 0x00014C64 File Offset: 0x00012E64
 		private void mnu_Update_Click(object sender, EventArgs e)
 		{
 			try
@@ -1173,7 +1126,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000096 RID: 150 RVA: 0x00014CCC File Offset: 0x00012ECC
 		private void findObjectsToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 			if (this.ObjectSelected != null)
@@ -1186,7 +1138,6 @@ namespace TNVKTC_DHQLDT
 			}
 		}
 
-		// Token: 0x06000097 RID: 151 RVA: 0x00014D2C File Offset: 0x00012F2C
 		private void mnu_XoaCacDoiTuongDuocChon_Click(object sender, EventArgs e)
 		{
 			try
@@ -1276,7 +1227,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000098 RID: 152 RVA: 0x000150C8 File Offset: 0x000132C8
 		private void mnu_CapNhatCacDoiTuongDuocChon_Click(object sender, EventArgs e)
 		{
 			try
@@ -1442,7 +1392,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x06000099 RID: 153 RVA: 0x00015744 File Offset: 0x00013944
 		private void mnu_DoiMauDem_Click(object sender, EventArgs e)
 		{
 			try
@@ -1517,7 +1466,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x0600009A RID: 154 RVA: 0x000159DC File Offset: 0x00013BDC
 		private void SelectObjectInArea(ref ArrayList Objs, string parent, string nodeid)
 		{
 			try
@@ -1554,7 +1502,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x0600009B RID: 155 RVA: 0x00015AEC File Offset: 0x00013CEC
 		private void toolStripMenuItem3_Click(object sender, EventArgs e)
 		{
 			try
@@ -1566,7 +1513,6 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x0600009C RID: 156 RVA: 0x00015B44 File Offset: 0x00013D44
 		private void timer1_Tick(object sender, EventArgs e)
 		{
 			try
@@ -1576,58 +1522,40 @@ namespace TNVKTC_DHQLDT
 			catch (Exception ex) { Console.WriteLine(ex.Message); }
 		}
 
-		// Token: 0x04000012 RID: 18
 		public SGWorld65 sgworld;
 
-		// Token: 0x04000013 RID: 19
 		public string FileBanDo = "";
 
-		// Token: 0x04000014 RID: 20
 		private ElementMicroStationToObjectSkyLine ChuyenDoi;
 
-		// Token: 0x04000015 RID: 21
 		private int PostX;
 
-		// Token: 0x04000016 RID: 22
 		private int PostY;
 
-		// Token: 0x04000017 RID: 23
 		private object ObjectSelected;
 
-		// Token: 0x04000018 RID: 24
 		public ArrayList ElementsHide = new ArrayList();
 
-		// Token: 0x04000019 RID: 25
 		public ConvertElementTo3DObject convert;
 
-		// Token: 0x0400001A RID: 26
 		public ChuyenNhanhSang3D chuyen3d;
 
-		// Token: 0x0400001B RID: 27
 		public ArrayList ArrHieuUng;
 
-		// Token: 0x0400001C RID: 28
 		public TaoHieuUng taohieuung;
 
-		// Token: 0x0400001D RID: 29
 		public bool dangtrinhchieu = false;
 
-		// Token: 0x0400001E RID: 30
 		public int indextrinhchieu = 0;
 
-		// Token: 0x0400001F RID: 31
 		private ThongTinHieuUng3D HieuUngXoay;
 
-		// Token: 0x04000020 RID: 32
 		private Timer time_nhapnhay = new Timer();
 
-		// Token: 0x04000021 RID: 33
 		private bool hide = true;
 
-		// Token: 0x04000022 RID: 34
 		private ArrayList arrobjhideshow = new ArrayList();
 
-		// Token: 0x04000023 RID: 35
 		private Timer t_HieuUngXoay = null;
 	}
 }
