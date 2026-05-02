@@ -2247,5 +2247,20 @@ namespace TNVKTC_DHQLDT
 		}
 
 		private Timer t_ShowTabCell = new Timer();
-	}
+
+        private void mnu_ChuyendoiToado_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                new FrmThongTinChuyenDoi().Show(this);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Xảy ra sự cố: " + ex.Message, "Thông báo lỗi", MessageBoxButtons.OK, MessageBoxIcon.Hand);
+            }
+            
+        }
+
+      
+    }
 }

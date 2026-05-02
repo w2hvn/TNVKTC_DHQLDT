@@ -487,6 +487,9 @@
     <EmbeddedResource Include="Forms\FrmWait.resx">
       <DependentUpon>FrmWait.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Utils\MultiSelectTreeview.resx">
+      <DependentUpon>MultiSelectTreeview.cs</DependentUpon>
+    </EmbeddedResource>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <PropertyGroup>
